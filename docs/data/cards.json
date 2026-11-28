@@ -180,35 +180,6 @@
   "first_seen": "2026-11-24T00:53:52.113840+05:30"
  },
  {
-  "id": "9c558a7ae326",
-  "headline": "Jensen Huang Resigns from Nvidia Following Scandal",
-  "the_number": "-",
-  "why_it_matters": "Nvidia leadership changes could disrupt global AI infrastructure development.",
-  "founder_takeaway": "Executive conduct and stability directly impact critical company operations.",
-  "sentiment": "Neutral",
-  "category": "Big Tech/AI",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Nvidia"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Big Move",
-  "source_badge": "Verified media",
-  "covered_by_count": 5,
-  "url": "https://techcrunch.com/2026/11/13/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-  "source": "TechCrunch",
-  "score": 9,
-  "date": "2026-11-13T15:58:00+00:00",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-15T00:18:04.745920+05:30"
- },
- {
   "id": "d9a30601c5db",
   "headline": "Isomorphic Labs Raises $5B Series C for AI Drug Discovery",
   "the_number": "$5B",
@@ -1254,68 +1225,6 @@
   "archive_url": null,
   "unconfirmed": false,
   "first_seen": "2026-11-26T23:20:00.138185+05:30"
- },
- {
-  "id": "a33befbcd92c",
-  "headline": "Elon Musk Pitches Merger Between Tesla and SpaceX",
-  "the_number": "-",
-  "why_it_matters": "Both entities burn billions amid market worries over AI boom sustainability.",
-  "founder_takeaway": "Aggressive capital burn rates require creative financing and corporate restructuring.",
-  "sentiment": "Neutral",
-  "category": "M&A",
-  "sector_tags": [
-   "EV",
-   "AI",
-   "other"
-  ],
-  "companies": [
-   "Tesla",
-   "SpaceX"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/news/spacexs-s-p-500-bid-gets-new-life-as-elon-musk-pitches-tesla-merger-11794670926716.html",
-  "source": "Mint Companies",
-  "score": 8,
-  "date": "2026-11-14T21:28:16+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-15T00:18:04.745920+05:30"
- },
- {
-  "id": "bb0f462de69f",
-  "headline": "Bodhi Tree to Invest $180M in Adyar Ananda Bhavan",
-  "the_number": "$180 million",
-  "why_it_matters": "Backing supports domestic and global expansion for traditional regional brands.",
-  "founder_takeaway": "Regional scale can attract massive global capital for expansion.",
-  "sentiment": "Bullish",
-  "category": "M&A",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Bodhi Tree Systems",
-   "Adyar Ananda Bhavan"
-  ],
-  "geography": "India",
-  "amount_usd_m": 180.0,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/news/bodhi-tree-systems-to-invest-180-million-for-majority-stake-in-south-indian-food-chain-adyar-ananda-bhavan-11794665523532.html",
-  "source": "Mint Companies",
-  "score": 8,
-  "date": "2026-11-14T21:09:33+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-15T00:18:04.745920+05:30"
  },
  {
   "id": "171c40be883c",
@@ -6778,121 +6687,33 @@
   "first_seen": "2026-11-28T21:48:39.087683+05:30"
  },
  {
-  "id": "01c36846999f",
-  "headline": "Yes Bank Seeks Supreme Court Review on AT-1 Bonds",
-  "the_number": "Rs 8,415 crore",
-  "why_it_matters": "Reversing the bond write-off poses major financial exposure for Yes Bank.",
-  "founder_takeaway": "Legal and regulatory boundaries constrain emergency corporate write-off decisions.",
-  "sentiment": "Bearish",
+  "id": "365b7769dfc1",
+  "headline": "Sebi Considers Trading Platform for IPO-Bound Companies",
+  "the_number": "-",
+  "why_it_matters": "Could provide structured pre-IPO liquidity for eligible unlisted firms.",
+  "founder_takeaway": "Pre-IPO liquidity options might improve for mature startups.",
+  "sentiment": "Bullish",
   "category": "Policy",
   "sector_tags": [
    "fintech"
   ],
   "companies": [
-   "Yes Bank"
+   "Sebi"
   ],
   "geography": "India",
   "amount_usd_m": null,
-  "impact": "Watch",
+  "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://economictimes.indiatimes.com/markets/bonds/yes-bank-moves-sc-seeking-review-of-order-on-writing-off-of-rs-8415-cr-at-1-bonds/articleshow/135830873.cms",
-  "source": "Economic Times Markets",
-  "score": 7,
-  "date": "2026-11-14T16:40:38+05:30",
+  "url": "https://www.business-standard.com/markets/news/sebi-weighs-separate-trading-platform-for-shares-of-companies-eyeing-ipos-126112800679_1.html",
+  "source": "Business Standard Markets",
+  "score": 8,
+  "date": "2026-11-28T19:13:13+05:30",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-15T00:18:04.745920+05:30"
- },
- {
-  "id": "cedf1f176e1b",
-  "headline": "Tata Trusts Leaders Defend Outreach on Tata Sons Listing",
-  "the_number": "-",
-  "why_it_matters": "Internal debates rise over preserving private control versus regulatory mandate requirements.",
-  "founder_takeaway": "Engage regulators continuously even when facing policy or listing headwinds.",
-  "sentiment": "Neutral",
-  "category": "Policy",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Tata Sons",
-   "Tata Trusts"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/news/tata-sons-listing-row-why-tata-trusts-vice-chairmen-are-defending-their-rbi-outreach-11794654193889.html",
-  "source": "Mint Companies",
-  "score": 7,
-  "date": "2026-11-14T17:57:38+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-15T00:18:04.745920+05:30"
- },
- {
-  "id": "4068f03f98a5",
-  "headline": "FirstCry Q2 Revenue Hits Rs 2,396 Crore, Losses Shrink",
-  "the_number": "Rs 2,396 crore",
-  "why_it_matters": "Omnichannel scale combined with a 75% loss reduction improves bottom-line path.",
-  "founder_takeaway": "Aggressive loss reduction alongside double-digit growth signals sustainable omnichannel expansion.",
-  "sentiment": "Bullish",
-  "category": "Earnings",
-  "sector_tags": [
-   "D2C",
-   "quick commerce"
-  ],
-  "companies": [
-   "Brainbees Solutions",
-   "FirstCry"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://entrackr.com/fintrackr/firstcry-nears-rs-2400-cr-revenue-in-q2-fy27-losses-narrow-75-12809625",
-  "source": "Entrackr",
-  "score": 7,
-  "date": "2026-11-14T18:12:59+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-15T00:18:04.745920+05:30"
- },
- {
-  "id": "9a398a393bce",
-  "headline": "Oil Tanker Catches Fire After Striking Mine in Hormuz",
-  "the_number": "-",
-  "why_it_matters": "Escalation in Hormuz threatens global oil supplies and freight routes.",
-  "founder_takeaway": "Prepare for potential fuel price spikes and shipping delays.",
-  "sentiment": "Bearish",
-  "category": "Macro",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZWt1cHFualJEVktnTTVvd21uVnljc0FqR2dRaWpaRnYwZ3luZ2t1dUlJNVUtLTVlWHJFOS1ocDBlaVZsTFNZdjRMeldFVFE1Q0Jqem9FbU9fMmp1YTBUTUhqTmYzR3FJN1Z1Y1dHY2d0Yjlzb2lBR0JvNllyT3pScjI2SEpkbkhiYzZSWW9Tb3dwemdWaVVmMjBPbXZqd0hOZzdpRDVSZlVlbzBnV1BjMQ?oc=5",
-  "source": "Reuters (Google News)",
-  "score": 7,
-  "date": "2026-11-14T10:31:30+00:00",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-15T00:18:04.745920+05:30"
+  "first_seen": "2026-11-29T02:39:39.488125+05:30"
  },
  {
   "id": "125719c3d20f",
@@ -15324,5 +15145,128 @@
   "archive_url": null,
   "unconfirmed": false,
   "first_seen": "2026-11-28T21:48:39.087683+05:30"
+ },
+ {
+  "id": "dceb970f3643",
+  "headline": "Verizon in Talks to Acquire Fidium for $6 Billion",
+  "the_number": "$6 billion",
+  "why_it_matters": "Telecom consolidation expands broadband network and subscriber scale across US.",
+  "founder_takeaway": "Incumbents actively acquire infrastructure to capture broadband subscribers.",
+  "sentiment": "Neutral",
+  "category": "M&A",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Verizon Communications Inc.",
+   "Fidium"
+  ],
+  "geography": "Global",
+  "amount_usd_m": 6000,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/verizon-in-talks-to-buy-fidium-in-6-billion-deal-ft-says-11795804342081.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-11-28T00:02:21+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-11-29T02:39:39.488125+05:30"
+ },
+ {
+  "id": "31595e9d83f9",
+  "headline": "Groww Expands Global IPO Pre-Orders After Anthropic Demand",
+  "the_number": "1 lakh",
+  "why_it_matters": "Indian retail investors are showing high demand for global AI stocks.",
+  "founder_takeaway": "Access to international assets can unlock strong retail engagement.",
+  "sentiment": "Bullish",
+  "category": "IPO",
+  "sector_tags": [
+   "fintech",
+   "AI"
+  ],
+  "companies": [
+   "Groww",
+   "Anthropic"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/market/groww-plans-pre-orders-for-more-global-ipos-after-1-lakh-users-showed-interest-in-anthropic-shares-heres-what-we-know-11795888616669.html",
+  "source": "Mint Markets",
+  "score": 7,
+  "date": "2026-11-28T23:57:48+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-11-29T02:39:39.488125+05:30"
+ },
+ {
+  "id": "887f0a58ea21",
+  "headline": "Delhivery Starts Arbitration Against Ecom Express Investors",
+  "the_number": "-",
+  "why_it_matters": "Highlights post-acquisition legal disputes and warranty risks in major deals.",
+  "founder_takeaway": "Rigorous due diligence and indemnity clauses protect post-deal liabilities.",
+  "sentiment": "Bearish",
+  "category": "M&A",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Delhivery",
+   "Warburg Pincus",
+   "British International Investment PLC",
+   "Eaglebay Investment"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 3,
+  "url": "https://inc42.com/buzz/delhivery-takes-warburg-pincus-bii-to-arbitration-over-ecom-express-deal/",
+  "source": "Inc42",
+  "score": 7,
+  "date": "2026-11-28T06:22:33+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-11-29T02:39:39.488125+05:30"
+ },
+ {
+  "id": "e4d613bdad90",
+  "headline": "OpenAI Countersues Apple for Unlawfully Pressuring Vendors",
+  "the_number": "-",
+  "why_it_matters": "Escalating legal conflicts emerge between major tech and AI ecosystem leaders.",
+  "founder_takeaway": "Vendor relationships can quickly turn into strategic legal battlegrounds.",
+  "sentiment": "Neutral",
+  "category": "Big Tech/AI",
+  "sector_tags": [
+   "AI"
+  ],
+  "companies": [
+   "OpenAI",
+   "Apple"
+  ],
+  "geography": "Global",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+  "source": "TechCrunch",
+  "score": 7,
+  "date": "2026-11-28T17:46:47+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-11-29T02:39:39.488125+05:30"
  }
 ]
