@@ -1256,157 +1256,6 @@
   "first_seen": "2026-11-26T23:20:00.138185+05:30"
  },
  {
-  "id": "ae8f7a53b3a2",
-  "headline": "Mahanadi Coalfields Files RHP for Proposed Rs 9,500-Crore IPO",
-  "the_number": "Rs 9,500 crore",
-  "why_it_matters": "Coal India seeks to dilute a 10 percent subsidiary stake.",
-  "founder_takeaway": "Large state-backed divestments test public market absorption and appetite.",
-  "sentiment": "Neutral",
-  "category": "IPO",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Mahanadi Coalfields Ltd",
-   "Coal India"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/mahanadi-coalfields-files-rhp-for-proposed-ipo-worth-nearly-rs-9500-crore/articleshow/135829640.cms",
-  "source": "Economic Times Markets",
-  "score": 8,
-  "date": "2026-11-14T15:42:53+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-14T19:53:34.374926+05:30"
- },
- {
-  "id": "4e9140baaf0f",
-  "headline": "SoftBank Trims Stake in Meesho via Rs 1,885-Crore Block Deal",
-  "the_number": "Rs 1,885 cr",
-  "why_it_matters": "SoftBank offloads 7.64 crore shares, trimming exposure to Indian startups.",
-  "founder_takeaway": "Anticipate secondary share sales as large investors rebalance portfolio risks.",
-  "sentiment": "Bearish",
-  "category": "Funding",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "SoftBank",
-   "Meesho",
-   "SVF II Meerkat (DE) LLC"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 4,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/softbank-further-trims-india-exposure-offloads-meesho-shares-worth-rs-1885-cr/articleshow/135820907.cms",
-  "source": "Economic Times Markets",
-  "score": 8,
-  "date": "2026-11-14T08:15:13+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-14T19:53:34.374926+05:30"
- },
- {
-  "id": "70525b89a342",
-  "headline": "Anthropic Holds Roadshow to Price $64 Billion IPO",
-  "the_number": "$64 billion",
-  "why_it_matters": "Massive public debut tests investor belief in enduring AI market leadership.",
-  "founder_takeaway": "Defensibility matters more than hype when convincing major institutional investors.",
-  "sentiment": "Bullish",
-  "category": "IPO",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Anthropic"
-  ],
-  "geography": "Global",
-  "amount_usd_m": 64000,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/investors-flock-to-anthropic-ipo-but-question-durability-of-ai-lead/articleshow/135820893.cms",
-  "source": "Economic Times Tech",
-  "score": 8,
-  "date": "2026-11-14T08:13:41+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-14T19:53:34.374926+05:30"
- },
- {
-  "id": "e8bfec544a5e",
-  "headline": "Paytm Receives RBI In-Principle Nod for Wallet Licence",
-  "the_number": "-",
-  "why_it_matters": "RBI authorises PPSL to issue and operate prepaid payment instruments.",
-  "founder_takeaway": "Strict regulatory compliance is essential to reviving core fintech operations.",
-  "sentiment": "Bullish",
-  "category": "Policy",
-  "sector_tags": [
-   "fintech"
-  ],
-  "companies": [
-   "Paytm",
-   "One 97 Communications",
-   "Paytm Payments Services Limited",
-   "RBI"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://entrackr.com/news/paytm-gets-rbis-in-principle-nod-for-wallet-licence-12806445",
-  "source": "Entrackr",
-  "score": 8,
-  "date": "2026-11-13T15:02:14+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-14T19:53:34.374926+05:30"
- },
- {
-  "id": "8d23e88a0f9b",
-  "headline": "Jensen Huang's Exit Rattles AI Startup Funding and Valuations",
-  "the_number": "-",
-  "why_it_matters": "Departure of key corporate backer threatens smaller checks and valuations.",
-  "founder_takeaway": "Relying on individual corporate champions creates immense funding transition risks.",
-  "sentiment": "Bearish",
-  "category": "Big Tech/AI",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Nvidia"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 4,
-  "url": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
-  "source": "TechCrunch",
-  "score": 8,
-  "date": "2026-11-13T22:43:00+00:00",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-14T19:53:34.374926+05:30"
- },
- {
   "id": "a33befbcd92c",
   "headline": "Elon Musk Pitches Merger Between Tesla and SpaceX",
   "the_number": "-",
@@ -6870,238 +6719,63 @@
   "first_seen": "2026-11-28T15:19:26.103565+05:30"
  },
  {
-  "id": "68d4b6b85f1e",
-  "headline": "Centre Approves ₹30,000-Crore Andhra Pradesh Shipbuilding Cluster Project",
-  "the_number": "₹30,000-crore",
-  "why_it_matters": "In-principle nod supports 1.2 million gross tonnes annual shipbuilding capacity.",
-  "founder_takeaway": "Large-scale domestic manufacturing benefits heavily from strategic government infrastructure initiatives.",
+  "id": "5ea1d259a365",
+  "headline": "SEBI plans dedicated exchange for pre-IPO share trading",
+  "the_number": "-",
+  "why_it_matters": "A regulated venue could boost liquidity for pre-IPO investors and founders.",
+  "founder_takeaway": "Prepare for earlier secondary market liquidity and scrutiny before listing.",
   "sentiment": "Bullish",
   "category": "Policy",
   "sector_tags": [
+   "fintech",
    "other"
   ],
-  "companies": [],
+  "companies": [
+   "SEBI"
+  ],
   "geography": "India",
   "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/news/dugarajapatnam-gets-in-principle-nod-for-30-000-crore-shipbuilding-cluster-in-andhra-pradesh-check-its-plans-capacity-11794658893385.html",
-  "source": "Mint Companies",
-  "score": 7,
-  "date": "2026-11-14T19:21:00+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-14T19:53:34.374926+05:30"
- },
- {
-  "id": "7bc1cf27c9a1",
-  "headline": "Microsoft Restores Services After Global Outage Across 70 Countries",
-  "the_number": "-",
-  "why_it_matters": "Network capacity upgrade issue knocks Teams, Outlook, and Copilot offline.",
-  "founder_takeaway": "Implement rigorous deployment redundancy to avert wide-scale operational outages.",
-  "sentiment": "Neutral",
-  "category": "Big Tech/AI",
-  "sector_tags": [
-   "SaaS",
-   "AI"
-  ],
-  "companies": [
-   "Microsoft"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Watch",
+  "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 2,
-  "url": "https://www.livemint.com/companies/news/deeply-sorry-microsoft-restores-services-after-mega-outage-what-happened-and-which-apps-are-back-online-11794646245141.html",
-  "source": "Mint Companies",
-  "score": 7,
-  "date": "2026-11-14T14:33:10+05:30",
+  "url": "https://www.livemint.com/market/stock-market-news/sebi-planning-a-new-exchange-for-pre-ipo-shares-consultation-paper-to-be-released-soon-says-chairman-tuhin-kanta-11795865814182.html",
+  "source": "Mint Markets",
+  "score": 8,
+  "date": "2026-11-28T17:37:46+05:30",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-14T19:53:34.374926+05:30"
+  "first_seen": "2026-11-28T21:48:39.087683+05:30"
  },
  {
-  "id": "94c40444f4b8",
-  "headline": "Bharti Airtel Wants Mobile Tariffs Hiked To ₹350 Monthly",
-  "the_number": "₹350",
-  "why_it_matters": "Higher mobile tariffs will improve telecom industry ARPU and cash flows.",
-  "founder_takeaway": "Pricing power enables sustainable infrastructure investments amid inflation.",
-  "sentiment": "Bullish",
-  "category": "Policy",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Bharti Airtel"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/news/bharti-airtel-sunil-mittal-wants-mobile-tariff-hike-why-rs-350-monthly-12-per-day-cost-less-than-soap-pepsi-chips-packet-11794638826764.html",
-  "source": "Mint Companies",
-  "score": 7,
-  "date": "2026-11-14T14:08:21+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-14T19:53:34.374926+05:30"
- },
- {
-  "id": "d75219a3a724",
-  "headline": "BYD Clears Import Hurdle To Accelerate India Push",
-  "the_number": "2,500-unit",
-  "why_it_matters": "Removing import caps allows BYD to scale luxury EV offerings.",
-  "founder_takeaway": "Overcoming regulatory hurdles unlocks access to larger addressable markets.",
-  "sentiment": "Bullish",
-  "category": "Policy",
-  "sector_tags": [
-   "EV"
-  ],
-  "companies": [
-   "BYD"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/news/chinas-byd-clears-import-hurdle-looks-to-accelerate-india-push-11794562283540.html",
-  "source": "Mint Companies",
-  "score": 7,
-  "date": "2026-11-14T07:00:58+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-14T19:53:34.374926+05:30"
- },
- {
-  "id": "55e6abe3ff28",
-  "headline": "Noel Tata Opposes Listing Tata Sons To Protect Philanthropy",
+  "id": "9a72eaec14f0",
+  "headline": "Court permits Tata Sons board meeting on potential listing",
   "the_number": "-",
-  "why_it_matters": "A public listing could shift Tata's focus from philanthropy to profits.",
-  "founder_takeaway": "Public listing impacts governance, corporate culture, and stakeholder priorities.",
-  "sentiment": "Neutral",
+  "why_it_matters": "Legal approval clears hurdles for governance decisions on Tata's mega listing.",
+  "founder_takeaway": "Ensure robust legal readiness when orchestrating high-stakes board decisions.",
+  "sentiment": "Bullish",
   "category": "IPO",
   "sector_tags": [
    "other"
   ],
   "companies": [
-   "Tata Sons",
-   "Tata Trusts"
+   "Tata Sons"
   ],
   "geography": "India",
   "amount_usd_m": null,
-  "impact": "Watch",
+  "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://www.business-standard.com/companies/news/tata-sons-listing-will-change-tata-way-will-engage-with-regulators-noel-126111400705_1.html",
-  "source": "Business Standard Companies",
-  "score": 7,
-  "date": "2026-11-14T14:54:20+05:30",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWm9rMEFlTHoyWWxNNjBObmZCRVl6VVFzaWt0NGpfM052ejNpSDJidzdlSmd5dDVmSzRRM1JlcVptSDE5N09ReXJ4UEFmQ1YtWXJrYXZWMTZTWjRzZVBvN0lZNmlPZmxhS2RQTVdwQmpia18yeU40M1lCQWdWZHBRSkNYQzlrdmNndlB4YmhfVENVRFpRWUhFN0NPRXhxQXd4SEhMQzNXVS1YUXVQY0xmMW5WQU5PNS0tTHVjRTFROVhHcmJPMXI0d091R1g?oc=5",
+  "source": "Reuters (Google News)",
+  "score": 8,
+  "date": "2026-11-27T14:16:58+00:00",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-14T19:53:34.374926+05:30"
- },
- {
-  "id": "ae58f6416b3b",
-  "headline": "FirstCry Q2 Net Loss Narrows 75% To ₹12.6 Cr",
-  "the_number": "75%",
-  "why_it_matters": "Strong bottom-line improvement shows a clear trajectory toward overall profitability.",
-  "founder_takeaway": "Scale and operational efficiency help narrow net losses substantially.",
-  "sentiment": "Bullish",
-  "category": "Earnings",
-  "sector_tags": [
-   "D2C"
-  ],
-  "companies": [
-   "FirstCry",
-   "Brainbees Solutions"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://inc42.com/buzz/firstcry-q2-net-loss-narrows-75-yoy-to-%e2%82%b912-6-cr-revenue-up-14/",
-  "source": "Inc42",
-  "score": 7,
-  "date": "2026-11-14T11:10:21+00:00",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-14T19:53:34.374926+05:30"
- },
- {
-  "id": "561534583355",
-  "headline": "Zetwerk Q2 Loss Widens 43% Despite Revenue Growth",
-  "the_number": "₹88.1 Cr",
-  "why_it_matters": "Rising operating costs weigh heavily on margins despite expanding revenue.",
-  "founder_takeaway": "Topline revenue expansion does not guarantee an improving bottom line.",
-  "sentiment": "Bearish",
-  "category": "Earnings",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Zetwerk"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://inc42.com/buzz/zetwerks-q2-loss-jumps-43-yoy-to-%e2%82%b988-cr-revenue-up-18/",
-  "source": "Inc42",
-  "score": 7,
-  "date": "2026-11-13T12:02:23+00:00",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-14T19:53:34.374926+05:30"
- },
- {
-  "id": "d8969f1c5914",
-  "headline": "Paytm Shares Near IPO Price After Consistent Profits",
-  "the_number": "Rs 1,939.70",
-  "why_it_matters": "Consecutive profitable quarters and regulatory approvals drive stock recovery.",
-  "founder_takeaway": "Consistent operational profitability can restore battered public market valuations.",
-  "sentiment": "Bullish",
-  "category": "Earnings",
-  "sector_tags": [
-   "fintech"
-  ],
-  "companies": [
-   "Paytm",
-   "One 97 Communications"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://entrackr.com/news/paytm-shares-near-ipo-price-amid-mdr-rollout-and-6-consecutive-profitable-quarters-12806928",
-  "source": "Entrackr",
-  "score": 7,
-  "date": "2026-11-13T17:21:25+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-14T19:53:34.374926+05:30"
+  "first_seen": "2026-11-28T21:48:39.087683+05:30"
  },
  {
   "id": "01c36846999f",
@@ -15505,5 +15179,150 @@
   "archive_url": null,
   "unconfirmed": false,
   "first_seen": "2026-11-28T15:19:26.103565+05:30"
+ },
+ {
+  "id": "c0dfa87fef26",
+  "headline": "Bajaj family backs Nivara with major healthcare investment",
+  "the_number": "₹2,500-cr",
+  "why_it_matters": "Huge capital is pivoting healthcare delivery from hospitals to coordinated preventive care.",
+  "founder_takeaway": "Preventive and distributed healthcare models are attracting massive institutional capital.",
+  "sentiment": "Bullish",
+  "category": "Funding",
+  "sector_tags": [
+   "healthtech"
+  ],
+  "companies": [
+   "Nivara",
+   "Bajaj"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/news/looking-for-hospitals-near-me-wait-medical-services-will-come-to-you-bajajs-2-500-cr-bet-in-healthcare-innovation-11795853045677.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-11-28T13:44:11+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-11-28T21:48:39.087683+05:30"
+ },
+ {
+  "id": "0c57ac75c8f7",
+  "headline": "Groww launches multilingual AI assistant in over 20 languages",
+  "the_number": "20",
+  "why_it_matters": "AI-driven vernacular advisory bridges India's acute shortage of registered investment advisers.",
+  "founder_takeaway": "Leverage localized AI to scale advisory across underserved regional demographics.",
+  "sentiment": "Bullish",
+  "category": "Big Tech/AI",
+  "sector_tags": [
+   "fintech",
+   "AI"
+  ],
+  "companies": [
+   "Groww"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.business-standard.com/companies/news/groww-gr1-ai-assistant-family-accounts-daily-sips-bond-trading-126112800514_1.html",
+  "source": "Business Standard Companies",
+  "score": 7,
+  "date": "2026-11-28T15:57:14+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-11-28T21:48:39.087683+05:30"
+ },
+ {
+  "id": "a53084fcfb25",
+  "headline": "Masters' Union cuts over 350 jobs amid sales slowdown",
+  "the_number": "350",
+  "why_it_matters": "Edtech restructuring reflects sustained pressure on aggressive, sales-heavy education models.",
+  "founder_takeaway": "Avoid overhiring sales teams before establishing sustainable, non-push unit economics.",
+  "sentiment": "Bearish",
+  "category": "Layoffs",
+  "sector_tags": [
+   "edtech"
+  ],
+  "companies": [
+   "Masters' Union"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://yourstory.com/2026/11/masters-union-hit-widespread-job-cuts-employees-say",
+  "source": "YourStory",
+  "score": 7,
+  "date": "2026-11-27T11:37:36+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-11-28T21:48:39.087683+05:30"
+ },
+ {
+  "id": "7a876b832406",
+  "headline": "Global fashion brands reroute apparel orders to India",
+  "the_number": "-",
+  "why_it_matters": "Geopolitical unrest in neighboring hubs is accelerating manufacturing shift into India.",
+  "founder_takeaway": "Capitalize on supply chain diversification as global buyers seek alternatives.",
+  "sentiment": "Bullish",
+  "category": "Macro",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQWJhaVBEcEFiX2hwb0lHanFvdTJncnpwM3JVMEh6WTUxSmhaWjV6MHcwdGJueHd5M1pmcVB2VG9UbGxKbzlseklNR2FjNHFWMlFLbmxLQkxxeXptM1VWUVRkWngxS2dwNTVWTng2NXcyUlo4NHM5OFM3NWNsNUY2WkdJblJmcVFRaVV4X1IweXZQWUJya01ZVi1qc19IVjF1OGEtQU9aVDd0eW5xYnBkQkxhcWg0dHFUWEwyYzlPdkdqZw?oc=5",
+  "source": "Reuters (Google News)",
+  "score": 7,
+  "date": "2026-11-27T12:16:00+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-11-28T21:48:39.087683+05:30"
+ },
+ {
+  "id": "50e33afd3f0c",
+  "headline": "Adani Group Requests Approval to Invest in Airlines",
+  "the_number": "60 crore",
+  "why_it_matters": "Aims to integrate airport infrastructure directly with airline operations.",
+  "founder_takeaway": "Anticipated surge in air travel creates ecosystem expansion opportunities.",
+  "sentiment": "Bullish",
+  "category": "Policy",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Adani Group"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.business-standard.com/companies/news/adani-group-seeks-govt-approval-to-invest-in-airline-sector-says-cfo-126112701065_1.html",
+  "source": "Business Standard Companies",
+  "score": 7,
+  "date": "2026-11-27T21:15:06+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-11-28T21:48:39.087683+05:30"
  }
 ]
