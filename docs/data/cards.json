@@ -6774,121 +6774,36 @@
   "first_seen": "2026-11-29T21:55:29.450395+05:30"
  },
  {
-  "id": "3ba55c723745",
-  "headline": "Scott Bessent Urges Outside CEO for Nvidia After Scandal",
+  "id": "e27bd8efd105",
+  "headline": "Tata Sons Board to Discuss Listing Roadmap and Leadership",
   "the_number": "-",
-  "why_it_matters": "Governance and illicit chip sales allegations threaten Nvidia's market standing.",
-  "founder_takeaway": "Prioritize strict compliance controls across global distributor networks.",
-  "sentiment": "Neutral",
-  "category": "Big Tech/AI",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Nvidia"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/news/nvidia-needs-a-dramatic-shake-up-why-scott-bessent-wants-an-outsider-as-ceo-after-jensen-huang-scandal-11794766164762.html",
-  "source": "Mint Companies",
-  "score": 7,
-  "date": "2026-11-16T00:02:18+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-16T00:55:43.475568+05:30"
- },
- {
-  "id": "df6c95228eaa",
-  "headline": "Qualcomm May Cut 1,000 Employees in India",
-  "the_number": "1,000",
-  "why_it_matters": "Reflects continuing tech sector layoffs impacting domestic Indian engineering workforce.",
-  "founder_takeaway": "Plan restructuring thoughtfully with transparent severance frameworks.",
-  "sentiment": "Bearish",
-  "category": "Layoffs",
+  "why_it_matters": "Market listing roadmap could unlock massive value across Tata Group companies.",
+  "founder_takeaway": "Clear listing roadmaps provide market certainty and investor clarity.",
+  "sentiment": "Bullish",
+  "category": "IPO",
   "sector_tags": [
    "other"
   ],
   "companies": [
-   "Qualcomm"
+   "TCS",
+   "Tata Steel",
+   "Tata Motors",
+   "Tata Sons"
   ],
   "geography": "India",
   "amount_usd_m": null,
-  "impact": "Watch",
+  "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/news/qualcomm-layoffs-who-gets-4-months-salary-and-extra-compensation-under-reported-exit-deal-11794758015590.html",
-  "source": "Mint Companies",
-  "score": 7,
-  "date": "2026-11-15T21:33:24+05:30",
+  "url": "https://www.livemint.com/market/stock-market-news/tcs-tata-steel-tata-motors-shares-in-top-focus-on-mon-nov-30-amid-important-tata-sons-board-meeting-agenda-details-11795963156999.html",
+  "source": "Mint Markets",
+  "score": 8,
+  "date": "2026-11-29T20:45:00+05:30",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-16T00:55:43.475568+05:30"
- },
- {
-  "id": "b94271f4af7c",
-  "headline": "US Pushes Stricter AI Chip Export Curbs on China",
-  "the_number": "-",
-  "why_it_matters": "Bipartisan US bills may restrict global AI hardware access further.",
-  "founder_takeaway": "Prepare contingency plans for cross-border supply chain restrictions.",
-  "sentiment": "Neutral",
-  "category": "Policy",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/jensen-huang-controversy-triggers-fresh-us-push-to-block-advanced-ai-chip-exports-to-china-report-11794745222099.html",
-  "source": "Mint Companies",
-  "score": 7,
-  "date": "2026-11-15T18:28:19+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-16T00:55:43.475568+05:30"
- },
- {
-  "id": "9174ed81aa0b",
-  "headline": "Eternal Reassesses 2030 EV Target Amid Rapid Growth",
-  "the_number": "100 per cent",
-  "why_it_matters": "EV ecosystem limitations pose execution challenges for quick commerce scale.",
-  "founder_takeaway": "Match ambitious ESG targets to supply chain realities.",
-  "sentiment": "Neutral",
-  "category": "Big Tech/AI",
-  "sector_tags": [
-   "quick commerce",
-   "EV"
-  ],
-  "companies": [
-   "Zomato",
-   "Blinkit",
-   "Eternal"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://www.business-standard.com/companies/news/zomato-parent-eternal-reworks-2030-ev-delivery-target-amid-fleet-expansion-126111500167_1.html",
-  "source": "Business Standard Companies",
-  "score": 7,
-  "date": "2026-11-15T11:45:48+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-16T00:55:43.475568+05:30"
+  "first_seen": "2026-11-30T02:54:11.678638+05:30"
  },
  {
   "id": "540cf8286fde",
@@ -15352,5 +15267,138 @@
   "archive_url": null,
   "unconfirmed": false,
   "first_seen": "2026-11-29T21:55:29.450395+05:30"
+ },
+ {
+  "id": "b7936f2bd1c1",
+  "headline": "Tata Steel Evaluates Changes to APL Apollo Deal",
+  "the_number": "₹28,000-crore",
+  "why_it_matters": "Shareholder pushback and regulatory scrutiny can reshape major corporate acquisitions.",
+  "founder_takeaway": "Ensure deal structures align closely with shareholder and regulatory expectations.",
+  "sentiment": "Bearish",
+  "category": "M&A",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Tata Steel",
+   "APL Apollo",
+   "Sebi"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/news/tata-steel-board-to-weigh-changes-to-apl-apollo-deal-open-offer-extended-11795968567282.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-11-29T22:04:13+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-11-30T02:54:11.678638+05:30"
+ },
+ {
+  "id": "6362eb81b9da",
+  "headline": "Cars24 AI Unit Deployment Inc. Explores External Funding",
+  "the_number": "$5-20 million",
+  "why_it_matters": "Developing high-margin AI software helps offset thin-margin retail businesses.",
+  "founder_takeaway": "Incubate higher-margin technology ventures to complement low-margin core operations.",
+  "sentiment": "Bullish",
+  "category": "Funding",
+  "sector_tags": [
+   "AI",
+   "SaaS"
+  ],
+  "companies": [
+   "Cars24",
+   "Deployment Inc.",
+   "SoftBank",
+   "Peak XV",
+   "DST Global"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/cars24-fundraise-ai-venture-deployment-inc-11795956262671.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-11-29T20:13:41+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-11-30T02:54:11.678638+05:30"
+ },
+ {
+  "id": "73dcb532c3a2",
+  "headline": "Delhivery Initiates Arbitration Over Ecom Express Acquisition Claims",
+  "the_number": "Rs 51.88 Cr",
+  "why_it_matters": "Post-acquisition indemnity claims protect buyers from undisclosed transaction losses.",
+  "founder_takeaway": "Robust indemnification clauses are vital in post-merger risk management.",
+  "sentiment": "Bearish",
+  "category": "M&A",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Delhivery",
+   "Ecom Express",
+   "British International Investment PLC",
+   "Eaglebay Investment Ltd",
+   "PG Esmeralda Pte Ltd",
+   "Warburg Pincus"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://yourstory.com/2026/11/delhivery-takes-ecom-express-sellers-to-arbitration-over-rs-5188-cr-claims",
+  "source": "YourStory",
+  "score": 7,
+  "date": "2026-11-28T16:18:20+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-11-30T02:54:11.678638+05:30"
+ },
+ {
+  "id": "fbd59acf27cc",
+  "headline": "Indian AI Startup Rocket Shuts Down After Canceled Round",
+  "the_number": "-",
+  "why_it_matters": "Canceled funding rounds can abruptly terminate high-potential early-stage tech ventures.",
+  "founder_takeaway": "Maintain extended runway buffer; committed rounds can still fall through.",
+  "sentiment": "Bearish",
+  "category": "Big Tech/AI",
+  "sector_tags": [
+   "AI",
+   "SaaS"
+  ],
+  "companies": [
+   "Rocket",
+   "Lovable",
+   "Replit",
+   "Accel",
+   "Salesforce Ventures"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+  "source": "TechCrunch",
+  "score": 7,
+  "date": "2026-11-29T15:36:00+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-11-30T02:54:11.678638+05:30"
  }
 ]
