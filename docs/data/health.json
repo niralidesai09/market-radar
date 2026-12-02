@@ -1,81 +1,81 @@
 {
  "RBI Press Releases": {
-  "fails": 1,
-  "last_ok": "2026-12-01T09:32:02.961719+05:30",
+  "fails": 0,
+  "last_ok": "2026-12-02T10:19:17.445643+05:30",
   "error": "FAIL HTTP Error 418: Unknown Code"
  },
  "RBI Notifications": {
-  "fails": 1,
-  "last_ok": "2026-12-01T09:32:02.961719+05:30",
+  "fails": 0,
+  "last_ok": "2026-12-02T10:19:17.445643+05:30",
   "error": "FAIL HTTP Error 418: Unknown Code"
  },
  "SEBI": {
   "fails": 0,
-  "last_ok": "2026-12-02T00:12:54.664191+05:30",
+  "last_ok": "2026-12-02T10:19:17.445643+05:30",
   "error": "FAIL <urlopen error [Errno -3] Temporary failure in nam"
  },
  "PIB": {
   "fails": 0,
-  "last_ok": "2026-12-02T00:12:54.664191+05:30",
+  "last_ok": "2026-12-02T10:19:17.445643+05:30",
   "error": "FAIL <urlopen error [Errno -5] No address associated wi"
  },
  "NSE Announcements": {
-  "fails": 1,
-  "last_ok": "2026-12-01T09:32:02.961719+05:30",
+  "fails": 0,
+  "last_ok": "2026-12-02T10:19:17.445643+05:30",
   "error": "0"
  },
  "Economic Times Startups": {
   "fails": 0,
-  "last_ok": "2026-12-02T00:12:54.664191+05:30"
+  "last_ok": "2026-12-02T10:19:17.445643+05:30"
  },
  "Economic Times Markets": {
   "fails": 0,
-  "last_ok": "2026-12-02T00:12:54.664191+05:30"
+  "last_ok": "2026-12-02T10:19:17.445643+05:30"
  },
  "Economic Times Tech": {
   "fails": 0,
-  "last_ok": "2026-12-02T00:12:54.664191+05:30"
+  "last_ok": "2026-12-02T10:19:17.445643+05:30"
  },
  "Mint Companies": {
   "fails": 0,
-  "last_ok": "2026-12-02T00:12:54.664191+05:30"
+  "last_ok": "2026-12-02T10:19:17.445643+05:30"
  },
  "Mint Markets": {
   "fails": 0,
-  "last_ok": "2026-12-02T00:12:54.664191+05:30"
+  "last_ok": "2026-12-02T10:19:17.445643+05:30"
  },
  "Business Standard Companies": {
   "fails": 0,
-  "last_ok": "2026-12-02T00:12:54.664191+05:30"
+  "last_ok": "2026-12-02T10:19:17.445643+05:30"
  },
  "Business Standard Markets": {
   "fails": 0,
-  "last_ok": "2026-12-02T00:12:54.664191+05:30",
+  "last_ok": "2026-12-02T10:19:17.445643+05:30",
   "error": "FAIL not well-formed (invalid token): line 310, column "
  },
  "Inc42": {
   "fails": 0,
-  "last_ok": "2026-12-02T00:12:54.664191+05:30",
+  "last_ok": "2026-12-02T10:19:17.445643+05:30",
   "error": "FAIL no element found: line 1, column 0"
  },
  "Entrackr": {
   "fails": 0,
-  "last_ok": "2026-12-02T00:12:54.664191+05:30"
+  "last_ok": "2026-12-02T10:19:17.445643+05:30"
  },
  "YourStory": {
   "fails": 0,
-  "last_ok": "2026-12-02T00:12:54.664191+05:30"
+  "last_ok": "2026-12-02T10:19:17.445643+05:30"
  },
  "TechCrunch": {
   "fails": 0,
-  "last_ok": "2026-12-02T00:12:54.664191+05:30"
+  "last_ok": "2026-12-02T10:19:17.445643+05:30"
  },
  "Reuters (Google News)": {
   "fails": 0,
-  "last_ok": "2026-12-02T00:12:54.664191+05:30"
+  "last_ok": "2026-12-02T10:19:17.445643+05:30"
  },
  "Startup India / DPIIT (Google News)": {
   "fails": 0,
-  "last_ok": "2026-12-02T00:12:54.664191+05:30"
+  "last_ok": "2026-12-02T10:19:17.445643+05:30"
  }
 }
