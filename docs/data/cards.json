@@ -1312,6 +1312,125 @@
   "first_seen": "2026-12-03T05:24:37.053038+05:30"
  },
  {
+  "id": "1a891fa8a5f8",
+  "headline": "Warren Buffett Dies at 96 After Building Trillion-Dollar Empire",
+  "the_number": "$1 trillion",
+  "why_it_matters": "Marks the end of an era for global value investing.",
+  "founder_takeaway": "Disciplined, long-term capital allocation compounds sustained generational wealth.",
+  "sentiment": "Neutral",
+  "category": "Macro",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Berkshire Hathaway"
+  ],
+  "geography": "Global",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/warren-buffett-legendary-investor-and-oracle-of-omaha-goes-quiet/articleshow/136397375.cms",
+  "source": "Economic Times Markets",
+  "score": 9,
+  "date": "2026-12-03T07:42:37+05:30",
+  "unc_number": false,
+  "raw_impact": "Big Move",
+  "archive_url": null,
+  "unconfirmed": true,
+  "first_seen": "2026-12-03T14:46:23.199094+05:30"
+ },
+ {
+  "id": "276fa29c3d59",
+  "headline": "Razorpay Files Updated IPO Papers With ₹2,700 Cr Fresh Issue",
+  "the_number": "₹2,700 crore",
+  "why_it_matters": "Key milestone for Indian fintech IPO exits by marquee investors.",
+  "founder_takeaway": "Plan secondary liquidity alongside fresh capital for public offerings.",
+  "sentiment": "Bullish",
+  "category": "IPO",
+  "sector_tags": [
+   "fintech"
+  ],
+  "companies": [
+   "Razorpay",
+   "Tiger Global",
+   "Ribbit Capital",
+   "Mastercard"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Big Move",
+  "source_badge": "Verified media",
+  "covered_by_count": 5,
+  "url": "https://www.livemint.com/companies/razorpay-files-updated-papers-for-ipo-tiger-global-ribbit-mastercard-among-selling-shareholders-11796272504856.html",
+  "source": "Mint Companies",
+  "score": 9,
+  "date": "2026-12-03T10:57:03+05:30",
+  "unc_number": false,
+  "raw_impact": "Big Move",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-03T14:46:23.199094+05:30"
+ },
+ {
+  "id": "348f9f445a23",
+  "headline": "Flipkart Names PhonePe Chair Rohit Bhagat as Next CEO",
+  "the_number": "-",
+  "why_it_matters": "Leadership transition at India's largest e-commerce incumbent.",
+  "founder_takeaway": "Orderly leadership handoffs maintain institutional and board stability.",
+  "sentiment": "Neutral",
+  "category": "Big Tech/AI",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Flipkart",
+   "PhonePe",
+   "Walmart"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Big Move",
+  "source_badge": "Verified media",
+  "covered_by_count": 6,
+  "url": "https://inc42.com/buzz/flipkart-picks-phonepe-chair-rohit-bhagat-to-succeed-kalyan-krishnamurthy/",
+  "source": "Inc42",
+  "score": 9,
+  "date": "2026-12-03T04:59:42+00:00",
+  "unc_number": false,
+  "raw_impact": "Big Move",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-03T14:46:23.199094+05:30"
+ },
+ {
+  "id": "c1e9485e47f0",
+  "headline": "Azim Premji Commits $1.5 Billion for AI and Hardware Bets",
+  "the_number": "$1.5 billion",
+  "why_it_matters": "Massive private capital commitment toward frontier AI and deep tech.",
+  "founder_takeaway": "Capital intensity in AI attracts dedicated multi-billion-dollar sponsor funds.",
+  "sentiment": "Bullish",
+  "category": "Funding",
+  "sector_tags": [
+   "AI"
+  ],
+  "companies": [],
+  "geography": "India",
+  "amount_usd_m": 1500.0,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbUY0OVl1M0Vwa0lqUlZLalQ2ejItZXc3S0JCLTZNM0tNRHF1dEpZcjBDUnQ0YTNZaV90aUlHYjdha3o2M0dXTklVcHlhRXlJeW9tLXRHcjc4QlktTEJ6Sjc4Xzh6R2Rqa0xobEs0NlNXOVZoLXFYOVFZN0dKS2ZjNjlJQzJtRkhuQjhoazEtYkF6WWMtaWQwd1RSZllqdlFxdkl0YVFBb2gtWHBvUGxFelBGQ0NEU0dDZ3BRdDZXcw?oc=5",
+  "source": "Reuters (Google News)",
+  "score": 9,
+  "date": "2026-12-02T13:01:51+00:00",
+  "unc_number": false,
+  "raw_impact": "Big Move",
+  "archive_url": null,
+  "unconfirmed": true,
+  "first_seen": "2026-12-03T14:46:23.199094+05:30"
+ },
+ {
   "id": "d1eb09702870",
   "headline": "Mahanadi Coalfields opens Rs 8,981 Cr IPO",
   "the_number": "Rs 8,981 cr",
@@ -6890,6 +7009,251 @@
   "archive_url": null,
   "unconfirmed": false,
   "first_seen": "2026-12-03T05:24:37.053038+05:30"
+ },
+ {
+  "id": "61d8aa2d2fdf",
+  "headline": "Mahavitaran Files DRHP for ₹10,000 Crore IPO",
+  "the_number": "Rs 10,000 crore",
+  "why_it_matters": "Massive public capital infusion targeting debt reduction for utilities.",
+  "founder_takeaway": "Public equity markets are viable for balance-sheet de-leveraging.",
+  "sentiment": "Neutral",
+  "category": "IPO",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Mahavitaran",
+   "MSEDCL"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/state-owned-mahavitaran-files-drhp-for-ipo-worth-up-to-rs-10000-crore/slideshow/136403174.cms",
+  "source": "Economic Times Markets",
+  "score": 8,
+  "date": "2026-12-03T10:48:35+05:30",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-03T14:46:23.199094+05:30"
+ },
+ {
+  "id": "f07fea997ea3",
+  "headline": "Jio and Accenture Launch $480 Million AI Products Venture",
+  "the_number": "$480 million",
+  "why_it_matters": "Strategic tie-up to build enterprise AI products for Western markets.",
+  "founder_takeaway": "Strategic 50-50 partnerships accelerate go-to-market in foreign territories.",
+  "sentiment": "Bullish",
+  "category": "Funding",
+  "sector_tags": [
+   "AI"
+  ],
+  "companies": [
+   "Jio Platforms",
+   "Accenture"
+  ],
+  "geography": "India",
+  "amount_usd_m": 480.0,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 2,
+  "url": "https://www.livemint.com/companies/news/worth-480-million-what-will-jio-and-accenture-s-artificial-intelligence-venture-spend-its-money-on-11796279000262.html",
+  "source": "Mint Companies",
+  "score": 8,
+  "date": "2026-12-03T11:57:27+05:30",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-03T14:46:23.199094+05:30"
+ },
+ {
+  "id": "e03f700d7831",
+  "headline": "Jio Platforms and Accenture Create $480 Million AI Venture",
+  "the_number": "$480 million",
+  "why_it_matters": "Jio and Accenture partner with equal investment to target global enterprise AI.",
+  "founder_takeaway": "Global partnerships enable massive scale and international enterprise access.",
+  "sentiment": "Bullish",
+  "category": "Big Tech/AI",
+  "sector_tags": [
+   "AI"
+  ],
+  "companies": [
+   "Jio Platforms",
+   "Accenture"
+  ],
+  "geography": "Global",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 3,
+  "url": "https://www.business-standard.com/companies/news/jio-platforms-accenture-join-hands-to-set-up-480-million-ai-venture-126120200800_1.html",
+  "source": "Business Standard Companies",
+  "score": 8,
+  "date": "2026-12-02T16:57:04+05:30",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-03T14:46:23.199094+05:30"
+ },
+ {
+  "id": "f19e088b3b41",
+  "headline": "InCred Holdings IPO Opens December 9 as KKR Offloads",
+  "the_number": "4 Cr Shares",
+  "why_it_matters": "Parent of lending unicorn launches public issue with key investor exit.",
+  "founder_takeaway": "Secondary sales during IPOs provide essential liquidity for early backers.",
+  "sentiment": "Bullish",
+  "category": "IPO",
+  "sector_tags": [
+   "fintech"
+  ],
+  "companies": [
+   "InCred Holdings",
+   "InCred Finance",
+   "KKR"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://inc42.com/buzz/incred-holdings-ipo-to-open-on-december-9-kkr-to-offload-4-cr-shares/",
+  "source": "Inc42",
+  "score": 8,
+  "date": "2026-12-03T07:34:17+00:00",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-03T14:46:23.199094+05:30"
+ },
+ {
+  "id": "3469e2637c2e",
+  "headline": "Resilient Asset Management Sells ₹2,233.10 Crore Paytm Shares",
+  "the_number": "₹2,233.10 Cr",
+  "why_it_matters": "Major promoter-backed entity offloads significant Paytm stake via block deal.",
+  "founder_takeaway": "Large block deals by leadership can shift market float quickly.",
+  "sentiment": "Neutral",
+  "category": "Big Tech/AI",
+  "sector_tags": [
+   "fintech"
+  ],
+  "companies": [
+   "Paytm",
+   "Resilient Asset Management"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://inc42.com/buzz/paytm-shares-fall-4-6-after-vijay-shekhar-sharma-owned-entity-proposes-stake-sale/",
+  "source": "Inc42",
+  "score": 8,
+  "date": "2026-12-02T15:25:52+00:00",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-03T14:46:23.199094+05:30"
+ },
+ {
+  "id": "60d223cbafac",
+  "headline": "Azim Premji to Infuse $1.5B Into Premji Invest Fund",
+  "the_number": "$1.5B",
+  "why_it_matters": "Premji Invest's fifth fund will back artificial intelligence and hardware.",
+  "founder_takeaway": "Substantial private capital is deploying heavily into deeptech and hardware.",
+  "sentiment": "Bullish",
+  "category": "Funding",
+  "sector_tags": [
+   "AI",
+   "other"
+  ],
+  "companies": [
+   "Premji Invest"
+  ],
+  "geography": "India",
+  "amount_usd_m": 1500,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://yourstory.com/2026/12/azim-premji-to-infuse-15-billion-into-his-investment-firm-premji-invest-report",
+  "source": "YourStory",
+  "score": 8,
+  "date": "2026-12-02T15:02:19+00:00",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-03T14:46:23.199094+05:30"
+ },
+ {
+  "id": "2cb5dbf06e9a",
+  "headline": "Tiger Global in Talks for BharatPe Funding at Cut Valuation",
+  "the_number": "$100 million",
+  "why_it_matters": "BharatPe pursues $100 million round facing steep valuation cuts from investors.",
+  "founder_takeaway": "Market corrections can force dual-tiered valuations and significant down rounds.",
+  "sentiment": "Bearish",
+  "category": "Funding",
+  "sector_tags": [
+   "fintech"
+  ],
+  "companies": [
+   "Tiger Global",
+   "BharatPe"
+  ],
+  "geography": "India",
+  "amount_usd_m": 100,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+  "source": "TechCrunch",
+  "score": 8,
+  "date": "2026-12-03T05:00:00+00:00",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-03T14:46:23.199094+05:30"
+ },
+ {
+  "id": "cc76dff192d4",
+  "headline": "Simplismart Set to Raise $42 Million Led by Peak XV",
+  "the_number": "$42 Mn",
+  "why_it_matters": "Generative AI startup secures substantial capital at a $243M valuation.",
+  "founder_takeaway": "Strong GenAI solutions attract major multi-stage VC backing.",
+  "sentiment": "Bullish",
+  "category": "Funding",
+  "sector_tags": [
+   "AI"
+  ],
+  "companies": [
+   "Simplismart",
+   "Peak XV",
+   "Accel",
+   "Dallas Ventures",
+   "Shastra VC",
+   "Mehta Alternative Fund"
+  ],
+  "geography": "India",
+  "amount_usd_m": 42,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
+  "source": "Entrackr",
+  "score": 8,
+  "date": "2026-12-03T12:29:46+05:30",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-03T14:46:23.199094+05:30"
  },
  {
   "id": "777d193d22a8",
@@ -14839,5 +15203,99 @@
   "archive_url": null,
   "unconfirmed": false,
   "first_seen": "2026-12-03T05:24:37.053038+05:30"
+ },
+ {
+  "id": "91cd128206db",
+  "headline": "Tata Sons IPO Faces Conversion Dispute Between Key Stakeholders",
+  "the_number": "-",
+  "why_it_matters": "Tata Sons public listing blocked by procedural private-to-public corporate conversion dispute.",
+  "founder_takeaway": "Public listing plans require absolute internal stakeholder alignment on structure.",
+  "sentiment": "Neutral",
+  "category": "IPO",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Tata Sons",
+   "Tata Trusts"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/news/tata-sons-ipo-row-explained-why-n-chandrasekaran-s-casting-vote-faces-a-legal-roadblock-what-happens-next-11796283324193.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-12-03T13:49:05+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-03T14:46:23.199094+05:30"
+ },
+ {
+  "id": "269a29be5a1c",
+  "headline": "FarMart Raises $35 Million to Scale Food Business",
+  "the_number": "$35 million",
+  "why_it_matters": "Agritech firm secures capital to expand sourcing network and private-label foods.",
+  "founder_takeaway": "Private-label expansion provides attractive revenue channels to secure investor funding.",
+  "sentiment": "Bullish",
+  "category": "Funding",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "FarMart",
+   "Impact Fund Denmark",
+   "Orios Venture Partners"
+  ],
+  "geography": "India",
+  "amount_usd_m": 35,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/start-ups/farmart-raises-35-million-from-impact-fund-denmark-orios-venture-partners-11796191420806.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-12-03T06:00:43+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-03T14:46:23.199094+05:30"
+ },
+ {
+  "id": "014befd02e29",
+  "headline": "Tencent May Shift Half of $4.2B Nvidia Budget",
+  "the_number": "$4.2 billion",
+  "why_it_matters": "US restrictions force Chinese tech giants toward domestic AI chips.",
+  "founder_takeaway": "Geopolitical tech curbs can drastically reshape supply chains.",
+  "sentiment": "Neutral",
+  "category": "Big Tech/AI",
+  "sector_tags": [
+   "AI"
+  ],
+  "companies": [
+   "Tencent",
+   "Nvidia",
+   "Alibaba",
+   "TikTok",
+   "ByteDance"
+  ],
+  "geography": "Global",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/news/chinas-ai-race-why-tencent-may-shift-half-of-its-4-2-billion-nvidia-budget-and-whats-its-alibaba-tiktok-connection-11796211701786.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-12-02T19:21:45+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-03T14:46:23.199094+05:30"
  }
 ]
