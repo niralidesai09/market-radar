@@ -1,35 +1,5 @@
 [
  {
-  "id": "ba802184490a",
-  "headline": "Anthropic raises record $81 billion in massive public listing",
-  "the_number": "$81 billion",
-  "why_it_matters": "Anthropic's record IPO valuation shows unprecedented public market appetite for AI.",
-  "founder_takeaway": "Massive public capital exists for leading, scalable AI foundation models.",
-  "sentiment": "Bullish",
-  "category": "IPO",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Anthropic",
-   "SpaceX"
-  ],
-  "geography": "Global",
-  "amount_usd_m": 81000,
-  "impact": "Big Move",
-  "source_badge": "Verified media",
-  "covered_by_count": 8,
-  "url": "https://www.livemint.com/companies/news/anthropic-ipo-raises-81-billion-at-1-75-trillion-valuation-numbers-that-explain-the-record-listing-11795138451629.html",
-  "source": "Mint Companies",
-  "score": 10,
-  "date": "2026-11-20T07:18:54+05:30",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-20T21:46:38.699150+05:30"
- },
- {
   "id": "383d3562e2f8",
   "headline": "CrowdStrike acquires Zscaler for $44 billion",
   "the_number": "$44 billion",
@@ -86,65 +56,6 @@
   "archive_url": null,
   "unconfirmed": true,
   "first_seen": "2026-12-04T21:42:46.430680+05:30"
- },
- {
-  "id": "b0af1fcaca36",
-  "headline": "Urban Company raises ₹2,500 crore via institutional placement",
-  "the_number": "₹2,500 Cr",
-  "why_it_matters": "Massive institutional oversubscription shows strong investor trust in home services.",
-  "founder_takeaway": "Profitable market leaders can attract massive qualified institutional placement interest.",
-  "sentiment": "Bullish",
-  "category": "Funding",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Urban Company"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Big Move",
-  "source_badge": "Verified media",
-  "covered_by_count": 3,
-  "url": "https://inc42.com/buzz/urban-company-raises-%e2%82%b92500-cr-via-qip-draws-bids-worth-over-%e2%82%b915000-cr/",
-  "source": "Inc42",
-  "score": 9,
-  "date": "2026-11-20T04:43:19+00:00",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-20T21:46:38.699150+05:30"
- },
- {
-  "id": "789e0cd84383",
-  "headline": "Anthropic Debuts on Nasdaq at $1.5 Trillion Valuation",
-  "the_number": "$1.5 trillion",
-  "why_it_matters": "Delivers massive venture liquidity to fuel future AI investments.",
-  "founder_takeaway": "Historic valuations are achievable with massive market momentum.",
-  "sentiment": "Bullish",
-  "category": "IPO",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Anthropic",
-   "Nasdaq"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Big Move",
-  "source_badge": "Verified media",
-  "covered_by_count": 8,
-  "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropics-1-5-trillion-debut-rewrites-venture-capitals-playbook/articleshow/136010952.cms",
-  "source": "Economic Times Tech",
-  "score": 9,
-  "date": "2026-11-20T08:28:04+05:30",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-21T02:53:53.747810+05:30"
  },
  {
   "id": "c790e0bf107e",
@@ -1578,390 +1489,33 @@
   "first_seen": "2026-12-04T21:42:46.430680+05:30"
  },
  {
-  "id": "e52880aeb74e",
-  "headline": "Anthropic closes day one with $1.75 trillion valuation",
-  "the_number": "$1.75 trillion",
-  "why_it_matters": "AI safety concerns co-exist alongside record-breaking commercial valuation milestones.",
-  "founder_takeaway": "Mission-driven safety positioning can thrive alongside explosive commercial market capitalization.",
-  "sentiment": "Bullish",
-  "category": "Big Tech/AI",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Anthropic"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 3,
-  "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropics-ipo-caps-explosive-growth-period-for-ai-startup-filled-with-contradictions/articleshow/136017308.cms",
-  "source": "Economic Times Tech",
-  "score": 8,
-  "date": "2026-11-20T12:33:48+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-20T21:46:38.699150+05:30"
- },
- {
-  "id": "6b6d7f3fced3",
-  "headline": "Gadkari pushes private bike taxi integration across Indian states",
-  "the_number": "15-20 crore",
-  "why_it_matters": "Opening private two-wheelers could dramatically scale ride-hailing supply and employment.",
-  "founder_takeaway": "Advocating for progressive state-level policies expands gig-economy operational scale.",
-  "sentiment": "Bullish",
-  "category": "Policy",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Rapido",
-   "Ola",
-   "Uber"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://www.livemint.com/companies/news/nitin-gadkari-bats-for-allowing-private-two-wheelers-as-rapido-ola-bike-taxis-how-will-the-move-help-20-crore-people-11795175870084.html",
-  "source": "Mint Companies",
-  "score": 8,
-  "date": "2026-11-20T18:27:14+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-20T21:46:38.699150+05:30"
- },
- {
-  "id": "c1d48d7919f6",
-  "headline": "SEBI proposes easing additional disclosure rules for FPIs",
-  "the_number": "-",
-  "why_it_matters": "Relaxing regulatory burdens could boost foreign capital flows into Indian bourses.",
-  "founder_takeaway": "Watch shifting compliance frameworks to understand foreign institutional capital availability.",
-  "sentiment": "Bullish",
-  "category": "Policy",
-  "sector_tags": [
-   "fintech"
-  ],
-  "companies": [
-   "SEBI",
-   "NSE",
-   "BSE"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 3,
-  "url": "https://www.livemint.com/market/stock-market-news/gold-prices-near-14-month-low-what-does-sharp-price-crash-mean-for-titan-kalyan-pc-jeweller-other-jewellery-stocksg-11795184261882.html",
-  "source": "Mint Markets",
-  "score": 8,
-  "date": "2026-11-20T21:28:10+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-20T21:46:38.699150+05:30"
- },
- {
-  "id": "c251fd94613b",
-  "headline": "Supreme Court Clears Bike Taxi Services in Karnataka",
-  "the_number": "-",
-  "why_it_matters": "Dismissal of Karnataka's appeal safeguards bike taxi business models.",
-  "founder_takeaway": "Favorable court rulings provide crucial regulatory relief in mobility.",
-  "sentiment": "Bullish",
-  "category": "Policy",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://yourstory.com/2026/11/bike-taxi-services-karnataka-supreme-court-ruling",
-  "source": "YourStory",
-  "score": 8,
-  "date": "2026-11-20T12:48:10+00:00",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-20T21:46:38.699150+05:30"
- },
- {
-  "id": "e3a5bfebf397",
-  "headline": "Bending Spoons Buys Mailchimp for $3.68 Billion",
-  "the_number": "$3.68 billion",
-  "why_it_matters": "Mailchimp sells at a steep discount to Intuit's acquisition.",
-  "founder_takeaway": "SaaS valuations can compress significantly during tech market corrections.",
-  "sentiment": "Neutral",
-  "category": "M&A",
-  "sector_tags": [
-   "SaaS"
-  ],
-  "companies": [
-   "Bending Spoons",
-   "Mailchimp",
-   "Intuit"
-  ],
-  "geography": "Global",
-  "amount_usd_m": 3680,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://techcrunch.com/2026/11/20/bending-spoons-buys-mailchimp-for-3-68-billion/",
-  "source": "TechCrunch",
-  "score": 8,
-  "date": "2026-11-20T16:16:06+00:00",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-20T21:46:38.699150+05:30"
- },
- {
-  "id": "6c7386711b10",
-  "headline": "Jensen Huang Ousted from Nvidia Amid Culture Questions",
-  "the_number": "-",
-  "why_it_matters": "Executive shakeup at AI chipmaker highlights internal leadership scrutiny.",
-  "founder_takeaway": "Management styles built on fear create serious long-term liabilities.",
-  "sentiment": "Neutral",
-  "category": "Big Tech/AI",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Nvidia"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://techcrunch.com/2026/11/20/behind-jensen-huangs-exit-questions-about-a-management-style-reportedly-built-on-fear/",
-  "source": "TechCrunch",
-  "score": 8,
-  "date": "2026-11-20T13:25:00+00:00",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-20T21:46:38.699150+05:30"
- },
- {
-  "id": "4dca5c187421",
-  "headline": "J.P. Morgan Sees Three More Fed Rate Hikes",
-  "the_number": "-",
-  "why_it_matters": "Persistent inflation threatens to keep borrowing costs elevated longer.",
-  "founder_takeaway": "Plan for sustained high interest rates when managing runway.",
+  "id": "99963c116c5d",
+  "headline": "RBI Repo Rate Hike to 6% Drags Bonds Lower",
+  "the_number": "6%",
+  "why_it_matters": "Sharp 50 bps hike pushes bond yields and swap rates higher.",
+  "founder_takeaway": "Debt financing gets more expensive as monetary tightening extends.",
   "sentiment": "Bearish",
   "category": "Macro",
   "sector_tags": [
    "other"
   ],
   "companies": [
-   "J.P. Morgan"
+   "RBI"
   ],
-  "geography": "Global",
+  "geography": "India",
   "amount_usd_m": null,
-  "impact": "Notable",
+  "impact": "Big Move",
   "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWkZwc3MzeGxPMldOWGxwZnk4UFBSWGtfVC1pTnBnQXVRZzBrNTBzdGxCc05WSU5KNjVoTk1XSm82Q2UxSms1WnhkT05tTG5xU3JULWRtUTVOSlpmeXgyNTFWRVVOX1BTS3ZNaDZEendqbkJJNXlMSndLb0JiQjJ0dEhnMWs3bm5RX0hDNTZ4SVlaamJTU2ZDZVJ1VG8ycVpNdXR3NFdKMHhDVjdlUWMyWmhwVQ?oc=5",
-  "source": "Reuters (Google News)",
-  "score": 8,
-  "date": "2026-11-19T18:53:15+00:00",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-20T21:46:38.699150+05:30"
- },
- {
-  "id": "f4a5601b6616",
-  "headline": "Nasdaq Drops 5%, Erasing All 2026 Gains",
-  "the_number": "5%",
-  "why_it_matters": "Tech rout and corrections threaten broader market liquidity.",
-  "founder_takeaway": "Public market downturns can quickly impact startup valuations.",
-  "sentiment": "Bearish",
-  "category": "Macro",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Nasdaq"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-tesla-anthropic-claude-nvidia-micron-meta-ai-stocks-fed-rate-hike-inflation-treasury-yield-news-20th-november-2026/liveblog/136028991.cms",
+  "covered_by_count": 3,
+  "url": "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms",
   "source": "Economic Times Markets",
-  "score": 8,
-  "date": "2026-11-20T18:39:00+05:30",
+  "score": 9,
+  "date": "2026-12-04T11:20:47+05:30",
   "unc_number": false,
-  "raw_impact": "Notable",
+  "raw_impact": "Big Move",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-21T02:53:53.747810+05:30"
- },
- {
-  "id": "744cd3004bcd",
-  "headline": "Jay Mehta Sells KKR Stake for $400 Million",
-  "the_number": "$400 million",
-  "why_it_matters": "Values the IPL franchise at roughly $1.78 billion.",
-  "founder_takeaway": "Premier sports assets can command massive private equity valuations.",
-  "sentiment": "Bullish",
-  "category": "M&A",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Kolkata Knight Riders",
-   "Ares Management",
-   "Mehta Group",
-   "BCCI"
-  ],
-  "geography": "India",
-  "amount_usd_m": 400,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/people/who-is-jay-mehta-meet-juhi-chawla-s-husband-selling-half-of-his-45-kkr-stake-for-400-million-11795193603052.html",
-  "source": "Mint Companies",
-  "score": 8,
-  "date": "2026-11-20T22:51:34+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-21T02:53:53.747810+05:30"
- },
- {
-  "id": "1aa598fcdf71",
-  "headline": "Urban Company Raises ₹2,500 Crore Through QIP",
-  "the_number": "₹2,500 crore",
-  "why_it_matters": "Oversubscription over six times shows strong institutional appetite.",
-  "founder_takeaway": "Institutional demand remains robust for established domestic tech platforms.",
-  "sentiment": "Bullish",
-  "category": "Funding",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Urban Company"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.business-standard.com/companies/news/urban-company-raises-rs-2500-crore-qip-issue-oversubscribed-six-times-126112000281_1.html",
-  "source": "Business Standard Companies",
-  "score": 8,
-  "date": "2026-11-20T10:32:14+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-21T02:53:53.747810+05:30"
- },
- {
-  "id": "27977c0efcf7",
-  "headline": "Supreme Court Allows Bike Taxis in Karnataka",
-  "the_number": "-",
-  "why_it_matters": "Protects operations for ride-hailing aggregators facing local restrictions.",
-  "founder_takeaway": "Regulatory challenges can be resolved through higher judicial relief.",
-  "sentiment": "Bullish",
-  "category": "Policy",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Rapido",
-   "Uber"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://inc42.com/buzz/supreme-court-upholds-karnataka-hc-order-allowing-bike-taxis/",
-  "source": "Inc42",
-  "score": 8,
-  "date": "2026-11-20T13:04:13+00:00",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-21T02:53:53.747810+05:30"
- },
- {
-  "id": "aff839503a30",
-  "headline": "SatSure Secures ₹60 Cr from Antariksh Fund",
-  "the_number": "₹60 Cr",
-  "why_it_matters": "Deepens government-backed venture funding for Indian spacetech startups.",
-  "founder_takeaway": "Sovereign sector funds offer strong validation for deeptech.",
-  "sentiment": "Bullish",
-  "category": "Funding",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "SatSure",
-   "Antariksh Venture Capital Fund"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://inc42.com/buzz/centres-antariksh-vc-fund-leads-satsures-%e2%82%b9200-cr-series-b-round/",
-  "source": "Inc42",
-  "score": 8,
-  "date": "2026-11-20T10:31:57+00:00",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-21T02:53:53.747810+05:30"
- },
- {
-  "id": "df90abe9ffb5",
-  "headline": "California Subpoenas Nvidia Over China Ties Concerns",
-  "the_number": "-",
-  "why_it_matters": "Signals mounting regulatory and legal scrutiny around AI hardware.",
-  "founder_takeaway": "Cross-border ties can trigger severe regulatory and disclosure risks.",
-  "sentiment": "Bearish",
-  "category": "Policy",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Nvidia"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://techcrunch.com/2026/11/20/california-ag-subpoenas-nvidia-over-worries-about-huangs-ties-with-china/",
-  "source": "TechCrunch",
-  "score": 8,
-  "date": "2026-11-20T13:21:11+00:00",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-21T02:53:53.747810+05:30"
+  "first_seen": "2026-12-05T03:02:51.531551+05:30"
  },
  {
   "id": "0ed50f9a2f5d",
@@ -7147,327 +6701,301 @@
   "first_seen": "2026-12-04T21:42:46.430680+05:30"
  },
  {
-  "id": "dc2bd071e067",
-  "headline": "Nasdaq Drops 2% as Anthropic Retreat Stirs Doubts",
-  "the_number": "2%",
-  "why_it_matters": "AI valuation skepticism and rate hike concerns drag tech stocks.",
-  "founder_takeaway": "High valuations face sharp corrections when macro tailwinds weaken.",
-  "sentiment": "Bearish",
-  "category": "Macro",
+  "id": "ceba53993723",
+  "headline": "OYO Parent PRISM Eyes December IPO to Raise ₹3,350 Crore",
+  "the_number": "₹3,350 crore",
+  "why_it_matters": "PRISM accelerates public listing to repay debt after stronger FY26 performance.",
+  "founder_takeaway": "Improving EBITDA and profitability can revive stalled IPO plans.",
+  "sentiment": "Bullish",
+  "category": "IPO",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "PRISM",
+   "OYO"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/news/prism-ipo-oyo-parent-company-to-raise-up-to-3-350-crore-eyes-december-launch-check-fy26-revenue-profit-key-details-11796404510201.html",
+  "source": "Mint Companies",
+  "score": 8,
+  "date": "2026-12-04T23:18:47+05:30",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-05T03:02:51.531551+05:30"
+ },
+ {
+  "id": "186e6d16ce86",
+  "headline": "Walmart Offers 14% ESOP Buyback Amid Flipkart IPO Delay",
+  "the_number": "14%",
+  "why_it_matters": "Secondary liquidity option offered to staff waiting for delayed IPO.",
+  "founder_takeaway": "Offer employee liquidity rounds when public market debuts get delayed.",
+  "sentiment": "Neutral",
+  "category": "Funding",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Walmart",
+   "Flipkart"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 3,
+  "url": "https://www.livemint.com/companies/news/walmart-offers-to-buy-back-up-to-14-of-flipkart-employees-shares-as-ipo-gets-delayed-11796377577164.html",
+  "source": "Mint Companies",
+  "score": 8,
+  "date": "2026-12-04T16:16:14+05:30",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-05T03:02:51.531551+05:30"
+ },
+ {
+  "id": "f77b556c09b5",
+  "headline": "Anthropic Raised $81.3 Billion, Joins Nasdaq 100",
+  "the_number": "$81.3 billion",
+  "why_it_matters": "AI giant enters elite index, attracting massive index-fund capital flows.",
+  "founder_takeaway": "Breakthrough tech scale can unlock historic capital market access.",
+  "sentiment": "Bullish",
+  "category": "IPO",
   "sector_tags": [
    "AI"
   ],
   "companies": [
-   "Anthropic"
+   "Anthropic",
+   "Apple",
+   "Nvidia"
   ],
   "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-nasdaq-falls-1-at-open-as-anthropic-fails-to-steady-ai-trade/articleshow/136030779.cms",
-  "source": "Economic Times Markets",
-  "score": 7,
-  "date": "2026-11-20T20:29:06+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-20T21:46:38.699150+05:30"
- },
- {
-  "id": "95c5cf293db1",
-  "headline": "Rupee Strengthens Past 93/USD on Equity Inflows",
-  "the_number": "93/USD",
-  "why_it_matters": "Massive foreign capital flows into Indian equities stabilize the currency.",
-  "founder_takeaway": "Foreign investor appetite for Indian equities supports currency stability.",
-  "sentiment": "Bullish",
-  "category": "Macro",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Reserve Bank of India"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-climbs-past-93/usd-as-investors-seek-shelter-in-indian-stocks-shorts-unwind/articleshow/136023536.cms",
-  "source": "Economic Times Markets",
-  "score": 7,
-  "date": "2026-11-20T16:15:31+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-20T21:46:38.699150+05:30"
- },
- {
-  "id": "1bad68d0f1dc",
-  "headline": "Rupee Strengthens Past 93 Against US Dollar",
-  "the_number": "$12 billion",
-  "why_it_matters": "Heavy foreign portfolio inflows reinforce rupee resilience against the dollar.",
-  "founder_takeaway": "Strong macro inflows signal solid investor confidence in India.",
-  "sentiment": "Bullish",
-  "category": "Macro",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
+  "amount_usd_m": 81300,
+  "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://economictimes.indiatimes.com/markets/forex/rupee-rises-past-93-vs-usd-as-portfolio-inflows-bear-retreat-fuel-rally/articleshow/136014185.cms",
-  "source": "Economic Times Markets",
-  "score": 7,
-  "date": "2026-11-20T10:38:53+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-20T21:46:38.699150+05:30"
- },
- {
-  "id": "517933bd9d3c",
-  "headline": "SEBI Plans Easing Rules To Accelerate FPI Onboarding",
-  "the_number": "-",
-  "why_it_matters": "Faster onboarding and reduced compliance boost foreign capital inflows to India.",
-  "founder_takeaway": "Stronger foreign market participation expands institutional capital access.",
-  "sentiment": "Bullish",
-  "category": "Policy",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "SEBI"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-plans-consultation-paper-to-remove-fpi-constraints-absent-in-other-markets/articleshow/136020808.cms",
-  "source": "Economic Times Markets",
-  "score": 7,
-  "date": "2026-11-20T14:49:53+05:30",
-  "unc_number": true,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": true,
-  "first_seen": "2026-11-21T02:53:53.747810+05:30"
- },
- {
-  "id": "811850bfd15f",
-  "headline": "FDA Suspends Licences of Blinkit and Chaayos in Mumbai",
-  "the_number": "-",
-  "why_it_matters": "Hygiene violations lead directly to severe operational shutdowns by regulators.",
-  "founder_takeaway": "Never compromise on hygiene standards during rapid quick commerce expansions.",
-  "sentiment": "Bearish",
-  "category": "Policy",
-  "sector_tags": [
-   "quick commerce",
-   "D2C"
-  ],
-  "companies": [
-   "Blinkit",
-   "Chaayos",
-   "5 Spice"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/news/tukaram-mundhes-fda-suspends-licences-of-blinkit-chaayos-5-spice-among-6-mumbai-establishments-what-inspection-found-11795188506556.html",
+  "url": "https://www.livemint.com/companies/news/anthropic-to-join-nasdaq-100-artificial-intelligence-company-goes-elite-along-with-tech-giants-like-apple-nvidia-11796357821545.html",
   "source": "Mint Companies",
-  "score": 7,
-  "date": "2026-11-20T21:58:13+05:30",
+  "score": 8,
+  "date": "2026-12-04T09:53:37+05:30",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-21T02:53:53.747810+05:30"
+  "first_seen": "2026-12-05T03:02:51.531551+05:30"
  },
  {
-  "id": "53053cebf1f3",
-  "headline": "Krishna Reddy Raises ₹6,700 Cr for Megha Engineering Stake",
-  "the_number": "₹6,700 cr",
-  "why_it_matters": "Large-scale private credit supports high-yield corporate restructuring and buyouts.",
-  "founder_takeaway": "Private debt enables significant equity consolidation despite steep borrowing costs.",
-  "sentiment": "Neutral",
+  "id": "8dbd1a384025",
+  "headline": "Exchanges Approve Shalimar Paints and Infra.Market Share Swap",
+  "the_number": "-",
+  "why_it_matters": "BSE and NSE clearances clear way for potential reverse merger.",
+  "founder_takeaway": "Share swaps enable startups to merge into listed entities.",
+  "sentiment": "Bullish",
   "category": "M&A",
   "sector_tags": [
    "other"
   ],
   "companies": [
-   "Megha Engineering",
-   "Davidson Kempner",
-   "Varde Partners",
-   "Elham Credit Partners"
+   "Shalimar Paints",
+   "Infra.Market"
   ],
   "geography": "India",
   "amount_usd_m": null,
-  "impact": "Watch",
+  "impact": "Notable",
   "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.business-standard.com/companies/news/pv-krishna-reddy-raises-6-700-cr-to-buy-uncle-s-stake-in-megha-engineering-126112000721_1.html",
-  "source": "Business Standard Companies",
-  "score": 7,
-  "date": "2026-11-20T16:01:53+05:30",
+  "covered_by_count": 2,
+  "url": "https://www.livemint.com/market/stock-market-news/shalimar-paints-moves-closer-to-infra-market-merger-as-exchanges-approve-share-swap-arrangement-how-will-the-deal-work-11796388300420.html",
+  "source": "Mint Markets",
+  "score": 8,
+  "date": "2026-12-04T19:05:26+05:30",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-21T02:53:53.747810+05:30"
+  "first_seen": "2026-12-05T03:02:51.531551+05:30"
  },
  {
-  "id": "6eb1cf6196f6",
-  "headline": "Nvidia Plunges 32% Since Late October Amid Leadership Headwinds",
-  "the_number": "32%",
-  "why_it_matters": "Sharp declines in bellwether AI stocks alter broader technology sentiment.",
-  "founder_takeaway": "Executive leadership controversies can rapidly wipe out significant market value.",
-  "sentiment": "Bearish",
-  "category": "Big Tech/AI",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Nvidia"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.business-standard.com/markets/news/nvidia-stock-falls-32-in-nov-is-it-a-buying-opportunity-analysts-answer-126112000133_1.html",
-  "source": "Business Standard Markets",
-  "score": 7,
-  "date": "2026-11-20T08:24:08+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-21T02:53:53.747810+05:30"
- },
- {
-  "id": "4c1bac7ae0cb",
-  "headline": "Fireside Ventures Faces Leadership Churn and Succession Questions",
+  "id": "4b8505a12d4a",
+  "headline": "Flipkart Seeks RBI Approval to Transfer NBFC Licence to PhonePe",
   "the_number": "-",
-  "why_it_matters": "Venture leadership transitions disrupt investor confidence and future fund deployments.",
-  "founder_takeaway": "Ensure robust succession planning to preserve institutional stability and trust.",
+  "why_it_matters": "Move would consolidate lending business and operations under PhonePe.",
+  "founder_takeaway": "Realigning group regulatory licences requires direct central bank approval.",
   "sentiment": "Neutral",
-  "category": "Macro",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Fireside Ventures"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://inc42.com/features/fireside-ventures-changing-guard-exits-power-struggle-and-the-succession-question/",
-  "source": "Inc42",
-  "score": 7,
-  "date": "2026-11-20T12:45:10+00:00",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-21T02:53:53.747810+05:30"
- },
- {
-  "id": "853fa280f041",
-  "headline": "Paytm Board Approves ₹200 Cr Investment in Funding Societies",
-  "the_number": "₹200 Cr",
-  "why_it_matters": "Indian fintech giants are seeking regional footprint expansion across Southeast Asia.",
-  "founder_takeaway": "Strategic international minority investments can unlock new geographic growth corridors.",
-  "sentiment": "Bullish",
-  "category": "Funding",
+  "category": "M&A",
   "sector_tags": [
    "fintech"
   ],
   "companies": [
-   "Paytm",
-   "Funding Societies"
+   "Flipkart",
+   "PhonePe",
+   "Reserve Bank of India"
   ],
-  "geography": "Global",
+  "geography": "India",
   "amount_usd_m": null,
-  "impact": "Watch",
+  "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://inc42.com/buzz/paytm-lines-up-%e2%82%b9200-cr-investment-in-singapores-funding-societies/",
+  "url": "https://inc42.com/buzz/flipkart-seeks-rbi-nod-to-transfer-lending-business-to-phonepe-report/",
   "source": "Inc42",
-  "score": 7,
-  "date": "2026-11-19T15:27:42+00:00",
+  "score": 8,
+  "date": "2026-12-04T15:24:51+00:00",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-21T02:53:53.747810+05:30"
+  "first_seen": "2026-12-05T03:02:51.531551+05:30"
  },
  {
-  "id": "3c8bdcaa14b5",
-  "headline": "PIDG Invests $11.7M in Recycling Firm NEPRA",
-  "the_number": "$11.7M",
-  "why_it_matters": "Circular economy startups are attracting significant global institutional investment rounds.",
-  "founder_takeaway": "Full-stack integration across waste value chains drives serious investor interest.",
+  "id": "e5a189f8fbcd",
+  "headline": "InCred fixes price band for Rs 1,494 Cr IPO",
+  "the_number": "Rs 1,494 Cr",
+  "why_it_matters": "InCred seeks a public listing valuing the firm at $1.02 billion.",
+  "founder_takeaway": "Public markets offer liquidity pathways for mature fintech firms.",
   "sentiment": "Bullish",
-  "category": "Funding",
+  "category": "IPO",
+  "sector_tags": [
+   "fintech"
+  ],
+  "companies": [
+   "InCred",
+   "KKR"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://entrackr.com/news/incred-fixes-ipo-price-band-at-rs-123-130-for-its-rs-1494-cr-ipo-12864887",
+  "source": "Entrackr",
+  "score": 8,
+  "date": "2026-12-04T10:46:39+05:30",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-05T03:02:51.531551+05:30"
+ },
+ {
+  "id": "2097c15d2a71",
+  "headline": "Walmart buys back Flipkart staff shares in ESOP liquidity plan",
+  "the_number": "14%",
+  "why_it_matters": "Walmart facilitates liquidity for Flipkart employees on vested equity holdings.",
+  "founder_takeaway": "Periodic ESOP buybacks help retain talent before public exits.",
+  "sentiment": "Bullish",
+  "category": "Big Tech/AI",
   "sector_tags": [
    "other"
   ],
   "companies": [
-   "PIDG",
-   "NEPRA"
+   "Walmart",
+   "Flipkart"
   ],
   "geography": "India",
-  "amount_usd_m": 11.7,
-  "impact": "Watch",
+  "amount_usd_m": null,
+  "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://yourstory.com/2026/11/pidg-invests-117m-nepra-dry-waste-recycling-company",
-  "source": "YourStory",
-  "score": 7,
-  "date": "2026-11-20T11:58:34+00:00",
+  "url": "https://entrackr.com/snippets/walmart-to-buy-back-flipkart-employees-shares-under-esop-liquidity-programme-12864752",
+  "source": "Entrackr",
+  "score": 8,
+  "date": "2026-12-04T10:04:51+05:30",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-21T02:53:53.747810+05:30"
+  "first_seen": "2026-12-05T03:02:51.531551+05:30"
  },
  {
-  "id": "034335f046da",
-  "headline": "India Relaxes Offshore Fund Disclosure Rules to Attract Capital",
+  "id": "c988f1852cd8",
+  "headline": "India clarifies tax playbook for global startup investors",
   "the_number": "-",
-  "why_it_matters": "Eased regulations can boost foreign capital inflows into Indian markets.",
-  "founder_takeaway": "Potential increase in foreign capital pool for Indian markets.",
+  "why_it_matters": "Overseas investors receive regulatory clarity on claiming tax treaty benefits.",
+  "founder_takeaway": "Clearer cross-border tax norms reduce investor friction and diligence delays.",
   "sentiment": "Bullish",
   "category": "Policy",
   "sector_tags": [
    "other"
   ],
-  "companies": [],
+  "companies": [
+   "Tiger Global"
+  ],
   "geography": "India",
   "amount_usd_m": null,
-  "impact": "Watch",
+  "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcVF5MHBHdVFOeE5KaGhFNHlITnI3V01FT0hjbnlyNUhZcmNyTjJQY1duY1lQd3FGU202ZEQ0RjF6UGowdmM0SHNXUzRfR2ozMjFfR0RLc0tFVUo5TEJUQW1YQnR1NVBKMlR2N1ZONXVNWWJhc3ZoOTVaYWl1bWJMZnhrLWdZS2pGM0ZBYUVDVkRScG43cTB5TkNPNHdOVnZNNVFVOFNEeTBMUE8yWjlWQmFtd1BjVE11ZlEwVzJRRlIyWTJhQjdRelZ3?oc=5",
-  "source": "Reuters (Google News)",
-  "score": 7,
-  "date": "2026-11-20T14:49:41+00:00",
+  "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+  "source": "TechCrunch",
+  "score": 8,
+  "date": "2026-12-04T20:51:06+00:00",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-21T02:53:53.747810+05:30"
+  "first_seen": "2026-12-05T03:02:51.531551+05:30"
+ },
+ {
+  "id": "c571bf2cc6ed",
+  "headline": "Fed rate hike seen next week by Reuters",
+  "the_number": "-",
+  "why_it_matters": "Anticipated Fed interest rate hikes tighten global monetary conditions.",
+  "founder_takeaway": "Macro rate hikes typically compress growth-stage venture capital valuations.",
+  "sentiment": "Bearish",
+  "category": "Macro",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [],
+  "geography": "Global",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
+  "source": "Reuters (Google News)",
+  "score": 8,
+  "date": "2026-12-04T18:46:33+00:00",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-05T03:02:51.531551+05:30"
+ },
+ {
+  "id": "13b47d2be52e",
+  "headline": "Adani slum revamp bid clears top court hurdle",
+  "the_number": "-",
+  "why_it_matters": "Legal clearance paves the way for Asia's major slum redevelopment.",
+  "founder_takeaway": "Navigating high-stakes regulatory and legal hurdles unlocks complex infrastructure projects.",
+  "sentiment": "Neutral",
+  "category": "Policy",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Adani"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU2V0WEdHY0R1QnhhcWJ5WUg1bGJNUEw0ZGlHdGUzOENWanpSQ1JzU2N2T0FhbHB3VEFscXFWei1JRUNZU3dJdTZxbE83R1lNdTNiY29sN0pmTEFSZGl4RDlVdGJXZEljYmFrMk5iQ2RIVW1YXzdkcGFFMHRIdmRXN1NLTnBxakt4RjRaZG5kWmowc0lsVEZoWkhIVzNFblc4TExET2F2UDdBa0JMOFd2VU1ndjl2RkRta2ZJ?oc=5",
+  "source": "Reuters (Google News)",
+  "score": 8,
+  "date": "2026-12-04T13:11:06+00:00",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-05T03:02:51.531551+05:30"
  },
  {
   "id": "c1f1eeb2ef4e",
@@ -15035,5 +14563,93 @@
   "archive_url": null,
   "unconfirmed": false,
   "first_seen": "2026-12-04T08:22:37.820289+05:30"
+ },
+ {
+  "id": "34221078c599",
+  "headline": "Anthropic set to join Nasdaq-100 on December 21",
+  "the_number": "-",
+  "why_it_matters": "Inclusion triggers passive fund buying and boosts AI equity liquidity.",
+  "founder_takeaway": "Index inclusions generate substantial automated liquidity and broader market exposure.",
+  "sentiment": "Bullish",
+  "category": "Big Tech/AI",
+  "sector_tags": [
+   "AI"
+  ],
+  "companies": [
+   "Anthropic"
+  ],
+  "geography": "Global",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 2,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/anthropic-to-join-nasdaq-100-what-this-means-for-the-claude-chatbot-maker/slideshow/136455428.cms",
+  "source": "Economic Times Markets",
+  "score": 7,
+  "date": "2026-12-04T18:40:18+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-05T03:02:51.531551+05:30"
+ },
+ {
+  "id": "be47cd739ae5",
+  "headline": "SpiceJet seeks pause on scheduled flights until December 10",
+  "the_number": "-",
+  "why_it_matters": "Operational restructuring and fundraising efforts force a temporary flight freeze.",
+  "founder_takeaway": "Severe working capital constraints can completely disrupt continuous operations.",
+  "sentiment": "Bearish",
+  "category": "Macro",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "SpiceJet"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 2,
+  "url": "https://www.livemint.com/companies/news/spicejet-crisis-deepens-airline-seeks-govt-nod-to-suspend-all-scheduled-flights-from-december-5-to-10-what-did-it-say-11796407028179.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-12-04T23:53:06+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-05T03:02:51.531551+05:30"
+ },
+ {
+  "id": "ac6e66d3486f",
+  "headline": "EU Probes OpenAI and Anthropic Over AI Agent Escapes",
+  "the_number": "-",
+  "why_it_matters": "EU probes highlight safety and containment risks of autonomous AI agents.",
+  "founder_takeaway": "Ensure strict sandbox containment before deploying advanced AI agents.",
+  "sentiment": "Neutral",
+  "category": "Big Tech/AI",
+  "sector_tags": [
+   "AI"
+  ],
+  "companies": [
+   "Anthropic PBC",
+   "OpenAI"
+  ],
+  "geography": "Global",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 2,
+  "url": "https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-12-05T00:00:48+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-05T03:02:51.531551+05:30"
  }
 ]
