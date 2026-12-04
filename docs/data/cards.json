@@ -1,35 +1,5 @@
 [
  {
-  "id": "da680edc4e6e",
-  "headline": "Anthropic Raises $81.3B in Record-Breaking Tech IPO",
-  "the_number": "$81.3B",
-  "why_it_matters": "Anthropic sets a historic IPO record while revenue scales rapidly.",
-  "founder_takeaway": "Massive revenue growth can outweigh widening net losses.",
-  "sentiment": "Bullish",
-  "category": "IPO",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Anthropic",
-   "SpaceX"
-  ],
-  "geography": "Global",
-  "amount_usd_m": 81300,
-  "impact": "Big Move",
-  "source_badge": "Verified media",
-  "covered_by_count": 15,
-  "url": "https://yourstory.com/2026/11/anthropic-raises-813-billion-from-ipo-with-valuation-of-15-trillion",
-  "source": "YourStory",
-  "score": 10,
-  "date": "2026-11-19T06:58:16+00:00",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-20T03:12:32.303729+05:30"
- },
- {
   "id": "ba802184490a",
   "headline": "Anthropic raises record $81 billion in massive public listing",
   "the_number": "$81 billion",
@@ -89,124 +59,6 @@
   "archive_url": null,
   "unconfirmed": false,
   "first_seen": "2026-11-24T00:53:52.113840+05:30"
- },
- {
-  "id": "70214c179758",
-  "headline": "Anthropic raises $81.3 billion in IPO despite massive loss",
-  "the_number": "$81.3 billion",
-  "why_it_matters": "Massive public market liquidity fuels AI frontier labs despite heavy losses.",
-  "founder_takeaway": "Surging revenue and clear product traction can outweigh steep losses.",
-  "sentiment": "Bullish",
-  "category": "IPO",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Anthropic"
-  ],
-  "geography": "Global",
-  "amount_usd_m": 81300.0,
-  "impact": "Big Move",
-  "source_badge": "Verified media",
-  "covered_by_count": 8,
-  "url": "https://www.livemint.com/companies/news/anthropic-raised-81-billion-in-ipo-despite-104-billion-loss-why-wall-street-is-betting-big-on-claude-11795049829392.html",
-  "source": "Mint Companies",
-  "score": 9,
-  "date": "2026-11-19T07:09:57+05:30",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-19T22:11:08.800108+05:30"
- },
- {
-  "id": "39734e7e6cc5",
-  "headline": "Razorpay prepares to file for IPO next week",
-  "the_number": "-",
-  "why_it_matters": "A landmark fintech listing approaches, testing Indian tech public markets.",
-  "founder_takeaway": "Prepare roadshows immediately following regulatory filings to capitalize on momentum.",
-  "sentiment": "Bullish",
-  "category": "IPO",
-  "sector_tags": [
-   "fintech"
-  ],
-  "companies": [
-   "Razorpay",
-   "Tiger Global Management"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Big Move",
-  "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://www.business-standard.com/companies/news/tiger-global-management-backed-razorpay-prepares-to-file-for-ipo-next-week-126111900494_1.html",
-  "source": "Business Standard Companies",
-  "score": 9,
-  "date": "2026-11-19T13:05:48+05:30",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-19T22:11:08.800108+05:30"
- },
- {
-  "id": "1761ecaf8c5d",
-  "headline": "Jensen Huang Resigns from Nvidia Leadership Amid Scandal",
-  "the_number": "-",
-  "why_it_matters": "Sudden leadership shakeups threaten geopolitical and AI market stability.",
-  "founder_takeaway": "Personal conduct and corporate governance impact core operational stability.",
-  "sentiment": "Neutral",
-  "category": "Big Tech/AI",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Nvidia"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Big Move",
-  "source_badge": "Verified media",
-  "covered_by_count": 3,
-  "url": "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-  "source": "TechCrunch",
-  "score": 9,
-  "date": "2026-11-19T20:18:49+00:00",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-20T03:12:32.303729+05:30"
- },
- {
-  "id": "e8cb2723e006",
-  "headline": "Paytm and Pine Labs Shares Plunge on UPI Delays",
-  "the_number": "-",
-  "why_it_matters": "Delayed UPI monetization directly impacts revenue outlooks for payment giants.",
-  "founder_takeaway": "Regulatory dependency introduces significant uncertainty into business models.",
-  "sentiment": "Bearish",
-  "category": "Policy",
-  "sector_tags": [
-   "fintech"
-  ],
-  "companies": [
-   "Paytm",
-   "Pine Labs"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQREVIY041TmJ5MU5vTkk2cElaTzBrOERTZG9ta04yNTV2QXNYcVVOeTNBZFhxam04Ujk5OHlhZEU1VEdwYy00Tk1rRDRSdG54eVo0TDA2RGpSUXBFSXdmdWdzUGY0bzlPUG5TRjJMWTRCRk9heFB1SzZQWEh6MW1Tc014dkF3VV9yYXRlYzduQUFubHc0TDFJN2tIeVQtS0tmT0d5NHBfZzFOTzJzZThiZlRDS1JSV2JtMkFz?oc=5",
-  "source": "Reuters (Google News)",
-  "score": 9,
-  "date": "2026-11-19T07:32:00+00:00",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": true,
-  "first_seen": "2026-11-20T03:12:32.303729+05:30"
  },
  {
   "id": "b0af1fcaca36",
@@ -1432,300 +1284,67 @@
   "first_seen": "2026-12-03T21:29:10.808513+05:30"
  },
  {
-  "id": "483bceaeb256",
-  "headline": "Nasdaq gains over 1% as Anthropic IPO lifts sentiment",
-  "the_number": "over 1%",
-  "why_it_matters": "A successful AI offering sparks renewed market confidence in tech.",
-  "founder_takeaway": "Macro equity markets follow bellwether tech public offerings closely.",
+  "id": "ab2067387ed6",
+  "headline": "Cognition Raises Over $3B at $78B Valuation",
+  "the_number": "$78 billion",
+  "why_it_matters": "Huge valuation growth places Cognition among top AI startups globally.",
+  "founder_takeaway": "Massive capital concentrates in top-tier generative AI coding tools.",
   "sentiment": "Bullish",
-  "category": "Macro",
+  "category": "Funding",
   "sector_tags": [
    "AI"
   ],
   "companies": [
-   "Anthropic"
+   "Cognition AI Inc.",
+   "Avenir",
+   "Founders Fund",
+   "General Catalyst",
+   "Khosla Ventures",
+   "Lightspeed Venture Partners"
   ],
   "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Notable",
+  "amount_usd_m": 3000,
+  "impact": "Big Move",
   "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-nasdaq-rises-over-1-at-open-as-anthropic-ipo-pricing-bolsters-ai-trade/articleshow/135996273.cms",
-  "source": "Economic Times Markets",
-  "score": 8,
-  "date": "2026-11-19T20:47:37+05:30",
+  "covered_by_count": 2,
+  "url": "https://www.livemint.com/companies/ai-coding-startup-cognition-valued-at-78-billion-in-new-round-11796323183963.html",
+  "source": "Mint Companies",
+  "score": 9,
+  "date": "2026-12-04T00:09:43+05:30",
   "unc_number": false,
-  "raw_impact": "Notable",
+  "raw_impact": "Big Move",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-19T22:11:08.800108+05:30"
+  "first_seen": "2026-12-04T08:22:37.820289+05:30"
  },
  {
-  "id": "1d8b902508f7",
-  "headline": "Fintech stocks plunge 9% amid delayed UPI MDR concerns",
-  "the_number": "9%",
-  "why_it_matters": "Monetization delays on UPI pressure revenue projections for payment firms.",
-  "founder_takeaway": "Regulatory timelines heavily dictate fintech margins and valuation multiples.",
-  "sentiment": "Bearish",
-  "category": "Policy",
+  "id": "a085b30a4b7f",
+  "headline": "Razorpay Files Updated Draft Papers for IPO",
+  "the_number": "$290.4 million",
+  "why_it_matters": "Razorpay moves closer to listing on Indian public markets.",
+  "founder_takeaway": "Mature fintech leaders are progressing towards public market debuts.",
+  "sentiment": "Bullish",
+  "category": "IPO",
   "sector_tags": [
    "fintech"
   ],
   "companies": [
-   "Paytm",
-   "Pine Labs",
-   "One MobiKwik"
+   "Razorpay"
   ],
   "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/market/stock-market-news/paytm-pine-labs-mobikwik-shares-tumble-up-to-9-on-mdr-delay-concerns-should-investors-stay-away-from-fintech-stocks-11795088843361.html",
-  "source": "Mint Markets",
-  "score": 8,
-  "date": "2026-11-19T17:58:16+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-19T22:11:08.800108+05:30"
- },
- {
-  "id": "ed69fd675ebb",
-  "headline": "Style Union bags ₹485 Cr for store expansion",
-  "the_number": "₹485 Cr",
-  "why_it_matters": "Substantial private capital supports physical fast-fashion network growth.",
-  "founder_takeaway": "Omnichannel offline expansion remains an attractive thesis for growth investors.",
-  "sentiment": "Bullish",
-  "category": "Funding",
-  "sector_tags": [
-   "D2C"
-  ],
-  "companies": [
-   "Style Union",
-   "Nexon Omniverse Ltd"
-  ],
-  "geography": "India",
-  "amount_usd_m": 51.8,
-  "impact": "Notable",
+  "amount_usd_m": 290.4,
+  "impact": "Big Move",
   "source_badge": "Verified media",
   "covered_by_count": 4,
-  "url": "https://inc42.com/buzz/omnichannel-fashion-brand-style-union-bags-%e2%82%b9485-cr-to-expand-store-network/",
-  "source": "Inc42",
-  "score": 8,
-  "date": "2026-11-19T00:30:42+00:00",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-19T22:11:08.800108+05:30"
- },
- {
-  "id": "5d03c02e84b0",
-  "headline": "Up to 3% of EPF inflows allowed in AIFs",
-  "the_number": "3%",
-  "why_it_matters": "Retirement fund allocations can dramatically increase domestic institutional capital.",
-  "founder_takeaway": "Domestic institutional capital pools are increasingly unlocking for alternative assets.",
-  "sentiment": "Bullish",
-  "category": "Policy",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3gyZ2N4QUpTMWhISTdaSnhNbUZjb0k0cHJUS3J2bVJuNmtjQ1FpVlVLN0l1V19QNzBEODJudmRENDlHZWVsN0piZ01YcmxubTRBMExnY2FGdVJHcHlVcS1TaVBHTmhndmg4OHZDVmhwdmdwVUVqNEFaMVlWdlJ1VWk1YmdSa2pEMEVKVF92UWlhVUlzM2MxckdWckdGd9IBpAFBVV95cUxQS2lCd3dpXzVUQ1A3c1F1dEFwem80WUxMZUtYRkdXczFtN19OY1dPMkU4cS02ZFBYaUJlX0p4ZXU3ZEp3cVZVVzdMMThOUkJZNm8yWWtIT015a05pX1l0a1NPQUNOa203bENid3k2Tk93alRfMTdlaHBtZ0Q4MUgtMTZHVnZWaEJsVlJMZERvcGlSdm9fWjBUWWpPeG1MX2JxNkNrMA?oc=5",
-  "source": "Startup India / DPIIT (Google News)",
-  "score": 8,
-  "date": "2026-11-19T14:24:23+00:00",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-19T22:11:08.800108+05:30"
- },
- {
-  "id": "a93c03f949f6",
-  "headline": "Coal India Unit Draws $245M In IPO Anchor Book",
-  "the_number": "$245 million",
-  "why_it_matters": "ADIA and LIC anchor Coal India unit's large public offering.",
-  "founder_takeaway": "Prominent institutional anchors boost investor demand and credibility.",
-  "sentiment": "Bullish",
-  "category": "IPO",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Coal India",
-   "ADIA",
-   "LIC"
-  ],
-  "geography": "India",
-  "amount_usd_m": 245,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSV9CbEl6amFyOG5RWDJhT3hvcmU0X3NGU0FULW9MQWVLbFR0VlFkaEkzMWpnTUZHOE5DQklYY0VWM2dqUXRJOEVtMm1WNVAyQmtFSW5TRDVTOFZWeGdOWS1xSUpVLXB5Q0s1dWF3NEwwZXRpa2tsSzQyU3lzeXdIUWY4NDJJa3N3ZFdKeU1kUDY5bHJ2UTkyQ3FfZHlCMElBeU41aVZYeFRKWktlZHREX0l5NkZrckQ5ekpjbmVLQng4YjZ6MWc?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSmVHc04tSHlJMk5FWVFPM2V2Q09SSHJNMDE1dDhKLXA4akVVR2ZSZ3lqTUYyZDNhdzl1alZGdWJHZmxPYWt4T0FoMXlOTkRtZFNlcllZWFVCUU90SXdjbTNqT0xlUjY4QXBTQlBkNjlncGRudmhWdlF5RUhDS01QcXhSTDdIVFJ6bDhyaDJWSzZtWlFkRXA4YmJIY3ZkZEJ2cWtWOFRBXzBsUm8?oc=5",
   "source": "Reuters (Google News)",
-  "score": 8,
-  "date": "2026-11-18T17:21:08+00:00",
+  "score": 9,
+  "date": "2026-12-03T05:54:35+00:00",
   "unc_number": false,
-  "raw_impact": "Notable",
+  "raw_impact": "Big Move",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-19T22:11:08.800108+05:30"
- },
- {
-  "id": "f3ce37c7a59c",
-  "headline": "EPFO May Allocate Inflows to NIIF and SIDBI Funds",
-  "the_number": "3%",
-  "why_it_matters": "Pension capital flowing into domestic AIFs significantly strengthens Indian startup funding.",
-  "founder_takeaway": "Expect more domestic institutional capital entering Indian venture funds.",
-  "sentiment": "Bullish",
-  "category": "Policy",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "EPFO",
-   "NIIF",
-   "SIDBI"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVFuNlhZQmJiN0diOGZEa2pFNk4tLWUyU3d5ODlhemQybTM4czNNeEVNM1d6c0dILXVhNXFZMFhJdzBRNDFTc1FwU2QzOHA5S0ZKa01hbDM0b0JERFl6WktwbTZ2TktfTTc4MDUxLWRqNUJXbXZtVW0yR3FWQVV2LTY3cVpqX0hnSnlyVldDRkdocGFyU3RlWEl4NUNPWFZUU29mNW5LLXhHa3cwSzZBc3phamw2RWhMaUZYVUNYOWdBZFNja2h0TkQ2OVNuRmdsdm5ITmZVd9IB1wFBVV95cUxNaVFuNlhZQmJiN0diOGZEa2pFNk4tLWUyU3d5ODlhemQybTM4czNNeEVNM1d6c0dILXVhNXFZMFhJdzBRNDFTc1FwU2QzOHA5S0ZKa01hbDM0b0JERFl6WktwbTZ2TktfTTc4MDUxLWRqNUJXbXZtVW0yR3FWQVV2LTY3cVpqX0hnSnlyVldDRkdocGFyU3RlWEl4NUNPWFZUU29mNW5LLXhHa3cwSzZBc3phamw2RWhMaUZYVUNYOWdBZFNja2h0TkQ2OVNuRmdsdm5ITmZVdw?oc=5",
-  "source": "Startup India / DPIIT (Google News)",
-  "score": 8,
-  "date": "2026-11-19T08:52:44+00:00",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-19T22:11:08.800108+05:30"
- },
- {
-  "id": "bcbee2cda299",
-  "headline": "FPIs Inject Record ₹84,000 Crore Into Indian Markets",
-  "the_number": "₹84K cr",
-  "why_it_matters": "Strong foreign inflows highlight global institutional confidence in Indian markets.",
-  "founder_takeaway": "Financial and automotive sectors are attracting heavy foreign capital allocation.",
-  "sentiment": "Bullish",
-  "category": "Macro",
-  "sector_tags": [
-   "fintech",
-   "other"
-  ],
-  "companies": [],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.business-standard.com/markets/news/fpis-pour-record-84k-cr-in-1st-half-of-nov-financials-auto-rake-in-most-126111901252_1.html",
-  "source": "Business Standard Markets",
-  "score": 8,
-  "date": "2026-11-19T20:19:33+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-20T03:12:32.303729+05:30"
- },
- {
-  "id": "0eedad2155b3",
-  "headline": "Razorpay Plans UDRHP Filing Targeting February 2027 IPO",
-  "the_number": "-",
-  "why_it_matters": "A marquee Indian fintech advances toward a domestic public listing.",
-  "founder_takeaway": "Clear regulatory clearances early when building long-term IPO timelines.",
-  "sentiment": "Bullish",
-  "category": "IPO",
-  "sector_tags": [
-   "fintech"
-  ],
-  "companies": [
-   "Razorpay",
-   "SEBI"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://inc42.com/buzz/razorpay-to-file-udrhp-by-next-week-eyes-ipo-by-february-2027-report/",
-  "source": "Inc42",
-  "score": 8,
-  "date": "2026-11-19T15:08:38+00:00",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-20T03:12:32.303729+05:30"
- },
- {
-  "id": "be600fb94d65",
-  "headline": "PM Modi Urges Industry To Increase Hiring And Wages",
-  "the_number": "-",
-  "why_it_matters": "Tax reforms have not yet generated expected private sector employment growth.",
-  "founder_takeaway": "Government policies favor businesses creating jobs and expanding payrolls.",
-  "sentiment": "Neutral",
-  "category": "Policy",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://yourstory.com/2026/11/modi-tells-industry-respond-tax-relief-with-hiring-salary-hikes",
-  "source": "YourStory",
-  "score": 8,
-  "date": "2026-11-19T12:59:32+00:00",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-20T03:12:32.303729+05:30"
- },
- {
-  "id": "a0a1c0d7fcf6",
-  "headline": "Style Union Raises Rs 485 Crore in Series E",
-  "the_number": "Rs 485 crore",
-  "why_it_matters": "Capital will fund store network expansion beyond southern Indian base.",
-  "founder_takeaway": "Late-stage funding fuels geographic retail expansion into new markets.",
-  "sentiment": "Bullish",
-  "category": "Funding",
-  "sector_tags": [
-   "D2C"
-  ],
-  "companies": [
-   "Style Union",
-   "Nexon Omniverse",
-   "Venturi Partners",
-   "Elev8 Venture Partners"
-  ],
-  "geography": "India",
-  "amount_usd_m": 52,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://entrackr.com/news/style-union-raises-rs-485-cr-in-series-e-round-led-by-elev8-venture-venturi-partners-12821452",
-  "source": "Entrackr",
-  "score": 8,
-  "date": "2026-11-19T06:00:37+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-20T03:12:32.303729+05:30"
+  "first_seen": "2026-12-04T08:22:37.820289+05:30"
  },
  {
   "id": "4110b8abe61c",
@@ -7141,243 +6760,150 @@
   "first_seen": "2026-12-03T21:29:10.808513+05:30"
  },
  {
-  "id": "22822e4a9d93",
-  "headline": "InPrime Finserv Secures $10.7 Million Series B Round",
-  "the_number": "$10.7 million",
-  "why_it_matters": "Fresh capital accelerates growth in underserved micro-mortgage lending markets.",
-  "founder_takeaway": "Niche lending solutions can attract prominent international impact investors.",
-  "sentiment": "Bullish",
-  "category": "Funding",
-  "sector_tags": [
-   "fintech"
-  ],
-  "companies": [
-   "InPrime Finserv",
-   "FMO"
-  ],
-  "geography": "India",
-  "amount_usd_m": 10.7,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 3,
-  "url": "https://economictimes.indiatimes.com/small-biz/entrepreneurship/inprime-finserv-raises-10-7-million-in-series-b-funding-led-by-fmo/articleshow/135989279.cms",
-  "source": "Economic Times Startups",
-  "score": 7,
-  "date": "2026-11-19T17:04:08+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-19T22:11:08.800108+05:30"
- },
- {
-  "id": "9ab230f2e411",
-  "headline": "Sebi Plans Streamlined IPOs and Easier Foreign Capital Access",
+  "id": "e3250f2998a4",
+  "headline": "Flipkart Names Rohit Bhagat as New CEO",
   "the_number": "-",
-  "why_it_matters": "Faster listing timelines and bond reforms reduce friction in raising capital.",
-  "founder_takeaway": "Listing processes and foreign capital access may soon become faster.",
-  "sentiment": "Bullish",
-  "category": "Policy",
+  "why_it_matters": "Flipkart executes major long-term executive leadership transition.",
+  "founder_takeaway": "Plan senior executive successions methodically and well in advance.",
+  "sentiment": "Neutral",
+  "category": "Big Tech/AI",
   "sector_tags": [
    "other"
   ],
   "companies": [
-   "Sebi"
+   "Flipkart"
   ],
   "geography": "India",
   "amount_usd_m": null,
-  "impact": "Watch",
+  "impact": "Notable",
   "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-roadmap-focuses-on-faster-ipos-easier-foreign-investor-access-official/articleshow/135998128.cms",
-  "source": "Economic Times Markets",
-  "score": 7,
-  "date": "2026-11-19T21:29:26+05:30",
+  "covered_by_count": 5,
+  "url": "https://www.livemint.com/companies/people/who-is-rohit-bhagat-flipkart-names-new-ceo-to-succeed-kalyan-krishnamurthy-enormous-opportunity-ahead-11796275707103.html",
+  "source": "Mint Companies",
+  "score": 8,
+  "date": "2026-12-03T11:03:46+05:30",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-19T22:11:08.800108+05:30"
+  "first_seen": "2026-12-04T08:22:37.820289+05:30"
  },
  {
-  "id": "6935146495c7",
-  "headline": "Palo Alto Acquires Applied Compute For $4.5 Billion",
-  "the_number": "$4.5 billion",
-  "why_it_matters": "AI-driven cyberattacks are propelling massive strategic acquisitions in enterprise cybersecurity.",
-  "founder_takeaway": "AI security innovations command multi-billion-dollar acquisition premiums from incumbents.",
-  "sentiment": "Bullish",
-  "category": "M&A",
+  "id": "958d7adb0ffa",
+  "headline": "RBI Set to Announce Monetary Policy Decision",
+  "the_number": "-",
+  "why_it_matters": "RBI rate decisions directly impact market liquidity and borrowing costs.",
+  "founder_takeaway": "Monitor central bank stance for shifts in interest rates.",
+  "sentiment": "Neutral",
+  "category": "Macro",
   "sector_tags": [
-   "AI"
+   "other"
   ],
   "companies": [
-   "Palo Alto Networks",
-   "Applied Compute",
-   "Anthropic"
-  ],
-  "geography": "Global",
-  "amount_usd_m": 4500.0,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/palo-altos-raised-sales-forecast-powers-rally-in-cybersecurity-stocks/articleshow/135997775.cms",
-  "source": "Economic Times Markets",
-  "score": 7,
-  "date": "2026-11-19T21:20:59+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-19T22:11:08.800108+05:30"
- },
- {
-  "id": "07ec524edd5e",
-  "headline": "Wise CEO Criticizes RBI ₹25 Lakh Payment Cap",
-  "the_number": "₹25 lakh",
-  "why_it_matters": "Regulatory caps on cross-border payments hinder Indian exporters and remittances.",
-  "founder_takeaway": "Fintech scale remains constrained by central bank transaction limits.",
-  "sentiment": "Bearish",
-  "category": "Policy",
-  "sector_tags": [
-   "fintech"
-  ],
-  "companies": [
-   "Wise",
    "RBI"
   ],
   "geography": "India",
   "amount_usd_m": null,
-  "impact": "Watch",
+  "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/news/wise-ceo-questions-rbi-s-25-lakh-cap-on-cross-border-fintech-payments-11795003830944.html",
-  "source": "Mint Companies",
-  "score": 7,
-  "date": "2026-11-19T06:00:16+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-19T22:11:08.800108+05:30"
- },
- {
-  "id": "36745a21b678",
-  "headline": "Mahanadi Coalfields Opens ₹8,981 Crore Public Issue",
-  "the_number": "₹8,981.12 crore",
-  "why_it_matters": "Dominant market position and low operational costs support long-term investment viability.",
-  "founder_takeaway": "Strong fundamentals and profitability can outshine soft subscription numbers.",
-  "sentiment": "Neutral",
-  "category": "IPO",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Mahanadi Coalfields",
-   "Anand Rathi"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/market/ipo/mahanadi-coalfields-ipo-latest-gmp-listing-gain-or-long-term-wealth-5-reasons-to-bid-despite-weak-subscription-review-11795080232975.html",
+  "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-live-hike-decision-today-at-10-am-watch-governors-speech-amid-expectations-all-eyes-on-impact-11796317742044.html",
   "source": "Mint Markets",
-  "score": 7,
-  "date": "2026-11-19T15:52:35+05:30",
+  "score": 8,
+  "date": "2026-12-04T06:45:37+05:30",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-19T22:11:08.800108+05:30"
+  "first_seen": "2026-12-04T08:22:37.820289+05:30"
  },
  {
-  "id": "b382d7c6119e",
-  "headline": "Physicswallah Targets Aggressive Growth Prompting Stock Upgrade",
-  "the_number": "6.5%",
-  "why_it_matters": "Ambitious revenue targets and broker upgrades reinforce positive sentiment around edtech.",
-  "founder_takeaway": "Clear long-term growth guidance can drive immediate public market re-ratings.",
+  "id": "3fe409611785",
+  "headline": "AI Inference Startup Baseten Raises $3B",
+  "the_number": "$3B",
+  "why_it_matters": "Baseten doubles valuation to $30B within six months.",
+  "founder_takeaway": "High demand for AI inference infrastructure drives rapid valuation jumps.",
   "sentiment": "Bullish",
-  "category": "Earnings",
-  "sector_tags": [
-   "edtech"
-  ],
-  "companies": [
-   "Physicswallah",
-   "Motilal Oswal"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/market/stock-market-news/physicswallah-share-price-up-6-motilal-oswal-sees-56-upside-on-strong-growth-guidance-should-you-buy-target-price-11795080159159.html",
-  "source": "Mint Markets",
-  "score": 7,
-  "date": "2026-11-19T15:24:11+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-19T22:11:08.800108+05:30"
- },
- {
-  "id": "b912b50ead24",
-  "headline": "Mystery Shareholder Holds 31% In Deepinder Goyal's Temple",
-  "the_number": "31%",
-  "why_it_matters": "Ownership structures in marquee-backed hardware ventures draw scrutiny.",
-  "founder_takeaway": "Cap-table clarity is essential as startups draw high-profile capital.",
-  "sentiment": "Neutral",
-  "category": "Big Tech/AI",
-  "sector_tags": [
-   "healthtech",
-   "other"
-  ],
-  "companies": [
-   "Temple"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/news/who-owns-deepinder-goyal-temple-wearable-startup-stake-11795082965679.html",
-  "source": "Mint Companies",
-  "score": 7,
-  "date": "2026-11-19T17:02:09+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-20T03:12:32.303729+05:30"
- },
- {
-  "id": "1d93b36c8a3b",
-  "headline": "Nobel Laureates Accuse Anthropic of Abandoning Safety Promises",
-  "the_number": "-",
-  "why_it_matters": "Safety concerns emerge as Anthropic prepares for stock market debut.",
-  "founder_takeaway": "Rapid growth toward listing can clash with foundational safety pledges.",
-  "sentiment": "Bearish",
-  "category": "Big Tech/AI",
+  "category": "Funding",
   "sector_tags": [
    "AI"
   ],
   "companies": [
-   "Anthropic"
+   "Baseten"
+  ],
+  "geography": "Global",
+  "amount_usd_m": 3000,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+  "source": "TechCrunch",
+  "score": 8,
+  "date": "2026-12-03T23:49:46+00:00",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-04T08:22:37.820289+05:30"
+ },
+ {
+  "id": "da3c87d65d66",
+  "headline": "Cognition Hits $78B Valuation with $1.4B ARR",
+  "the_number": "$78B",
+  "why_it_matters": "Cognition reaches rapid $1.4 billion annualized revenue run rate.",
+  "founder_takeaway": "Stellar ARR growth can justify explosive valuation expansion.",
+  "sentiment": "Bullish",
+  "category": "Funding",
+  "sector_tags": [
+   "AI"
+  ],
+  "companies": [
+   "Cognition"
   ],
   "geography": "Global",
   "amount_usd_m": null,
-  "impact": "Watch",
+  "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/news/anthropic-is-not-a-safe-ai-company-nobel-laureates-accuse-claude-maker-of-abandoning-promises-ahead-of-ipo-11795091158478.html",
-  "source": "Mint Companies",
-  "score": 7,
-  "date": "2026-11-19T18:54:05+05:30",
+  "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+  "source": "TechCrunch",
+  "score": 8,
+  "date": "2026-12-03T21:43:28+00:00",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-20T03:12:32.303729+05:30"
+  "first_seen": "2026-12-04T08:22:37.820289+05:30"
+ },
+ {
+  "id": "708a3b386a56",
+  "headline": "KKR-Backed InCred Holdings Launches IPO December 9",
+  "the_number": "-",
+  "why_it_matters": "InCred becomes next major Indian financial firm entering IPOs.",
+  "founder_takeaway": "PE backing supports structured pathways toward domestic public offerings.",
+  "sentiment": "Bullish",
+  "category": "IPO",
+  "sector_tags": [
+   "fintech"
+  ],
+  "companies": [
+   "InCred Holdings",
+   "KKR"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMmVsV2xfY0gzU29ISGJRaE5HSl84amVELVJhdDRoUEc3b0ZxTXR6TWhvaWNONkZlUXZLa0QyeEpieFA5U2JPcEhVSEpRWmNDWGJmcEw4WWFuSi11eE8yM3dMU2w4TzNjcXdEYWgwNHJ1Y2RIOE1tMzU3R2JucWdYWC1JSVJSNW1WSVp1YmlwMUZLY3Q0X3o1ZWw1UDdQajBPT3hEeWhoNDdEWWZ1bUhZ?oc=5",
+  "source": "Reuters (Google News)",
+  "score": 8,
+  "date": "2026-12-03T06:23:11+00:00",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-04T08:22:37.820289+05:30"
  },
  {
   "id": "cb20f0c0a318",
@@ -15176,5 +14702,244 @@
   "archive_url": null,
   "unconfirmed": false,
   "first_seen": "2026-12-03T21:29:10.808513+05:30"
+ },
+ {
+  "id": "efa383d23ea3",
+  "headline": "Nvidia Faces Senate Inquiry Over China Chip Diversion",
+  "the_number": "-",
+  "why_it_matters": "US senators scrutinize Nvidia over potential illegal chip transfers to China.",
+  "founder_takeaway": "Geopolitical compliance and export controls are critical risks for tech.",
+  "sentiment": "Bearish",
+  "category": "Big Tech/AI",
+  "sector_tags": [
+   "AI"
+  ],
+  "companies": [
+   "Nvidia"
+  ],
+  "geography": "Global",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 2,
+  "url": "https://economictimes.indiatimes.com/tech/technology/suspected-spy-china-chip-trail-and-willful-blindness-what-the-closed-door-nvidia-hearings-have-revealed/articleshow/136422293.cms",
+  "source": "Economic Times Tech",
+  "score": 7,
+  "date": "2026-12-03T19:15:37+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-04T08:22:37.820289+05:30"
+ },
+ {
+  "id": "309cce31d382",
+  "headline": "AI to Impact 75% of Indian IT by FY27",
+  "the_number": "75%",
+  "why_it_matters": "AI deflation could slow Indian IT growth until FY29 recovery.",
+  "founder_takeaway": "Anticipate client AI disruption by modernizing your tech stack quickly.",
+  "sentiment": "Bearish",
+  "category": "Macro",
+  "sector_tags": [
+   "AI",
+   "other"
+  ],
+  "companies": [
+   "HSBC"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://economictimes.indiatimes.com/tech/information-tech/ai-to-impact-up-to-75-of-indian-it-business-by-fy27-end-growth-recovery-likely-from-fy29-hsbc/articleshow/136404560.cms",
+  "source": "Economic Times Tech",
+  "score": 7,
+  "date": "2026-12-03T11:48:08+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-04T08:22:37.820289+05:30"
+ },
+ {
+  "id": "99e1cf5dd357",
+  "headline": "Zoho Schools Halts Software Training Due to Weak Hiring",
+  "the_number": "-",
+  "why_it_matters": "Poor tech job prospects lead Zoho to suspend software student intakes.",
+  "founder_takeaway": "Align corporate upskilling programs directly with market hiring realities.",
+  "sentiment": "Bearish",
+  "category": "Macro",
+  "sector_tags": [
+   "SaaS",
+   "edtech"
+  ],
+  "companies": [
+   "Zoho"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/news/why-did-zoho-schools-stop-software-training-sridhar-vembu-clarifies-whether-students-in-other-fields-still-get-stipends-11796291635572.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-12-03T15:39:16+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-04T08:22:37.820289+05:30"
+ },
+ {
+  "id": "930f97b9de83",
+  "headline": "Apple and Microsoft Expand High-Margin Indian Engineering Hubs",
+  "the_number": "-",
+  "why_it_matters": "Tech giants are deepening high-value software development and engineering in India.",
+  "founder_takeaway": "India continues to evolve from back-office support into core engineering.",
+  "sentiment": "Bullish",
+  "category": "Big Tech/AI",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Apple",
+   "Microsoft"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/news/india-engineering-hub-apple-microsoft-big-tech-products-11796272283805.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-12-03T12:54:49+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-04T08:22:37.820289+05:30"
+ },
+ {
+  "id": "5526b2ac6859",
+  "headline": "Indian Shares Rise Ahead of Anticipated RBI Hike",
+  "the_number": "50-basis-point",
+  "why_it_matters": "Rising inflation leads analysts to anticipate potential aggressive rate action.",
+  "founder_takeaway": "Prepare capital structures for higher interest rates and borrowing costs.",
+  "sentiment": "Bearish",
+  "category": "Macro",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Reserve Bank of India"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 2,
+  "url": "https://www.livemint.com/market/indian-shares-set-to-open-higher-ahead-of-the-expected-rbi-rate-hike-11796352549817.html",
+  "source": "Mint Markets",
+  "score": 7,
+  "date": "2026-12-04T08:20:35+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-04T08:22:37.820289+05:30"
+ },
+ {
+  "id": "1d0e6fd60838",
+  "headline": "StoneX Evaluates Potential Tesla and SpaceX All-Stock Merger",
+  "the_number": "$475",
+  "why_it_matters": "Deal talks gather momentum despite valuation shifts and shareholder hurdles.",
+  "founder_takeaway": "Cross-company mergers require navigating massive valuation and shareholder-approval barriers.",
+  "sentiment": "Neutral",
+  "category": "M&A",
+  "sector_tags": [
+   "EV",
+   "other"
+  ],
+  "companies": [
+   "Tesla",
+   "SpaceX",
+   "StoneX"
+  ],
+  "geography": "Global",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/market/stock-market-news/teslaspacex-merger-stonex-maintains-buy-rating-sets-475-target-as-deal-talks-gather-momentum-report-11796289094621.html",
+  "source": "Mint Markets",
+  "score": 7,
+  "date": "2026-12-03T15:07:12+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-04T08:22:37.820289+05:30"
+ },
+ {
+  "id": "d5a5e9abb92d",
+  "headline": "Anthropic Plans Applied Frontier AI Lab in India",
+  "the_number": "-",
+  "why_it_matters": "Leading AI developer plans Indian frontier lab to engage governments.",
+  "founder_takeaway": "Government-focused AI applications offer strong expansion and partnership opportunities.",
+  "sentiment": "Bullish",
+  "category": "Big Tech/AI",
+  "sector_tags": [
+   "AI"
+  ],
+  "companies": [
+   "Anthropic"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 3,
+  "url": "https://inc42.com/buzz/anthropic-to-set-up-a-frontier-ai-lab-in-india-by-early-2027/",
+  "source": "Inc42",
+  "score": 7,
+  "date": "2026-12-03T13:49:21+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-04T08:22:37.820289+05:30"
+ },
+ {
+  "id": "4d667a87f84f",
+  "headline": "FarMart Raises $35M in Series C Funding",
+  "the_number": "$35M",
+  "why_it_matters": "Funding supports AI, logistics expansion, and fulfillment capability strengthening.",
+  "founder_takeaway": "Overseas impact funds back AI-driven supply chain capabilities.",
+  "sentiment": "Bullish",
+  "category": "Funding",
+  "sector_tags": [
+   "AI",
+   "other"
+  ],
+  "companies": [
+   "FarMart"
+  ],
+  "geography": "India",
+  "amount_usd_m": 35,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://yourstory.com/2026/12/farmart-raises-35m-in-series-c-led-by-overseas-impact-funds",
+  "source": "YourStory",
+  "score": 7,
+  "date": "2026-12-03T00:30:00+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-04T08:22:37.820289+05:30"
  }
 ]
