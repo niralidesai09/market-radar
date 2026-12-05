@@ -1604,37 +1604,6 @@
   "first_seen": "2026-12-05T21:58:53.165755+05:30"
  },
  {
-  "id": "328e3d3a3187",
-  "headline": "Bloom Raises $75 Million From Kedaara Capital",
-  "the_number": "$75 million",
-  "why_it_matters": "Hospitality brand secures capital to fund AI technology and room expansion.",
-  "founder_takeaway": "Scaling physical networks benefits from integrating tech and private equity.",
-  "sentiment": "Bullish",
-  "category": "Funding",
-  "sector_tags": [
-   "AI",
-   "other"
-  ],
-  "companies": [
-   "Bloom",
-   "Kedaara Capital"
-  ],
-  "geography": "India",
-  "amount_usd_m": 75,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/news/bloom-raises-75-million-from-kedaara-capital-to-accelerate-expansion-invest-in-ai-technology-11795284401832.html",
-  "source": "Mint Companies",
-  "score": 8,
-  "date": "2026-11-22T00:08:56+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-22T01:41:40.024759+05:30"
- },
- {
   "id": "e56eca35b9c0",
   "headline": "Anthropic Shares Fall 9% Following Market Debut",
   "the_number": "9%",
@@ -7061,65 +7030,62 @@
   "first_seen": "2026-12-05T21:58:53.165755+05:30"
  },
  {
-  "id": "01b2cdbc4fc2",
-  "headline": "Nvidia and Anthropic Fall Amid Broader Tech Sell-Off",
-  "the_number": "14%",
-  "why_it_matters": "Tech rout sparks concerns over elevated AI valuations and corporate spending.",
-  "founder_takeaway": "Rapid revenue growth without profitability faces severe scrutiny during downturns.",
+  "id": "818d21b7954b",
+  "headline": "Nvidia CEO Jensen Huang Loses US Security Clearance",
+  "the_number": "-",
+  "why_it_matters": "National security concerns over China chip smuggling impact Nvidia leadership directly.",
+  "founder_takeaway": "Geopolitical compliance and export controls pose serious personal liabilities.",
   "sentiment": "Bearish",
   "category": "Big Tech/AI",
   "sector_tags": [
    "AI"
   ],
   "companies": [
-   "Nvidia",
-   "Anthropic"
+   "Nvidia"
   ],
   "geography": "Global",
   "amount_usd_m": null,
-  "impact": "Watch",
+  "impact": "Notable",
   "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/market/stock-market-news/nvidia-vs-anthropic-shares-ai-chip-stock-tanks-14-while-claude-maker-falls-8-5-see-who-wins-in-earnings-valuation-11795238170165.html",
-  "source": "Mint Markets",
-  "score": 7,
-  "date": "2026-11-21T11:41:37+05:30",
+  "covered_by_count": 5,
+  "url": "https://www.livemint.com/companies/news/jensen-huang-spy-scandal-energy-secretary-chris-wright-says-nvidia-ceo-lost-security-clearance-unlikely-to-get-it-back-11796437127966.html",
+  "source": "Mint Companies",
+  "score": 8,
+  "date": "2026-12-05T07:59:43+05:30",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-22T01:41:40.024759+05:30"
+  "first_seen": "2026-12-06T02:53:21.655295+05:30"
  },
  {
-  "id": "b09240597009",
-  "headline": "Anthropic and SpaceX IPOs Generate $1 Billion in Fees",
-  "the_number": "$1 billion",
-  "why_it_matters": "Mega-scale technology listings provide major fee revenue for Wall Street banks.",
-  "founder_takeaway": "Late-stage blockbuster public listings produce immense investment banking fees.",
-  "sentiment": "Neutral",
-  "category": "IPO",
+  "id": "78b822c54198",
+  "headline": "Nvidia Misses SEC Deadline Amid Jensen Huang Investigation",
+  "the_number": "-",
+  "why_it_matters": "Delayed SEC filings signal governance turmoil at the leading AI giant.",
+  "founder_takeaway": "Internal executive investigations can stall mandatory financial reporting.",
+  "sentiment": "Bearish",
+  "category": "Earnings",
   "sector_tags": [
-   "AI",
-   "other"
+   "AI"
   ],
   "companies": [
-   "Anthropic",
-   "SpaceX"
+   "Nvidia"
   ],
   "geography": "Global",
   "amount_usd_m": null,
-  "impact": "Watch",
+  "impact": "Notable",
   "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://www.livemint.com/market/wall-street-banks-set-for-banner-year-as-anthropic-spacex-ipos-generate-1-billion-in-fees-11795201100809.html",
-  "source": "Mint Markets",
-  "score": 7,
-  "date": "2026-11-21T00:28:20+05:30",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs-11796429115578.html",
+  "source": "Mint Companies",
+  "score": 8,
+  "date": "2026-12-05T05:35:15+05:30",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-22T01:41:40.024759+05:30"
+  "first_seen": "2026-12-06T02:53:21.655295+05:30"
  },
  {
   "id": "3a57d1dd2fab",
