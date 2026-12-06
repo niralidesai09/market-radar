@@ -1572,36 +1572,6 @@
   "first_seen": "2026-12-05T21:58:53.165755+05:30"
  },
  {
-  "id": "d9d4e1d5dbc9",
-  "headline": "Anthropic Runs Unusual IPO Process Chafing Investment Bankers",
-  "the_number": "-",
-  "why_it_matters": "Nontraditional listing processes disrupt conventional investment banking practices.",
-  "founder_takeaway": "Unconventional IPO routes can cause tension with investment bankers.",
-  "sentiment": "Neutral",
-  "category": "IPO",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Anthropic",
-   "SpaceX"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/like-spacex-anthropic-ran-an-unusual-ipo-process-chafing-some-bankers-11795345268760.html",
-  "source": "Mint Companies",
-  "score": 8,
-  "date": "2026-11-22T16:31:08+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-22T21:00:17.389312+05:30"
- },
- {
   "id": "b69023a585bf",
   "headline": "Brookfield to acquire PGP Glass for $1.7 billion",
   "the_number": "$1.7 billion",
@@ -7058,11 +7028,11 @@
   "first_seen": "2026-12-06T15:26:02.412246+05:30"
  },
  {
-  "id": "cf80166ae0fa",
-  "headline": "Tata Sons Board Revisits Listing Debate Amid Internal Rift",
+  "id": "f012ede9e45b",
+  "headline": "Tata Sons Prepares For Potential IPO By August 2027",
   "the_number": "-",
-  "why_it_matters": "Internal disagreements between trusts and board complicate high-profile listing decisions.",
-  "founder_takeaway": "Maintain leadership alignment on listing plans to avoid governance disputes.",
+  "why_it_matters": "A mega listing faces hurdles from Tata Trusts and court proceedings.",
+  "founder_takeaway": "Internal governance disputes can delay public listing plans significantly.",
   "sentiment": "Neutral",
   "category": "IPO",
   "sector_tags": [
@@ -7074,18 +7044,78 @@
   ],
   "geography": "India",
   "amount_usd_m": null,
-  "impact": "Watch",
+  "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/news/tata-sons-board-meeting-listing-issue-11795342582808.html",
+  "url": "https://www.livemint.com/companies/news/tata-sons-prepares-for-ipo-by-august-2027-but-tata-trusts-dispute-could-delay-indias-potential-stock-market-listing-11796551474645.html",
   "source": "Mint Companies",
-  "score": 7,
-  "date": "2026-11-22T16:05:50+05:30",
+  "score": 8,
+  "date": "2026-12-06T16:22:49+05:30",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-22T21:00:17.389312+05:30"
+  "first_seen": "2026-12-06T21:59:41.748213+05:30"
+ },
+ {
+  "id": "ed6071ddf89f",
+  "headline": "Lending Tech Startup Fibe Sets IPO For December 10",
+  "the_number": "-",
+  "why_it_matters": "Lending tech startups continue tapping public markets amid strong demand.",
+  "founder_takeaway": "Strong lending fundamentals can open viable public market exit paths.",
+  "sentiment": "Bullish",
+  "category": "IPO",
+  "sector_tags": [
+   "fintech"
+  ],
+  "companies": [
+   "Fibe",
+   "EarlySalary"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10/",
+  "source": "Inc42",
+  "score": 8,
+  "date": "2026-12-06T13:58:59+00:00",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-06T21:59:41.748213+05:30"
+ },
+ {
+  "id": "6cf91806dd5c",
+  "headline": "OYO Parent PRISM Targets Rs 27,000 Cr IPO Valuation",
+  "the_number": "Rs 27,000 Cr",
+  "why_it_matters": "Reflects valuation multiple of about 9x expected current-year EBITDA.",
+  "founder_takeaway": "Anchor enterprise valuation targets on clear EBITDA multiples.",
+  "sentiment": "Bullish",
+  "category": "IPO",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "OYO",
+   "PRISM"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://yourstory.com/2026/12/oyo-parent-prism-eyes-enterprise-value-of-rs-27000-cr-for-ipo-sources",
+  "source": "YourStory",
+  "score": 8,
+  "date": "2026-12-06T11:49:23+00:00",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-06T21:59:41.748213+05:30"
  },
  {
   "id": "a285b673a33c",
@@ -14670,5 +14700,89 @@
   "archive_url": null,
   "unconfirmed": false,
   "first_seen": "2026-12-06T15:26:02.412246+05:30"
+ },
+ {
+  "id": "86c014631b4d",
+  "headline": "Bitcoin Plunges Below $42,000 On AI Security Concerns",
+  "the_number": "$42,000",
+  "why_it_matters": "Concerns over AI and quantum threats trigger broad crypto liquidation.",
+  "founder_takeaway": "Technological threats can quickly erode confidence in underlying asset security.",
+  "sentiment": "Bearish",
+  "category": "Macro",
+  "sector_tags": [
+   "fintech",
+   "AI"
+  ],
+  "companies": [],
+  "geography": "Global",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-tumbles-below-42000-on-ai-driven-encryption-fears/articleshow/136493011.cms",
+  "source": "Economic Times Markets",
+  "score": 7,
+  "date": "2026-12-06T10:10:14+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-06T21:59:41.748213+05:30"
+ },
+ {
+  "id": "c0bf1aac4fe5",
+  "headline": "Stock Markets Revise Closing Auction And Derivatives Settlement Framework",
+  "the_number": "-",
+  "why_it_matters": "New rules alter closing prices and final derivatives contract settlements.",
+  "founder_takeaway": "Market microstructure changes impact execution, hedging, and liquidity dynamics.",
+  "sentiment": "Neutral",
+  "category": "Policy",
+  "sector_tags": [
+   "fintech"
+  ],
+  "companies": [],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-market-changes-from-december-7-closing-auction-timings-derivatives-trading-and-f-o-settlement-explained-11796571856762.html",
+  "source": "Mint Markets",
+  "score": 7,
+  "date": "2026-12-06T21:50:19+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-06T21:59:41.748213+05:30"
+ },
+ {
+  "id": "53adb88b90c2",
+  "headline": "Auditors Raise Significant Doubt Over SpiceJet Survival",
+  "the_number": "-",
+  "why_it_matters": "Auditor going-concern warnings signal severe financial stress for the airline.",
+  "founder_takeaway": "Prolonged financial distress risks critical operational and auditor red flags.",
+  "sentiment": "Bearish",
+  "category": "Earnings",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "SpiceJet"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZEY1X3c5SGVqclBVbW1vS09EbGt2a293Y09tS0kySGhlNXRpTG9ldmNnd0VJczZWaldNdUQ1NlVCWnV0Q2lRNUxYanEyLTV2WXNObUlvRk5iOWdHVkFFZERQRTByem9wbTVRZDZKMGFtbHJKc3BhOEJCY3k1eEkxbnlmOWMxSTgtVzZYM3Q3Z29sTFBqeHFPNVk3Xy1oU2dkNnQtZUN0RlFTMFB2ZGNGSUw2aE5HbFk?oc=5",
+  "source": "Reuters (Google News)",
+  "score": 7,
+  "date": "2026-12-06T08:29:16+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-06T21:59:41.748213+05:30"
  }
 ]
