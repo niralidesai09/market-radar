@@ -87,38 +87,6 @@
   "first_seen": "2026-12-05T15:45:13.353770+05:30"
  },
  {
-  "id": "c790e0bf107e",
-  "headline": "Amazon Eyes $7.5B Deal for AI Startup Decart",
-  "the_number": "$7.5 billion",
-  "why_it_matters": "AWS seeks to improve chip efficiency and challenge Nvidia's dominance.",
-  "founder_takeaway": "Efficiency-boosting AI infrastructure software commands premium valuations.",
-  "sentiment": "Neutral",
-  "category": "M&A",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Amazon",
-   "Decart",
-   "Nvidia",
-   "AWS"
-  ],
-  "geography": "Global",
-  "amount_usd_m": 7500,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/news/amazon-eyes-7-5-billion-decart-deal-to-boost-ai-chip-efficiency-challenge-nvidia-5-things-to-know-11795310250674.html",
-  "source": "Mint Companies",
-  "score": 9,
-  "date": "2026-11-22T07:20:46+05:30",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": true,
-  "first_seen": "2026-11-22T14:54:28.989512+05:30"
- },
- {
   "id": "5cb53fc05f7f",
   "headline": "Tata Steel Agrees ₹28,000 Cr Deal With APL Apollo",
   "the_number": "₹28,000 cr",
@@ -1602,65 +1570,6 @@
   "archive_url": null,
   "unconfirmed": true,
   "first_seen": "2026-12-05T21:58:53.165755+05:30"
- },
- {
-  "id": "e56eca35b9c0",
-  "headline": "Anthropic Shares Fall 9% Following Market Debut",
-  "the_number": "9%",
-  "why_it_matters": "Signals growing investor skepticism regarding stretched 40-times-sales AI valuations.",
-  "founder_takeaway": "Public markets demand sustainable revenue multiples over pure AI hype.",
-  "sentiment": "Bearish",
-  "category": "IPO",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Anthropic",
-   "OpenAI"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-debut-stumble-delivers-reality-check-for-ai-trade/articleshow/136066633.cms",
-  "source": "Economic Times Markets",
-  "score": 8,
-  "date": "2026-11-22T09:00:15+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-22T14:54:28.989512+05:30"
- },
- {
-  "id": "2c8878c8a387",
-  "headline": "California Investigates Nvidia Over China Chip Sales Disclosures",
-  "the_number": "-",
-  "why_it_matters": "Legal probe over misleading investors threatens potential civil or criminal penalties.",
-  "founder_takeaway": "Strict compliance in cross-border tech sales disclosures is critical.",
-  "sentiment": "Bearish",
-  "category": "Policy",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Nvidia"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/news/more-trouble-for-nvidia-california-issues-subpoena-probe-to-look-at-potential-criminal-law-violations-what-we-know-11795314313192.html",
-  "source": "Mint Companies",
-  "score": 8,
-  "date": "2026-11-22T08:09:32+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-22T14:54:28.989512+05:30"
  },
  {
   "id": "d9d4e1d5dbc9",
@@ -7088,155 +6997,65 @@
   "first_seen": "2026-12-06T02:53:21.655295+05:30"
  },
  {
-  "id": "3a57d1dd2fab",
-  "headline": "Private InvITs Plan Rs 17,000 Crore Public Offerings",
-  "the_number": "Rs 17,000 crore",
-  "why_it_matters": "Mobilises long-term capital for infrastructure expansion from broader investor pools.",
-  "founder_takeaway": "Public trusts offer scaled alternative financing for heavy infrastructure.",
+  "id": "267bfaa337a2",
+  "headline": "Seven IPOs to Hit Primary Market Next Week",
+  "the_number": "Rs 6,000 Cr",
+  "why_it_matters": "Strong primary market activity signals robust investor appetite for public offerings.",
+  "founder_takeaway": "Public markets offer sizable liquidity for mature growth companies.",
   "sentiment": "Bullish",
   "category": "IPO",
   "sector_tags": [
+   "fintech",
    "other"
   ],
   "companies": [
-   "Brookfield",
-   "Investcorp"
+   "Gujarat Victory Forgings",
+   "InCred Holdings",
+   "Veritas Finance"
   ],
   "geography": "India",
   "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/invit-ipo-rush-gathers-pace-4-5-private-trusts-likely-to-go-public-by-mar-2027/articleshow/136069094.cms",
-  "source": "Economic Times Markets",
-  "score": 7,
-  "date": "2026-11-22T12:15:10+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-22T14:54:28.989512+05:30"
- },
- {
-  "id": "b47249f5ebe2",
-  "headline": "CrowdStrike Talks with Zscaler Highlight Cybersecurity Consolidation",
-  "the_number": "-",
-  "why_it_matters": "Rising AI-powered cyber threats drive multibillion-dollar defensive mergers.",
-  "founder_takeaway": "Consolidation speeds up as enterprise clients demand unified security suites.",
-  "sentiment": "Neutral",
-  "category": "M&A",
-  "sector_tags": [
-   "SaaS",
-   "AI"
-  ],
-  "companies": [
-   "CrowdStrike",
-   "Zscaler"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Watch",
+  "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/crowdstrikes-talks-with-zscaler-show-ai-led-cyber-consolidation-11795289624175.html",
-  "source": "Mint Companies",
-  "score": 7,
-  "date": "2026-11-22T01:03:43+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-22T14:54:28.989512+05:30"
- },
- {
-  "id": "673a42e02528",
-  "headline": "Mahanadi Coalfields IPO Premium Plunges 92% Amid Weak Bids",
-  "the_number": "92%",
-  "why_it_matters": "Subdued near-term retail demand threatens listing gains despite strong cash flows.",
-  "founder_takeaway": "Solid fundamentals may still face weak short-term public market appetite.",
-  "sentiment": "Bearish",
-  "category": "IPO",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Mahanadi Coalfields"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/market/ipo/mahanadi-coalfields-ipo-gmp-check-down-92-from-rs-9-25-to-rs-0-7-issue-struggles-to-attract-bids-subscribe-or-avoid-11795252154826.html",
-  "source": "Mint Markets",
-  "score": 7,
-  "date": "2026-11-21T15:56:10+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-22T14:54:28.989512+05:30"
- },
- {
-  "id": "9b55638bc866",
-  "headline": "Atomberg Partners with Voltas to Build AC Compressors",
-  "the_number": "-",
-  "why_it_matters": "Strengthens manufacturing capabilities ahead of consumer appliance startup's planned IPO.",
-  "founder_takeaway": "Strategic joint ventures with legacy leaders de-risk capital-heavy manufacturing.",
-  "sentiment": "Bullish",
-  "category": "Big Tech/AI",
-  "sector_tags": [
-   "D2C",
-   "other"
-  ],
-  "companies": [
-   "Atomberg",
-   "Voltas"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://inc42.com/buzz/atomberg-voltas-execute-jv-agreement-to-build-ac-compressors/",
-  "source": "Inc42",
-  "score": 7,
-  "date": "2026-11-21T20:41:00+00:00",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-22T14:54:28.989512+05:30"
- },
- {
-  "id": "9148533afc9b",
-  "headline": "Noel Tata Requests Tata Sons Board Meeting Recordings",
-  "the_number": "-",
-  "why_it_matters": "Highlights governance and oversight discussions within India's largest conglomerate holding firm.",
-  "founder_takeaway": "Rigorous board documentation is essential for transparent corporate governance.",
-  "sentiment": "Neutral",
-  "category": "Big Tech/AI",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Tata Trusts",
-   "Tata Sons"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://yourstory.com/2026/11/noel-seeks-tata-sons-board-meet-recordings-objects",
+  "url": "https://yourstory.com/2026/12/seven-ipos-to-hit-primary-market-next-week-to-raise-rs-6000-cr",
   "source": "YourStory",
-  "score": 7,
-  "date": "2026-11-21T08:17:30+00:00",
+  "score": 8,
+  "date": "2026-12-06T06:30:19+00:00",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-22T14:54:28.989512+05:30"
+  "first_seen": "2026-12-06T15:26:02.412246+05:30"
+ },
+ {
+  "id": "aa5127f153e8",
+  "headline": "IOC Approves $1.8 Billion Green Ammonia and Petrochemical Projects",
+  "the_number": "$1.8 billion",
+  "why_it_matters": "Drives significant capital toward domestic clean energy and chemical infrastructure.",
+  "founder_takeaway": "Large energy transitions unlock massive enterprise supply chain opportunities.",
+  "sentiment": "Bullish",
+  "category": "Macro",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "IOC"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU3YzQ3hmUUgwWTdXZFlzcUNCbXg2UXU1LUFxeTlJcHlaX0ZxZTBNMnUwdTRmSmJQTjRwdkhvOWV3dVIxMFZydnJEUTNxRkRYaVJxcTNCT2pFeHA0OTU5NGhoanVNNmpESVluS0hPbXlEYWM1MFZjNmFvSl9IcFpKQkIwRDFCWTNXQjdVN2RXYnZaSTVJZkdhM3R2QnhWLTRYYng2djhKWV9TVWpBckxFQ1JWRFRQZw?oc=5",
+  "source": "Reuters (Google News)",
+  "score": 8,
+  "date": "2026-12-05T13:19:37+00:00",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-06T15:26:02.412246+05:30"
  },
  {
   "id": "cf80166ae0fa",
@@ -14734,5 +14553,122 @@
   "archive_url": null,
   "unconfirmed": false,
   "first_seen": "2026-12-05T21:58:53.165755+05:30"
+ },
+ {
+  "id": "0f837ea8d76f",
+  "headline": "SpiceJet Reports ₹1,843 Crore Loss, Auditor Flags Survival Doubts",
+  "the_number": "₹1,842.8 crore",
+  "why_it_matters": "Severe liquidity constraints and recurring losses threaten ongoing airline operations.",
+  "founder_takeaway": "Cash burn and revenue drops jeopardize business continuity quickly.",
+  "sentiment": "Bearish",
+  "category": "Earnings",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "SpiceJet"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/news/spicejet-posts-1-843-crore-fy26-loss-auditor-flags-doubts-over-airlines-survival-11796530628534.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-12-06T10:18:21+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-06T15:26:02.412246+05:30"
+ },
+ {
+  "id": "d7187b5042dd",
+  "headline": "IREDA Board Approves Up to ₹2,994 Crore QIP",
+  "the_number": "₹2,994 crore",
+  "why_it_matters": "Enables IREDA to raise substantial capital for green energy financing.",
+  "founder_takeaway": "Plan equity dilution carefully to maintain necessary strategic control.",
+  "sentiment": "Bullish",
+  "category": "Funding",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "IREDA"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/market/stock-market-news/ireda-board-approves-up-to-rs-2-994-crore-fundraising-through-qip-what-does-it-mean-for-psu-shares-11796447353580.html",
+  "source": "Mint Markets",
+  "score": 7,
+  "date": "2026-12-05T11:14:42+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-06T15:26:02.412246+05:30"
+ },
+ {
+  "id": "dfc8f95a7505",
+  "headline": "IPO-Bound InCred Profit Jumps 65% in H1 FY27",
+  "the_number": "₹320 Cr",
+  "why_it_matters": "Surging profitability strengthens the fintech unicorn's upcoming public listing positioning.",
+  "founder_takeaway": "Strong bottom-line growth creates an ideal momentum for IPOs.",
+  "sentiment": "Bullish",
+  "category": "Earnings",
+  "sector_tags": [
+   "fintech"
+  ],
+  "companies": [
+   "InCred Holdings",
+   "InCred Finance"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion/",
+  "source": "Inc42",
+  "score": 7,
+  "date": "2026-12-05T10:14:55+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-06T15:26:02.412246+05:30"
+ },
+ {
+  "id": "0b8ba2a428bc",
+  "headline": "Adani Ports Acquires Karanja Terminal for Rs 682 Cr",
+  "the_number": "Rs 682 cr",
+  "why_it_matters": "Strengthens cargo capacity and regional dominance around the Mumbai harbour.",
+  "founder_takeaway": "Acquisitions paired with expansion capital accelerate regional market dominance.",
+  "sentiment": "Bullish",
+  "category": "M&A",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Adani Ports"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://yourstory.com/2026/12/adani-ports-acquires-karanja-terminal-for-rs-682-cr",
+  "source": "YourStory",
+  "score": 7,
+  "date": "2026-12-06T08:34:14+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-06T15:26:02.412246+05:30"
  }
 ]
