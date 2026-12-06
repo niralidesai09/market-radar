@@ -87,37 +87,6 @@
   "first_seen": "2026-12-05T15:45:13.353770+05:30"
  },
  {
-  "id": "5cb53fc05f7f",
-  "headline": "Tata Steel Agrees ₹28,000 Cr Deal With APL Apollo",
-  "the_number": "₹28,000 cr",
-  "why_it_matters": "Tata Steel transfers its tubes business and Tata Steel Colors unit.",
-  "founder_takeaway": "Divesting non-core business units can unlock massive corporate value.",
-  "sentiment": "Bullish",
-  "category": "M&A",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Tata Steel",
-   "APL Apollo Tubes",
-   "Tata Steel Colors"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Big Move",
-  "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://www.business-standard.com/companies/news/tata-steel-board-clears-28k-cr-sale-of-two-businesses-to-apl-apollo-tubes-126112200721_1.html",
-  "source": "Business Standard Companies",
-  "score": 9,
-  "date": "2026-11-22T21:13:02+05:30",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-23T01:55:40.377837+05:30"
- },
- {
   "id": "6226a67d1fd8",
   "headline": "Tata Steel moves to control APL Apollo for $1.67B",
   "the_number": "$1.67 billion",
@@ -7116,38 +7085,6 @@
   "archive_url": null,
   "unconfirmed": false,
   "first_seen": "2026-12-06T21:59:41.748213+05:30"
- },
- {
-  "id": "a285b673a33c",
-  "headline": "Sebi Proposes Shifting Exchange MD Tenures to Term Limits",
-  "the_number": "65",
-  "why_it_matters": "Proposed regulatory revisions impact leadership tenures at NSE and BSE.",
-  "founder_takeaway": "Regulatory governance shifts can disrupt established executive tenure plans.",
-  "sentiment": "Neutral",
-  "category": "Policy",
-  "sector_tags": [
-   "fintech",
-   "other"
-  ],
-  "companies": [
-   "Sebi",
-   "NSE",
-   "BSE"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/market/nse-bse-chief-tenure-rules-sebi-proposal-11795333434935.html",
-  "source": "Mint Markets",
-  "score": 7,
-  "date": "2026-11-22T15:08:47+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-23T01:55:40.377837+05:30"
  },
  {
   "id": "e00c3bfcd2ca",
@@ -14784,5 +14721,36 @@
   "archive_url": null,
   "unconfirmed": false,
   "first_seen": "2026-12-06T21:59:41.748213+05:30"
+ },
+ {
+  "id": "0839d04e00dd",
+  "headline": "FirstCry Parent Cuts Swara Baby Products IPO Size",
+  "the_number": "Rs 631.69 crore",
+  "why_it_matters": "Weak 66% subscription forced a cut to the subsidiary's IPO size.",
+  "founder_takeaway": "Align valuation and offering size closely with real market appetite.",
+  "sentiment": "Bearish",
+  "category": "IPO",
+  "sector_tags": [
+   "D2C"
+  ],
+  "companies": [
+   "Brainbees Solutions Ltd",
+   "FirstCry",
+   "Swara Baby Products"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://yourstory.com/2026/12/firstcry-parent-cuts-swara-baby-products-ipo-size",
+  "source": "YourStory",
+  "score": 7,
+  "date": "2026-12-06T08:39:43+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-07T02:55:18.784915+05:30"
  }
 ]
