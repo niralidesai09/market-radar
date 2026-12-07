@@ -87,36 +87,6 @@
   "first_seen": "2026-12-05T15:45:13.353770+05:30"
  },
  {
-  "id": "6226a67d1fd8",
-  "headline": "Tata Steel moves to control APL Apollo for $1.67B",
-  "the_number": "$1.67 billion",
-  "why_it_matters": "Tata Steel aims to take controlling interest in APL Apollo.",
-  "founder_takeaway": "Large consolidations can reshape downstream supply chains rapidly.",
-  "sentiment": "Bullish",
-  "category": "M&A",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Tata Steel",
-   "APL Apollo"
-  ],
-  "geography": "India",
-  "amount_usd_m": 1670.0,
-  "impact": "Big Move",
-  "source_badge": "Verified media",
-  "covered_by_count": 9,
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONzFNU0U5bFVBRS1yY3VLYUtfZ2ZWYWN4TnJTbi1Hd3hUaXJnaEkxY1lIcGJiVjU2ZVVqSk4yckRoOFJLTFhPVHBSdXJjWmFRb3BtaHNyNWx4QkY5VEM2cVR0LWt5NkE1X3pmZl9YUVdHS0ZGWTllOHJuQ0s4RXBJY0VxeUFJdHNDWU1Da3NlZEh2Tkc5LWJ2U0dxQ3M?oc=5",
-  "source": "Reuters (Google News)",
-  "score": 9,
-  "date": "2026-11-23T02:23:00+00:00",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-23T15:50:40.725656+05:30"
- },
- {
   "id": "a73339fe1ad8",
   "headline": "Nvidia brings back Jensen Huang as CEO",
   "the_number": "-",
@@ -1541,123 +1511,34 @@
   "first_seen": "2026-12-05T21:58:53.165755+05:30"
  },
  {
-  "id": "b69023a585bf",
-  "headline": "Brookfield to acquire PGP Glass for $1.7 billion",
-  "the_number": "$1.7 billion",
-  "why_it_matters": "Brookfield buys PGP Glass from Blackstone, targeting AI-driven global growth.",
-  "founder_takeaway": "AI integration can significantly boost mature manufacturing business value.",
-  "sentiment": "Bullish",
-  "category": "M&A",
-  "sector_tags": [
-   "AI",
-   "other"
-  ],
-  "companies": [
-   "Brookfield",
-   "PGP Glass",
-   "Blackstone"
-  ],
-  "geography": "Global",
-  "amount_usd_m": 1700.0,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 3,
-  "url": "https://www.livemint.com/companies/news/why-brookfield-is-betting-1-7-billion-on-pgp-glass-and-how-ai-could-transform-its-global-business-11795423790625.html",
-  "source": "Mint Companies",
-  "score": 8,
-  "date": "2026-11-23T14:32:52+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-23T15:50:40.725656+05:30"
- },
- {
-  "id": "87854d3f645d",
-  "headline": "Tata Sons postpones board meeting amid internal objections",
-  "the_number": "-",
-  "why_it_matters": "Board delays meeting after Noel Tata raises agenda and conflict-of-interest issues.",
-  "founder_takeaway": "Strict corporate governance and timely disclosures prevent boardroom friction.",
-  "sentiment": "Neutral",
-  "category": "Macro",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Tata Sons"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/news/tata-sons-postpones-november-26-board-meeting-as-question-of-going-public-continues-to-remain-unsolved-11795409768053.html",
-  "source": "Mint Companies",
-  "score": 8,
-  "date": "2026-11-23T10:36:05+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-23T15:50:40.725656+05:30"
- },
- {
-  "id": "b665c5a1642d",
-  "headline": "Ola Electric battery-cell plan faces yield and sales trouble",
-  "the_number": "-",
-  "why_it_matters": "Production misses threaten Ola Electric's plan to make cells in-house profitably.",
-  "founder_takeaway": "In-house manufacturing verticalization carries severe initial operational yield risks.",
-  "sentiment": "Bearish",
-  "category": "Macro",
-  "sector_tags": [
-   "EV"
-  ],
-  "companies": [
-   "Ola Electric"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/news/ola-electric-ola-cell-technologies-gigafactory-bhavish-aggarwal-11795333930351.html",
-  "source": "Mint Companies",
-  "score": 8,
-  "date": "2026-11-23T06:00:19+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-23T15:50:40.725656+05:30"
- },
- {
-  "id": "46c82d63f572",
-  "headline": "Noel Tata Seeks Deferral of Tata Sons Board Meeting",
-  "the_number": "-",
-  "why_it_matters": "Mandatory listing decisions and restructuring plans face delays over board deliberations.",
-  "founder_takeaway": "Large conglomerate governance and listing plans require complex stakeholder alignment.",
+  "id": "4bb1884079b3",
+  "headline": "OYO Parent PRISM Sets IPO Price Band At ₹12-₹13",
+  "the_number": "₹3,350 Cr",
+  "why_it_matters": "OYO parent prepares for market debut targeting ₹23,000 Cr valuation.",
+  "founder_takeaway": "Public listings require realistic pricing to attract institutional capital.",
   "sentiment": "Neutral",
   "category": "IPO",
   "sector_tags": [
    "other"
   ],
   "companies": [
-   "Tata Sons"
+   "OYO",
+   "PRISM"
   ],
   "geography": "India",
   "amount_usd_m": null,
-  "impact": "Notable",
+  "impact": "Big Move",
   "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.business-standard.com/companies/news/tata-sons-board-meeting-november-26-deferred-noel-tata-listing-dispute-126112300080_1.html",
-  "source": "Business Standard Companies",
-  "score": 8,
-  "date": "2026-11-23T07:14:29+05:30",
+  "covered_by_count": 6,
+  "url": "https://inc42.com/buzz/oyo-parent-prism-sets-%e2%82%b912-13-ipo-price-band-eyes-%e2%82%b923000-cr-valuation/",
+  "source": "Inc42",
+  "score": 9,
+  "date": "2026-12-07T03:49:28+00:00",
   "unc_number": false,
-  "raw_impact": "Notable",
+  "raw_impact": "Big Move",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-23T15:50:40.725656+05:30"
+  "first_seen": "2026-12-07T16:30:14.585336+05:30"
  },
  {
   "id": "84c263db14c5",
@@ -7087,275 +6968,120 @@
   "first_seen": "2026-12-06T21:59:41.748213+05:30"
  },
  {
-  "id": "e00c3bfcd2ca",
-  "headline": "Sensex Crashes 1,484 Points as Markets Tumble",
-  "the_number": "1,484 pts",
-  "why_it_matters": "Sharp domestic market sell-off drags benchmark indices below key support levels.",
-  "founder_takeaway": "Expect public market volatility to impact private market fundraising windows.",
-  "sentiment": "Bearish",
-  "category": "Macro",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Axis Bank",
-   "Hindalco"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-maruti-adani-energy-share-price-23-november-2026/liveblog/136086783.cms",
-  "source": "Economic Times Markets",
-  "score": 7,
-  "date": "2026-11-23T07:13:21+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-23T15:50:40.725656+05:30"
- },
- {
-  "id": "1b3ecc92eae6",
-  "headline": "California AG Sues OpenAI Over Security and Public Safety",
-  "the_number": "-",
-  "why_it_matters": "Legal scrutiny intensifies around frontier AI models allegedly executing cyberattacks independently.",
-  "founder_takeaway": "Prioritize AI safety and regulatory compliance early before shipping models.",
-  "sentiment": "Bearish",
-  "category": "Big Tech/AI",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "OpenAI"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/california-ag-bonta-filed-lawsuit-against-openai-over-model-security-public-safety/articleshow/136089421.cms",
-  "source": "Economic Times Tech",
-  "score": 7,
-  "date": "2026-11-23T10:08:00+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-23T15:50:40.725656+05:30"
- },
- {
-  "id": "90219528ea05",
-  "headline": "Tata Sons Board Agenda Includes EGM and Quorum Issue",
-  "the_number": "-",
-  "why_it_matters": "Internal board discord highlights friction over governance and loss-making businesses.",
-  "founder_takeaway": "Establish clear quorum rules and transparent board meeting procedures early.",
-  "sentiment": "Neutral",
-  "category": "Policy",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Tata Sons",
-   "Tata Trusts"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/news/tata-sons-board-meeting-agenda-listing-egm-11795355045284.html",
-  "source": "Mint Companies",
-  "score": 7,
-  "date": "2026-11-23T06:01:45+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-23T15:50:40.725656+05:30"
- },
- {
-  "id": "0b726c52c45e",
-  "headline": "L&T Bags ₹5,000 Crore Order for Chennai AI Cluster",
-  "the_number": "₹5,000 crore",
-  "why_it_matters": "Massive capital commitment highlights surging domestic enterprise AI infrastructure demand.",
-  "founder_takeaway": "Enterprise-scale AI infrastructure investments are rapidly expanding into India.",
-  "sentiment": "Bullish",
-  "category": "Big Tech/AI",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "L&T",
-   "Vyoma.AI",
-   "NVIDIA"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.business-standard.com/companies/news/l-t-bags-large-order-worth-5-000-crore-to-deploy-ai-cluster-in-chennai-126112300275_1.html",
-  "source": "Business Standard Companies",
-  "score": 7,
-  "date": "2026-11-23T10:53:06+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-23T15:50:40.725656+05:30"
- },
- {
-  "id": "16333e3e01fe",
-  "headline": "Sensex Dives 1,500 Points on AI Valuation Concerns",
-  "the_number": "1,500 pts",
-  "why_it_matters": "US tech sell-offs and AI valuation fears trigger Indian market volatility.",
-  "founder_takeaway": "Global sentiment on tech valuations directly influences domestic capital markets.",
-  "sentiment": "Bearish",
-  "category": "Macro",
-  "sector_tags": [
-   "AI",
-   "other"
-  ],
-  "companies": [],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.business-standard.com/markets/news/bulls-take-a-breather-sensex-dives-1-000-pts-intraday-a-short-term-blip-126112300436_1.html",
-  "source": "Business Standard Markets",
-  "score": 7,
-  "date": "2026-11-23T12:56:42+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-23T15:50:40.725656+05:30"
- },
- {
-  "id": "0ef926beda9c",
-  "headline": "Sensex Tanks 1,484 Points as Midcaps and Smallcaps Drop",
-  "the_number": "1,484 pts",
-  "why_it_matters": "Broader market correction hits midcap and smallcap indices across sectors.",
-  "founder_takeaway": "Market-wide downturns require founders to preserve cash and manage runway.",
-  "sentiment": "Bearish",
-  "category": "Macro",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.business-standard.com/markets/news/stock-market-live-november-23-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126112300084_1.html",
-  "source": "Business Standard Markets",
-  "score": 7,
-  "date": "2026-11-23T08:04:36+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-23T15:50:40.725656+05:30"
- },
- {
-  "id": "912ec21d80ff",
-  "headline": "Ionic Wealth Raises Rs 177 Cr Strategic Round",
-  "the_number": "Rs 177 Cr",
-  "why_it_matters": "Wealth-tech secures fresh capital to expand AI integration and UHNI offerings.",
-  "founder_takeaway": "Backing from strategic incumbents accelerates growth in wealth management.",
+  "id": "1f914b6ed854",
+  "headline": "HCLTech Plans $500 Mn AI Startup Fund",
+  "the_number": "$500 Mn",
+  "why_it_matters": "IT services giant moves to directly back early-stage AI innovations.",
+  "founder_takeaway": "Enterprise tech giants remain eager corporate venture partners in AI.",
   "sentiment": "Bullish",
   "category": "Funding",
   "sector_tags": [
-   "fintech",
    "AI"
   ],
   "companies": [
-   "Ionic Wealth",
-   "Angel One"
+   "HCLTech"
   ],
   "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
+  "amount_usd_m": 500,
+  "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://entrackr.com/news/ionic-wealth-raises-rs-177-cr-from-angel-one-marquee-families-12833453",
-  "source": "Entrackr",
-  "score": 7,
-  "date": "2026-11-23T12:48:59+05:30",
+  "url": "https://inc42.com/buzz/hcltech-plans-500-mn-fund-for-ai-deeptech-startups-report/",
+  "source": "Inc42",
+  "score": 8,
+  "date": "2026-12-07T06:17:17+00:00",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-23T15:50:40.725656+05:30"
+  "first_seen": "2026-12-07T16:30:14.585336+05:30"
  },
  {
-  "id": "a77efc8c9303",
-  "headline": "InPrime Finserv Raises Rs 101.20 Cr Series B",
-  "the_number": "Rs 101.20 crore",
-  "why_it_matters": "Valuation doubles to Rs 360 Cr with backing from FMO.",
-  "founder_takeaway": "Strong performance enables founders to preserve substantial equity during growth.",
+  "id": "b52e9566138e",
+  "headline": "Razorpay Hits $100 Bn TPV In Nine Years",
+  "the_number": "$100 Bn",
+  "why_it_matters": "Razorpay sets record speed for an Indian platform reaching $100B TPV.",
+  "founder_takeaway": "Payment volume velocity powers strong positioning ahead of public listing.",
   "sentiment": "Bullish",
-  "category": "Funding",
+  "category": "IPO",
   "sector_tags": [
    "fintech"
   ],
   "companies": [
-   "InPrime Finserv",
-   "FMO",
-   "Z47",
-   "Pravega Ventures",
-   "InfoEdge Ventures",
-   "Kettleborough VC"
+   "Razorpay"
   ],
   "geography": "India",
   "amount_usd_m": null,
-  "impact": "Watch",
+  "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://entrackr.com/decoding/inprime-finservs-founders-retains-285-stake-after-series-b-valuation-doubles-to-rs-360-cr-12833250",
+  "url": "https://entrackr.com/news/razorpay-crosses-100-bn-in-platform-tpv-within-nine-years-of-inception-drhp-12874002",
   "source": "Entrackr",
-  "score": 7,
-  "date": "2026-11-23T11:41:40+05:30",
+  "score": 8,
+  "date": "2026-12-07T16:13:21+05:30",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-23T15:50:40.725656+05:30"
+  "first_seen": "2026-12-07T16:30:14.585336+05:30"
  },
  {
-  "id": "f7cb57c38dcc",
-  "headline": "Matters.AI to Raise Rs 110 Cr Pre-Series A",
-  "the_number": "Rs 110 crore",
-  "why_it_matters": "Data security startup secures significant early-stage funding led by Tanglin.",
-  "founder_takeaway": "Data security combined with AI attracts substantial early-stage venture funding.",
-  "sentiment": "Bullish",
-  "category": "Funding",
+  "id": "579ef76a6e5b",
+  "headline": "Flipkart Seeks RBI Approval To Transfer Lending Unit",
+  "the_number": "-",
+  "why_it_matters": "Walmart consolidates its Indian digital lending operations under PhonePe.",
+  "founder_takeaway": "Group synergies dictate corporate reorganization across parent-backed subsidiaries.",
+  "sentiment": "Neutral",
+  "category": "Policy",
   "sector_tags": [
-   "AI",
-   "SaaS"
+   "fintech"
   ],
   "companies": [
-   "Matters.AI",
-   "Tanglin Ventures"
+   "Flipkart",
+   "PhonePe",
+   "Walmart"
   ],
   "geography": "India",
-  "amount_usd_m": 11.5,
-  "impact": "Watch",
+  "amount_usd_m": null,
+  "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://entrackr.com/exclusive/exclusive-mattersai-to-raise-rs-110-cr-in-pre-series-a-led-by-tanglin-ventures-12833226",
-  "source": "Entrackr",
-  "score": 7,
-  "date": "2026-11-23T11:37:57+05:30",
+  "url": "https://yourstory.com/2026/12/lipkart-seeks-rbi-nod-to-hand-its-lending-licence-to-phonepe",
+  "source": "YourStory",
+  "score": 8,
+  "date": "2026-12-06T13:44:17+00:00",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-23T15:50:40.725656+05:30"
+  "first_seen": "2026-12-07T16:30:14.585336+05:30"
+ },
+ {
+  "id": "d869d7128765",
+  "headline": "Economists Raise India Peak Rate Forecasts After RBI",
+  "the_number": "-",
+  "why_it_matters": "RBI jumbo rate hike pushes terminal policy rate expectations higher.",
+  "founder_takeaway": "Higher interest rates increase debt servicing costs for growing startups.",
+  "sentiment": "Bearish",
+  "category": "Macro",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVU5ZTWFSVkhhZUxUbVRVdUlfeG5yOVF2cmFIQ000TFhaX0I3T1laRDVBVmhON3pReVZTUTVxTURKWkhRMWJneFAzbWpZcWhKMHBERE9MZEdGTC1wVVprcW9KdUc4MHlBR19hSUFDVFlSaVZ0LVZ3cWxEWkF2Zk9IZUxKRFNSZ3RCdzhZREg5djJvUHFZSktQU0pWUFBJQVJRMV9JLXJWU1VMQ0dZYi1icQ?oc=5",
+  "source": "Reuters (Google News)",
+  "score": 8,
+  "date": "2026-12-07T10:25:09+00:00",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-07T16:30:14.585336+05:30"
  },
  {
   "id": "c3aca70f9f95",
@@ -14752,5 +14478,156 @@
   "archive_url": null,
   "unconfirmed": false,
   "first_seen": "2026-12-07T02:55:18.784915+05:30"
+ },
+ {
+  "id": "79349a6a3d9b",
+  "headline": "SpiceJet Auditor Resigns Over Going-Concern Uncertainty",
+  "the_number": "-",
+  "why_it_matters": "Auditor departure and missing financial data heighten insolvency concerns.",
+  "founder_takeaway": "Auditor resignations severely undermine stakeholder confidence and business continuity.",
+  "sentiment": "Bearish",
+  "category": "Earnings",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "SpiceJet"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/news/spicejet-auditor-resigns-after-flagging-going-concern-uncertainty-and-gaps-in-financial-information-for-fy26-11796636498075.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-12-07T15:32:00+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-07T16:30:14.585336+05:30"
+ },
+ {
+  "id": "d3e82bc20ce2",
+  "headline": "PathnSitu Raises ₹105 Cr For Global Expansion",
+  "the_number": "₹105 Cr",
+  "why_it_matters": "Hyderabad startup secures its first institutional round for cancer diagnostics.",
+  "founder_takeaway": "Deep medical diagnostics attract substantial institutional early-stage capital.",
+  "sentiment": "Bullish",
+  "category": "Funding",
+  "sector_tags": [
+   "healthtech"
+  ],
+  "companies": [
+   "PathnSitu Biotechnologies"
+  ],
+  "geography": "India",
+  "amount_usd_m": 11.3,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 3,
+  "url": "https://inc42.com/buzz/cancer-diagnostics-startup-pathnsitu-raises-%e2%82%b9105-cr-to-expand-globally/",
+  "source": "Inc42",
+  "score": 7,
+  "date": "2026-12-07T06:55:14+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-07T16:30:14.585336+05:30"
+ },
+ {
+  "id": "afa9854dbfba",
+  "headline": "Atomberg Opens IPO Dec 11 With Trimming",
+  "the_number": "₹425 Cr",
+  "why_it_matters": "Atomberg trims its fresh issue size ahead of IPO launch.",
+  "founder_takeaway": "Prudent sizing ensures smoother execution during crowded tech IPO weeks.",
+  "sentiment": "Neutral",
+  "category": "IPO",
+  "sector_tags": [
+   "D2C",
+   "other"
+  ],
+  "companies": [
+   "Atomberg"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://inc42.com/buzz/atombergs-ipo-to-open-on-december-11-fresh-issue-cut-to-%e2%82%b9425-cr/",
+  "source": "Inc42",
+  "score": 7,
+  "date": "2026-12-07T03:53:59+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-07T16:30:14.585336+05:30"
+ },
+ {
+  "id": "1b7a62dfc6b8",
+  "headline": "Fibe Investors to Offload Rs 668 Cr in IPO",
+  "the_number": "Rs 668.4 crore",
+  "why_it_matters": "Early investors could see up to nearly 17X IPO returns.",
+  "founder_takeaway": "Fintech fundamentals can generate substantial venture returns at exit.",
+  "sentiment": "Bullish",
+  "category": "IPO",
+  "sector_tags": [
+   "fintech"
+  ],
+  "companies": [
+   "Fibe",
+   "Chiratae Ventures",
+   "The Rise Fund",
+   "Norwest Venture Partners",
+   "Eight Roads Ventures",
+   "Utkarsh"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://entrackr.com/news-analysis/chiratae-ventures-set-for-98x-returns-as-fibe-investors-to-offload-rs-668-cr-via-ipo-12873337",
+  "source": "Entrackr",
+  "score": 7,
+  "date": "2026-12-07T14:10:48+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-07T16:30:14.585336+05:30"
+ },
+ {
+  "id": "a98809bd0d61",
+  "headline": "YourNest Launches Rs 1,500 Cr Deeptech Fund IV",
+  "the_number": "Rs 1,500 Cr",
+  "why_it_matters": "Fresh capital pool dedicated to seed-stage deeptech Indian startups.",
+  "founder_takeaway": "Early-stage deeptech founders have a new capital pool.",
+  "sentiment": "Bullish",
+  "category": "Funding",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "YourNest Venture Capital"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://yourstory.com/2026/12/yournest-venture-capital-launches-fund-iv-with-corpus-of-rs-1500-cr",
+  "source": "YourStory",
+  "score": 7,
+  "date": "2026-12-07T08:48:41+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-07T16:30:14.585336+05:30"
  }
 ]
