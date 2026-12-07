@@ -1,36 +1,5 @@
 [
  {
-  "id": "383d3562e2f8",
-  "headline": "CrowdStrike acquires Zscaler for $44 billion",
-  "the_number": "$44 billion",
-  "why_it_matters": "Massive cybersecurity consolidation aims to bolster enterprise AI agent defenses.",
-  "founder_takeaway": "Enterprise security is becoming an essential pillar for AI.",
-  "sentiment": "Neutral",
-  "category": "M&A",
-  "sector_tags": [
-   "SaaS",
-   "AI"
-  ],
-  "companies": [
-   "CrowdStrike",
-   "Zscaler"
-  ],
-  "geography": "Global",
-  "amount_usd_m": 44000,
-  "impact": "Big Move",
-  "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/",
-  "source": "TechCrunch",
-  "score": 10,
-  "date": "2026-11-23T16:20:11+00:00",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T00:53:52.113840+05:30"
- },
- {
   "id": "5d81a267ea9a",
   "headline": "India Surprises With Outsized Rate Hike As Inflation Grows",
   "the_number": "-",
@@ -85,125 +54,6 @@
   "archive_url": null,
   "unconfirmed": false,
   "first_seen": "2026-12-05T15:45:13.353770+05:30"
- },
- {
-  "id": "a73339fe1ad8",
-  "headline": "Nvidia brings back Jensen Huang as CEO",
-  "the_number": "-",
-  "why_it_matters": "Geopolitical probe continues while founder returns to stabilize Nvidia.",
-  "founder_takeaway": "Founders must prepare strong compliance oversight amid geopolitical scrutiny.",
-  "sentiment": "Bullish",
-  "category": "Big Tech/AI",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Nvidia"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Big Move",
-  "source_badge": "Verified media",
-  "covered_by_count": 13,
-  "url": "https://www.livemint.com/companies/news/nvidia-brings-back-jensen-huang-as-ceo-amid-china-spy-affair-row-read-full-statement-11795443783057.html",
-  "source": "Mint Companies",
-  "score": 9,
-  "date": "2026-11-23T20:15:19+05:30",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T00:53:52.113840+05:30"
- },
- {
-  "id": "e483a8800952",
-  "headline": "Amazon acquires Decart tech for $7.5 billion",
-  "the_number": "$7.5 billion",
-  "why_it_matters": "Amazon secures optimization technology to accelerate its Trainium chip launch.",
-  "founder_takeaway": "Specialized AI optimization talent commands premium acquisition prices.",
-  "sentiment": "Neutral",
-  "category": "M&A",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Amazon",
-   "Decart"
-  ],
-  "geography": "Global",
-  "amount_usd_m": 7500,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-  "source": "TechCrunch",
-  "score": 9,
-  "date": "2026-11-23T17:14:23+00:00",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": true,
-  "first_seen": "2026-11-24T00:53:52.113840+05:30"
- },
- {
-  "id": "15da0cbca7e4",
-  "headline": "Sierra hits $30B valuation after Series F",
-  "the_number": "$1.75 billion",
-  "why_it_matters": "Enterprise customer experience AI demand pushes valuation to $30 billion.",
-  "founder_takeaway": "Enterprise AI applications are capturing massive capital and rapid valuations.",
-  "sentiment": "Bullish",
-  "category": "Funding",
-  "sector_tags": [
-   "AI",
-   "SaaS"
-  ],
-  "companies": [
-   "Sierra"
-  ],
-  "geography": "Global",
-  "amount_usd_m": 1750,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-  "source": "TechCrunch",
-  "score": 9,
-  "date": "2026-11-23T14:43:03+00:00",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": true,
-  "first_seen": "2026-11-24T00:53:52.113840+05:30"
- },
- {
-  "id": "6dc434a80c86",
-  "headline": "Tata Steel selling tubes business for $3B",
-  "the_number": "$3 billion",
-  "why_it_matters": "Tata Steel divests key downstream units to APL Apollo.",
-  "founder_takeaway": "Divesting non-core business lines unlocks capital for core strategies.",
-  "sentiment": "Bullish",
-  "category": "M&A",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Tata Steel",
-   "APL Apollo"
-  ],
-  "geography": "India",
-  "amount_usd_m": 3000,
-  "impact": "Big Move",
-  "source_badge": "Verified media",
-  "covered_by_count": 3,
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcVpWcGJLY3JCOXlyRUZaR3p4MmNSU3V3Qm12b0N1aG5IcC00dDVJSnVsUFZ6dnU3VE5CWVZFVUc0ajhjZEgtRHFXRWVjUDQwTkwzTnJPVFlsZzJ3MVFOVXRPM3Rmc3o5ekZJci1QQ21jQWR4Z2dLQjdsSTZsRU8xNS1JMThzZTJ5SnZ3alpINjhUT05Hb0ZWNUdBUXNCc3l0OUZSZDlveW5pV0s4dTE0ZC1NeG9nS21zUGw2ZE94MA?oc=5",
-  "source": "Reuters (Google News)",
-  "score": 9,
-  "date": "2026-11-22T18:35:50+00:00",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T00:53:52.113840+05:30"
  },
  {
   "id": "4c21ec4b1f45",
@@ -1541,152 +1391,96 @@
   "first_seen": "2026-12-07T16:30:14.585336+05:30"
  },
  {
-  "id": "84c263db14c5",
-  "headline": "US stocks rally as Huang returns to Nvidia",
-  "the_number": "6%",
-  "why_it_matters": "Major indexes surge on renewed confidence in mega-cap tech leadership.",
-  "founder_takeaway": "Macro equity markets remain closely tied to AI bellwethers.",
-  "sentiment": "Bullish",
-  "category": "Macro",
-  "sector_tags": [
-   "AI",
-   "other"
-  ],
-  "companies": [
-   "Nvidia"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-meta-anthropic-amd-micron-tesla-ai-chip-earnings-fed-rate-treasury-yield-news-23rd-november-2026/liveblog/136104474.cms",
-  "source": "Economic Times Markets",
-  "score": 8,
-  "date": "2026-11-23T18:42:48+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T00:53:52.113840+05:30"
- },
- {
-  "id": "8e4d382bf12a",
-  "headline": "Adani Airport raises $300M from 360 ONE",
-  "the_number": "$300 million",
-  "why_it_matters": "Funding backs expansion targeting 200 million passenger capacity.",
-  "founder_takeaway": "Institutional capital backs operators building long-term infrastructure capacity.",
-  "sentiment": "Bullish",
-  "category": "Funding",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Adani Airport Holdings Ltd",
-   "360 ONE Asset"
-  ],
-  "geography": "India",
-  "amount_usd_m": 300,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 3,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-airport-raises-300-mn-from-360-one-asset-taking-total-equity-infusion-to-1-35-bn/articleshow/136104118.cms",
-  "source": "Economic Times Markets",
-  "score": 8,
-  "date": "2026-11-23T18:41:12+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T00:53:52.113840+05:30"
- },
- {
-  "id": "a20f30abd48c",
-  "headline": "Noel Tata Pushes Tata Sons Board Meeting to November 30",
-  "the_number": "-",
-  "why_it_matters": "Tata Sons' board will discuss mandatory listing versus remaining private.",
-  "founder_takeaway": "Shareholder and board alignment is crucial during major liquidity events.",
+  "id": "1aafb5876354",
+  "headline": "Oyo Cuts IPO Size to ₹3,350 Crore",
+  "the_number": "$2.5 billion",
+  "why_it_matters": "Oyo targets a lower valuation after halving its planned IPO size.",
+  "founder_takeaway": "Pragmatic valuation adjustments can help navigate uncertain public market debuts.",
   "sentiment": "Neutral",
   "category": "IPO",
   "sector_tags": [
    "other"
   ],
   "companies": [
-   "Tata Sons"
+   "Oyo"
   ],
   "geography": "India",
   "amount_usd_m": null,
-  "impact": "Notable",
+  "impact": "Big Move",
   "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://www.livemint.com/companies/news/noel-tatas-objection-pushes-tata-sons-board-meeting-to-30-november-11795440715458.html",
-  "source": "Mint Companies",
-  "score": 8,
-  "date": "2026-11-23T20:33:32+05:30",
+  "covered_by_count": 6,
+  "url": "https://www.livemint.com/market/ipo/oyo-parent-oravel-ipo-price-band-oyo-valuation-11796618239121.html",
+  "source": "Mint Markets",
+  "score": 9,
+  "date": "2026-12-07T11:32:13+05:30",
   "unc_number": false,
-  "raw_impact": "Notable",
+  "raw_impact": "Big Move",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-24T00:53:52.113840+05:30"
+  "first_seen": "2026-12-08T02:25:49.029648+05:30"
  },
  {
-  "id": "16255add242a",
-  "headline": "Steadview Capital Sells 0.73% Stake in Lenskart",
-  "the_number": "Rs 920.58 crore",
-  "why_it_matters": "Societe Generale and Goldman Sachs buy into major Indian eyewear retailer.",
-  "founder_takeaway": "Secondary block deals offer healthy liquidity windows for early investors.",
+  "id": "5ed21a2c2022",
+  "headline": "Blue Origin Secures $10B in Major External Round",
+  "the_number": "$10B",
+  "why_it_matters": "Massive capital infusion signals strong investor backing for ambitious space ventures.",
+  "founder_takeaway": "High-profile co-investors validate long-term deep-tech capital requirements.",
   "sentiment": "Bullish",
   "category": "Funding",
   "sector_tags": [
-   "D2C"
+   "other"
   ],
   "companies": [
-   "Steadview Capital",
-   "Lenskart",
-   "Societe Generale",
-   "Goldman Sachs"
+   "Blue Origin",
+   "Coatue",
+   "Nvidia",
+   "OpenAI"
   ],
-  "geography": "India",
-  "amount_usd_m": null,
+  "geography": "Global",
+  "amount_usd_m": 10000,
   "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://entrackr.com/news/steadview-capital-sells-073-stake-in-lenskart-for-rs-921-cr-through-block-deal-12835966",
-  "source": "Entrackr",
-  "score": 8,
-  "date": "2026-11-23T22:04:48+05:30",
+  "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+  "source": "TechCrunch",
+  "score": 9,
+  "date": "2026-12-07T18:37:57+00:00",
   "unc_number": false,
-  "raw_impact": "Notable",
+  "raw_impact": "Big Move",
   "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T00:53:52.113840+05:30"
+  "unconfirmed": true,
+  "first_seen": "2026-12-08T02:25:49.029648+05:30"
  },
  {
-  "id": "edb64b3fefbe",
-  "headline": "RBI Plans Broker App Integration for Retail Bonds",
+  "id": "e8a96d366924",
+  "headline": "Tesla and SpaceX Terminate Merger Discussions Over Valuation",
   "the_number": "-",
-  "why_it_matters": "Central bank looks to boost retail participation in government securities.",
-  "founder_takeaway": "Leveraging existing retail broker rails accelerates distribution of financial products.",
-  "sentiment": "Bullish",
-  "category": "Policy",
+  "why_it_matters": "Disagreements over valuation halt a historic mega-merger between Musk's major firms.",
+  "founder_takeaway": "Valuation alignment is vital even among closely related affiliated entities.",
+  "sentiment": "Neutral",
+  "category": "M&A",
   "sector_tags": [
-   "fintech"
+   "EV",
+   "other"
   ],
-  "companies": [],
-  "geography": "India",
+  "companies": [
+   "Tesla",
+   "SpaceX"
+  ],
+  "geography": "Global",
   "amount_usd_m": null,
-  "impact": "Notable",
+  "impact": "Big Move",
   "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZDVVNm9WN25iWENZQWVmV0M4ak9rbGxCc0pKa3hNaVRlS1VSVTZTN2U1ckFMQk8wYTlkdUJ0QVFPb0F6a2lGZDVFT0tjUVNJS2J6VWhyekcya2dVdHd0X1NaQWl3M3lubEdhTDNVZlVDS1lILUx0SVh6RUgtdzJpT09hMFpiSS1UNGpNbmdKZjg2UGRKZkZUUGlXOGlNYlZDQUFVUWlWYWsxbWRLODdoUDlKaFhGX1lyZXJWZElNMjJEd0ZZazZWaFV2VEw?oc=5",
-  "source": "Reuters (Google News)",
-  "score": 8,
-  "date": "2026-11-23T08:26:10+00:00",
+  "covered_by_count": 3,
+  "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+  "source": "TechCrunch",
+  "score": 9,
+  "date": "2026-12-07T14:09:15+00:00",
   "unc_number": false,
-  "raw_impact": "Notable",
+  "raw_impact": "Big Move",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-24T00:53:52.113840+05:30"
+  "first_seen": "2026-12-08T02:25:49.029648+05:30"
  },
  {
   "id": "3c5f9d6889ce",
@@ -7082,6 +6876,40 @@
   "archive_url": null,
   "unconfirmed": false,
   "first_seen": "2026-12-07T16:30:14.585336+05:30"
+ },
+ {
+  "id": "78eb2dd96dff",
+  "headline": "Tata Sons Explores Group Stake Sales for IPO",
+  "the_number": "-",
+  "why_it_matters": "Group companies may monetize holdings in what could be India's biggest IPO.",
+  "founder_takeaway": "Holding company listings can unlock liquidity across integrated corporate structures.",
+  "sentiment": "Bullish",
+  "category": "IPO",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Tata Sons",
+   "Tata Steel",
+   "Tata Motors",
+   "Tata Power",
+   "Indian Hotels",
+   "Shapoorji Pallonji Group"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 3,
+  "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/articleshow/136528351.cms",
+  "source": "Economic Times Markets",
+  "score": 8,
+  "date": "2026-12-07T17:37:28+05:30",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T02:25:49.029648+05:30"
  },
  {
   "id": "c3aca70f9f95",
@@ -14629,5 +14457,358 @@
   "archive_url": null,
   "unconfirmed": false,
   "first_seen": "2026-12-07T16:30:14.585336+05:30"
+ },
+ {
+  "id": "33a17f3fec8b",
+  "headline": "India Tightens Tax Treaty Relief Rules For Foreign Investors",
+  "the_number": "-",
+  "why_it_matters": "Stricter DTAA compliance requires foreign investors to disclose ownership and TRC.",
+  "founder_takeaway": "Ensure foreign holding structures have clean compliance and clear ownership.",
+  "sentiment": "Bearish",
+  "category": "Policy",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/news/new-cbdt-rules-for-tax-treaty-benefit-foreign-investors-must-submit-trc-disclose-ownership-experts-explain-compliance-11796665777712.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-12-08T00:44:18+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T02:25:49.029648+05:30"
+ },
+ {
+  "id": "db83997d4c65",
+  "headline": "Encube Ethicals Sets Listing Date For Massive IPO",
+  "the_number": "₹2,830.79-crore",
+  "why_it_matters": "A large pharmaceutical public issue scheduled to list on Indian exchanges.",
+  "founder_takeaway": "Strong FY26 revenue growth creates a viable window for listing.",
+  "sentiment": "Bullish",
+  "category": "IPO",
+  "sector_tags": [
+   "healthtech",
+   "other"
+  ],
+  "companies": [
+   "Encube Ethicals"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/news/encube-ethicals-ipo-radhakishan-damani-backed-issue-to-list-on-december-10-check-fy26-revenue-profit-and-key-details-11796663152935.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-12-07T23:08:24+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T02:25:49.029648+05:30"
+ },
+ {
+  "id": "08cf0b86ff8c",
+  "headline": "SoftBank Credit Risk Hits 16-Year High On AI Concerns",
+  "the_number": "16-year",
+  "why_it_matters": "Slowing OpenAI growth raises questions over SoftBank's aggressive AI capital deployment.",
+  "founder_takeaway": "Massive capital outlays demand sustainable revenue growth from tech bets.",
+  "sentiment": "Bearish",
+  "category": "Big Tech/AI",
+  "sector_tags": [
+   "AI"
+  ],
+  "companies": [
+   "SoftBank",
+   "OpenAI"
+  ],
+  "geography": "Global",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/news/softbanks-credit-risk-hits-16-year-high-as-openai-growth-slows-and-concerns-mount-over-massive-ai-investments-11796660880379.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-12-07T22:23:49+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T02:25:49.029648+05:30"
+ },
+ {
+  "id": "a6852ce79f91",
+  "headline": "AU Small Finance Bank Launches ₹6,000 Crore QIP",
+  "the_number": "₹6,000 crore",
+  "why_it_matters": "Lender seeks significant institutional capital to bolster equity and operations.",
+  "founder_takeaway": "QIPs offer quick institutional growth capital despite minor discounts.",
+  "sentiment": "Bullish",
+  "category": "Funding",
+  "sector_tags": [
+   "fintech"
+  ],
+  "companies": [
+   "AU Small Finance Bank"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/au-small-finance-bank-launches-qip-to-raise-up-to-6-000-crore-11796654194873.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-12-07T22:05:46+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T02:25:49.029648+05:30"
+ },
+ {
+  "id": "a7a05ab82099",
+  "headline": "Indian Oil Approves Projects Worth ₹16,649 Crore",
+  "the_number": "₹16,649 crore",
+  "why_it_matters": "Includes major green ammonia investments to cut import reliance.",
+  "founder_takeaway": "Industrial giants are committing massive capital toward green energy shifts.",
+  "sentiment": "Bullish",
+  "category": "Macro",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Indian Oil Corporation"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/news/indian-oil-approves-4-projects-worth-rs-16-649-cr-including-a-rs-10-000-cr-green-ammonia-plant-in-tamil-nadu-details-11796624260098.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-12-07T11:56:50+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T02:25:49.029648+05:30"
+ },
+ {
+  "id": "494316d4a600",
+  "headline": "Nvidia Shares Drop 9% Over SEC Filing Delay",
+  "the_number": "9%",
+  "why_it_matters": "Internal reporting control weaknesses have sparked short-term investor anxiety.",
+  "founder_takeaway": "Strict financial reporting controls are essential for market trust.",
+  "sentiment": "Bearish",
+  "category": "Big Tech/AI",
+  "sector_tags": [
+   "AI"
+  ],
+  "companies": [
+   "Nvidia"
+  ],
+  "geography": "Global",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/market/stock-market-news/nvidia-stock-plunges-9-as-sec-filing-delay-scrutiny-over-huang-mount-what-should-investors-watch-now-11796654663989.html",
+  "source": "Mint Markets",
+  "score": 7,
+  "date": "2026-12-07T21:15:07+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T02:25:49.029648+05:30"
+ },
+ {
+  "id": "cc653d354fb7",
+  "headline": "Ola Electric Slumps As Market Share And Registrations Decline",
+  "the_number": "3.94%",
+  "why_it_matters": "Declining volumes and persistent technical issues depress electric two-wheeler market valuation.",
+  "founder_takeaway": "Cost cuts cannot compensate for deteriorating product quality and registrations.",
+  "sentiment": "Bearish",
+  "category": "Earnings",
+  "sector_tags": [
+   "EV"
+  ],
+  "companies": [
+   "Ola Electric"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/market/stock-market-news/why-is-ola-electric-share-price-falling-stock-down-27-in-6-months-what-lies-ahead-for-ev-stock-key-levels-to-watch-11796622667249.html",
+  "source": "Mint Markets",
+  "score": 7,
+  "date": "2026-12-07T11:47:08+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T02:25:49.029648+05:30"
+ },
+ {
+  "id": "f22e977ff639",
+  "headline": "BigBasket Discontinues bbDaily In 18 Cities",
+  "the_number": "18",
+  "why_it_matters": "Tata Digital subsidiary shifts resources away from subscriptions toward quick commerce.",
+  "founder_takeaway": "Pivot away from low-margin delivery models to prioritize fast-growing segments.",
+  "sentiment": "Neutral",
+  "category": "Macro",
+  "sector_tags": [
+   "quick commerce"
+  ],
+  "companies": [
+   "BigBasket",
+   "Tata Digital"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://inc42.com/buzz/bigbasket-to-shut-bbdaily-in-18-cities-amid-quick-commerce-push/",
+  "source": "Inc42",
+  "score": 7,
+  "date": "2026-12-07T12:42:03+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T02:25:49.029648+05:30"
+ },
+ {
+  "id": "16b7a8fe58d8",
+  "headline": "Fibe Sets Price Band Eyeing ₹6,800 Crore Valuation",
+  "the_number": "₹6,800 Cr",
+  "why_it_matters": "Lending tech startup targets a massive public valuation via IPO.",
+  "founder_takeaway": "Clear pricing bands pave the way for fintech public listings.",
+  "sentiment": "Bullish",
+  "category": "IPO",
+  "sector_tags": [
+   "fintech"
+  ],
+  "companies": [
+   "Fibe"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 2,
+  "url": "https://inc42.com/buzz/fibe-sets-%e2%82%b9170-%e2%82%b9179-ipo-price-band-eyes-%e2%82%b96800-cr-valuation/",
+  "source": "Inc42",
+  "score": 7,
+  "date": "2026-12-07T04:19:28+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T02:25:49.029648+05:30"
+ },
+ {
+  "id": "9009cb00ec15",
+  "headline": "Atomberg Technologies To Launch IPO On December 11",
+  "the_number": "-",
+  "why_it_matters": "Consumer tech brand opens public issue, testing investor appetite.",
+  "founder_takeaway": "Anchor bidding setups build early momentum before public IPOs open.",
+  "sentiment": "Bullish",
+  "category": "IPO",
+  "sector_tags": [
+   "D2C",
+   "other"
+  ],
+  "companies": [
+   "Atomberg Technologies"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://yourstory.com/2026/12/atomberg-technologies-ipo-to-open-on-dec-11",
+  "source": "YourStory",
+  "score": 7,
+  "date": "2026-12-07T14:16:08+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T02:25:49.029648+05:30"
+ },
+ {
+  "id": "9b0f755958c4",
+  "headline": "Unbound Raises $200M Fund III For AI And Fintech",
+  "the_number": "$200M",
+  "why_it_matters": "New fund injects fresh capital into enterprise AI and fintech startups.",
+  "founder_takeaway": "Enterprise AI and cross-border fintech remain attractive VC targets.",
+  "sentiment": "Bullish",
+  "category": "Funding",
+  "sector_tags": [
+   "fintech",
+   "AI",
+   "SaaS"
+  ],
+  "companies": [
+   "Unbound"
+  ],
+  "geography": "India",
+  "amount_usd_m": 200.0,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://yourstory.com/2026/12/shravin-bharti-mittal-founded-unbound-raises-200-million-in-fund-iii",
+  "source": "YourStory",
+  "score": 7,
+  "date": "2026-12-07T15:52:19+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T02:25:49.029648+05:30"
+ },
+ {
+  "id": "87bbe3fe1879",
+  "headline": "The New York Times Acquires Letterboxd for $330M",
+  "the_number": "$330M",
+  "why_it_matters": "Major media brand expands digital footprint by acquiring niche social platform.",
+  "founder_takeaway": "Niche community-driven platforms hold strong long-term acquisition value.",
+  "sentiment": "Neutral",
+  "category": "M&A",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "The New York Times",
+   "Letterboxd"
+  ],
+  "geography": "Global",
+  "amount_usd_m": 330.0,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+  "source": "TechCrunch",
+  "score": 7,
+  "date": "2026-12-07T14:35:25+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T02:25:49.029648+05:30"
  }
 ]
