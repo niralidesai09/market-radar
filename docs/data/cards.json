@@ -56,65 +56,6 @@
   "first_seen": "2026-12-05T15:45:13.353770+05:30"
  },
  {
-  "id": "4c21ec4b1f45",
-  "headline": "Jensen Huang Returns to Nvidia Following White House Support",
-  "the_number": "-",
-  "why_it_matters": "Leadership stability returns to Nvidia after White House assistance.",
-  "founder_takeaway": "External government relationships can impact executive leadership outcomes.",
-  "sentiment": "Neutral",
-  "category": "Big Tech/AI",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Nvidia"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Big Move",
-  "source_badge": "Verified media",
-  "covered_by_count": 14,
-  "url": "https://www.livemint.com/companies/jensen-huangs-return-to-nvidia-caps-a-comeback-bid-that-stumbled-before-white-house-helped-11795468659174.html",
-  "source": "Mint Companies",
-  "score": 9,
-  "date": "2026-11-24T02:47:38+05:30",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T06:36:06.729232+05:30"
- },
- {
-  "id": "2eb9bddfb78c",
-  "headline": "CrowdStrike Acquires Zscaler in Massive Cybersecurity Deal",
-  "the_number": "$44 billion",
-  "why_it_matters": "Consolidates major cybersecurity players amid escalating digital threat environments.",
-  "founder_takeaway": "Consolidation accelerates as market leaders tackle rising platform threats.",
-  "sentiment": "Neutral",
-  "category": "M&A",
-  "sector_tags": [
-   "SaaS"
-  ],
-  "companies": [
-   "CrowdStrike",
-   "Zscaler"
-  ],
-  "geography": "Global",
-  "amount_usd_m": 44000,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/crowdstrike-snaps-up-zscaler-in-44-billion-deal-as-cyber-threats-mount-11795458732828.html",
-  "source": "Mint Companies",
-  "score": 9,
-  "date": "2026-11-24T00:02:12+05:30",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": true,
-  "first_seen": "2026-11-24T06:36:06.729232+05:30"
- },
- {
   "id": "ecb5363c954f",
   "headline": "Nvidia Reinstates Jensen Huang as CEO and Director",
   "the_number": "25%",
@@ -1483,184 +1424,34 @@
   "first_seen": "2026-12-08T02:25:49.029648+05:30"
  },
  {
-  "id": "3c5f9d6889ce",
-  "headline": "Adani Airports Raises Funds to Boost Non-Aero Revenues",
-  "the_number": "₹2,790 crore",
-  "why_it_matters": "Expands non-aeronautical revenue infrastructure to accommodate 200 million annual passengers.",
-  "founder_takeaway": "Diversifying into ancillary revenue streams significantly improves infrastructure margins.",
+  "id": "5cb34c98279c",
+  "headline": "Oyo Parent Prism Sets Rs 3,350-Crore IPO for December",
+  "the_number": "Rs 3,350 crore",
+  "why_it_matters": "Oyo's parent company is tapping public markets through a major domestic listing.",
+  "founder_takeaway": "Public listings remain a viable liquidity route for scaled startups.",
   "sentiment": "Bullish",
-  "category": "Funding",
+  "category": "IPO",
   "sector_tags": [
    "other"
   ],
   "companies": [
-   "Adani Airport Holdings",
-   "360 ONE Asset"
-  ],
-  "geography": "India",
-  "amount_usd_m": 300,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://www.livemint.com/companies/news/india-adani-airports-raises-300-million-to-boost-non-aero-revenues-11795444352750.html",
-  "source": "Mint Companies",
-  "score": 8,
-  "date": "2026-11-23T20:41:17+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T06:36:06.729232+05:30"
- },
- {
-  "id": "e84c3c1217d8",
-  "headline": "Tata Steel Structures Two-Part Deal with APL Apollo",
-  "the_number": "₹28,000 crore",
-  "why_it_matters": "Strategic business transfer and cross-equity deal reshape Indian steel manufacturing.",
-  "founder_takeaway": "Asset carve-outs combined with equity stakes create strong strategic alignment.",
-  "sentiment": "Bullish",
-  "category": "M&A",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Tata Steel",
-   "APL Apollo"
+   "Oyo",
+   "Prism"
   ],
   "geography": "India",
   "amount_usd_m": null,
-  "impact": "Notable",
+  "impact": "Big Move",
   "source_badge": "Verified media",
-  "covered_by_count": 4,
-  "url": "https://www.business-standard.com/companies/news/tata-steel-apl-apollo-tubes-deal-business-sale-stake-acquisition-open-offer-126112300739_1.html",
-  "source": "Business Standard Companies",
-  "score": 8,
-  "date": "2026-11-23T16:18:29+05:30",
+  "covered_by_count": 6,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/oyos-rs-3350-crore-ipo-set-to-hit-d-street-this-week-check-all-key-details/slideshow/136530276.cms",
+  "source": "Economic Times Markets",
+  "score": 9,
+  "date": "2026-12-07T18:17:06+05:30",
   "unc_number": false,
-  "raw_impact": "Notable",
+  "raw_impact": "Big Move",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-24T06:36:06.729232+05:30"
- },
- {
-  "id": "108b48d2d5d9",
-  "headline": "Brookfield Buys PGP Glass from Blackstone for Billions",
-  "the_number": "$1.7 billion",
-  "why_it_matters": "Major private equity transaction highlights global packaging manufacturing demand.",
-  "founder_takeaway": "Niche industrial packaging assets retain strong liquidity among top sponsors.",
-  "sentiment": "Neutral",
-  "category": "M&A",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Brookfield",
-   "Blackstone",
-   "PGP Glass"
-  ],
-  "geography": "Global",
-  "amount_usd_m": 1700,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.business-standard.com/companies/news/brookfield-agrees-to-acquire-pgp-glass-from-blackstone-for-1-7-billion-126112300264_1.html",
-  "source": "Business Standard Companies",
-  "score": 8,
-  "date": "2026-11-23T11:58:01+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T06:36:06.729232+05:30"
- },
- {
-  "id": "995ef5c68dc7",
-  "headline": "Steadview Capital Sells Lenskart Shares in Secondary Sale",
-  "the_number": "₹921 Cr",
-  "why_it_matters": "Early hedge fund backer takes liquidity from omnichannel eyewear leader.",
-  "founder_takeaway": "Secondary sales offer crucial liquidity to early investors before IPOs.",
-  "sentiment": "Neutral",
-  "category": "Funding",
-  "sector_tags": [
-   "D2C"
-  ],
-  "companies": [
-   "Steadview Capital",
-   "Lenskart"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://inc42.com/buzz/steadview-capital-sells-lenskart-shares-worth-%e2%82%b9921-cr/",
-  "source": "Inc42",
-  "score": 8,
-  "date": "2026-11-23T19:59:22+00:00",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T06:36:06.729232+05:30"
- },
- {
-  "id": "3be91891d212",
-  "headline": "RBI Proposes Stop Switch to Prevent Digital Payment Frauds",
-  "the_number": "-",
-  "why_it_matters": "New safeguards aim to protect users from electronic payment frauds.",
-  "founder_takeaway": "Fintechs must prepare systems for central fraud-prevention stop switches.",
-  "sentiment": "Neutral",
-  "category": "Policy",
-  "sector_tags": [
-   "fintech"
-  ],
-  "companies": [
-   "Reserve Bank of India"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://inc42.com/buzz/rbi-proposes-stop-switch-to-block-digital-payment-frauds/",
-  "source": "Inc42",
-  "score": 8,
-  "date": "2026-11-23T15:51:19+00:00",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T06:36:06.729232+05:30"
- },
- {
-  "id": "eb1d73ad2c63",
-  "headline": "India Inc Rushes to Raise Debt Ahead of Rate Hike",
-  "the_number": "$2.7 billion",
-  "why_it_matters": "Companies seek cheaper capital before potential rate increases raise borrowing costs.",
-  "founder_takeaway": "Secure necessary debt financing before interest rates potentially climb higher.",
-  "sentiment": "Bearish",
-  "category": "Macro",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "RBI",
-   "Reuters"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMVBOV1JkUG5VWHhvOE9VZEFvalhOUmExSjg4X1Y1SnVSUGt2S21aMUtVcWlsVFlmRFE5bW1veGxJc2NaenlkSk1MLUhOUVoxbzktUUptakFodGpHWm15YTZLQnpxNS1LU3F5M21WOTlLaWd4NlZnd01udUxHRUM2N0huV0l1cHgzUkFnOEVIRjRVaTlmTzJLWlJCWDBOLUg1eGNCTEJkUExiZmZxU0RXaUtwOHhodw?oc=5",
-  "source": "Reuters (Google News)",
-  "score": 8,
-  "date": "2026-11-23T13:44:20+00:00",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T06:36:06.729232+05:30"
+  "first_seen": "2026-12-08T08:35:35.631805+05:30"
  },
  {
   "id": "f63c4651ae95",
@@ -6912,94 +6703,183 @@
   "first_seen": "2026-12-08T02:25:49.029648+05:30"
  },
  {
-  "id": "c3aca70f9f95",
-  "headline": "Lok Capital Raises $130 Million First Tranche of Fund",
-  "the_number": "$130 mn",
-  "why_it_matters": "Fresh fund targets financial services and climate transition sectors in India.",
-  "founder_takeaway": "Financial services and climate ventures have fresh venture capital availability.",
+  "id": "e97ad2bca3d8",
+  "headline": "Bharat Forge Consortium Wins ₹15,000-Crore Fighter Jet AMCA Bid",
+  "the_number": "₹15,000-crore",
+  "why_it_matters": "Private defense consortium secures a massive state contract for fifth-generation fighters.",
+  "founder_takeaway": "Public-private partnerships offer high-barrier, large-scale industrial contract opportunities.",
   "sentiment": "Bullish",
-  "category": "Funding",
+  "category": "Policy",
   "sector_tags": [
-   "fintech",
    "other"
   ],
   "companies": [
-   "Lok Capital"
+   "Bharat Forge",
+   "DRDO",
+   "ADA"
   ],
   "geography": "India",
-  "amount_usd_m": 130,
-  "impact": "Watch",
+  "amount_usd_m": null,
+  "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/start-ups/lok-capital-fundraise-130-million-fifth-fund-rajat-bansal-limited-partners-11795415430282.html",
+  "url": "https://www.livemint.com/companies/news/bharat-forge-led-consortium-wins-bid-to-develop-fifth-gen-fighter-jets-to-boost-iaf-s-amca-programme-details-11796692678291.html",
   "source": "Mint Companies",
-  "score": 7,
-  "date": "2026-11-24T06:00:52+05:30",
+  "score": 8,
+  "date": "2026-12-08T07:05:10+05:30",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-24T06:36:06.729232+05:30"
+  "first_seen": "2026-12-08T08:35:35.631805+05:30"
  },
  {
-  "id": "a03027de715c",
-  "headline": "Taiwan Premier Meets TSMC Leaders to Calm Financial Markets",
+  "id": "116e44d7ac77",
+  "headline": "Tesla and SpaceX Merger Talks Collapse Over Valuation Disagreements",
   "the_number": "-",
-  "why_it_matters": "Government intervention seeks to reassure markets and stabilize tech sentiment.",
-  "founder_takeaway": "State leaders actively intervene when critical tech supply chains panic.",
+  "why_it_matters": "High-profile megamerger ends as both parties fail to reach valuation consensus.",
+  "founder_takeaway": "Valuation alignment remains the primary dealbreaker in complex strategic mergers.",
   "sentiment": "Neutral",
+  "category": "M&A",
+  "sector_tags": [
+   "EV",
+   "other"
+  ],
+  "companies": [
+   "Tesla",
+   "SpaceX"
+  ],
+  "geography": "Global",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 2,
+  "url": "https://www.livemint.com/companies/news/elon-musk-s-plan-to-merge-tesla-and-spacex-falls-apart-as-companies-fail-to-reach-agreement-on-valuation-11796646749015.html",
+  "source": "Mint Companies",
+  "score": 8,
+  "date": "2026-12-07T18:27:19+05:30",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T08:35:35.631805+05:30"
+ },
+ {
+  "id": "e8bcaf29b114",
+  "headline": "Skyroot Achieves Breakout Year Reaching Unicorn Club Status",
+  "the_number": "-",
+  "why_it_matters": "Indian spacetech achieves rare orbital launch milestone and unicorn valuation status.",
+  "founder_takeaway": "Executing technically difficult milestones unlocks premier institutional status and valuation.",
+  "sentiment": "Bullish",
+  "category": "Funding",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Skyroot",
+   "SpaceX"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://inc42.com/features/skyroots-breakout-year-from-vikram-1-to-unicorn-club/",
+  "source": "Inc42",
+  "score": 8,
+  "date": "2026-12-08T01:30:21+00:00",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T08:35:35.631805+05:30"
+ },
+ {
+  "id": "9ff3a406eaec",
+  "headline": "Cortex Commits ₹60,000 Cr for Maharashtra AI Data Centres",
+  "the_number": "₹60,000 Cr",
+  "why_it_matters": "TCG arm pledges massive infrastructure investment into India's growing AI compute.",
+  "founder_takeaway": "Enormous capital commitments are concentrating around essential backend AI infrastructure.",
+  "sentiment": "Bullish",
+  "category": "Big Tech/AI",
+  "sector_tags": [
+   "AI"
+  ],
+  "companies": [
+   "Cortex Datacenters",
+   "The Chatterjee Group"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://inc42.com/buzz/cortex-to-invest-%e2%82%b960000-cr-to-build-ai-data-centres-in-maharashtra/",
+  "source": "Inc42",
+  "score": 8,
+  "date": "2026-12-07T22:55:43+00:00",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T08:35:35.631805+05:30"
+ },
+ {
+  "id": "3c14254755c4",
+  "headline": "Iran Reports Four Tankers Hit Mines in Strait of Hormuz",
+  "the_number": "-",
+  "why_it_matters": "Disruptions in vital oil shipping choke points threaten global energy supply.",
+  "founder_takeaway": "Prepare supply chains for volatility caused by sudden geopolitical shocks.",
+  "sentiment": "Bearish",
   "category": "Macro",
   "sector_tags": [
    "other"
   ],
-  "companies": [
-   "Taiwan Semiconductor Manufacturing Co."
-  ],
+  "companies": [],
   "geography": "Global",
   "amount_usd_m": null,
-  "impact": "Watch",
+  "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://www.livemint.com/market/taiwan-meets-with-tsmc-financial-firms-in-bid-to-calm-markets-11795466488909.html",
-  "source": "Mint Markets",
-  "score": 7,
-  "date": "2026-11-24T02:11:28+05:30",
-  "unc_number": false,
-  "raw_impact": "Watch",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTF4Wm9JVnVjMWJ4c3VBWm5UMzduMVpPMUkzRnZsVVRSbHlTTmg2S191cUJ1cXhSWnRXdGlscWxreFluMG1OSnRzWmtuaERRVUJkMzdsRGhCNm9mcjQ5dG9xX09ldGlfLWxfTjIwMlVvT1h5RHl0Zm83cXdoM1ZjTzBHdWpWRjNKbXIwRmtBcV9fMUVwYUhlLWhUdTVVSTY2ZS1DbWtmSQ?oc=5",
+  "source": "Reuters (Google News)",
+  "score": 8,
+  "date": "2026-12-07T18:09:03+00:00",
+  "unc_number": true,
+  "raw_impact": "Notable",
   "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T06:36:06.729232+05:30"
+  "unconfirmed": true,
+  "first_seen": "2026-12-08T08:35:35.631805+05:30"
  },
  {
-  "id": "238bd45dad39",
-  "headline": "Matters.AI Raises ₹115 Crore in Pre-Series A",
-  "the_number": "₹115 crore",
-  "why_it_matters": "Capital will fund R&D and North American sales expansion.",
-  "founder_takeaway": "Strong enterprise AI security demand attracts substantial early-stage growth capital.",
+  "id": "6f9c2a800982",
+  "headline": "Fortis Healthcare to buy 99.2% of Gleneagles India",
+  "the_number": "$235 million",
+  "why_it_matters": "Fortis consolidates market share via a large-scale domestic hospital acquisition.",
+  "founder_takeaway": "Strategic acquisitions rapidly expand footprint in capital-heavy sectors.",
   "sentiment": "Bullish",
-  "category": "Funding",
+  "category": "M&A",
   "sector_tags": [
-   "AI",
-   "SaaS"
+   "healthtech"
   ],
   "companies": [
-   "Matters.AI",
-   "Tanglin Venture Partners"
+   "Fortis Healthcare",
+   "Gleneagles Healthcare India"
   ],
   "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
+  "amount_usd_m": 235,
+  "impact": "Notable",
   "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://www.business-standard.com/companies/start-ups/data-security-startup-matters-ai-raises-115-crore-in-pre-series-a-round-126112301165_1.html",
-  "source": "Business Standard Companies",
-  "score": 7,
-  "date": "2026-11-23T19:51:40+05:30",
+  "covered_by_count": 1,
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVEwtNXM2Tzlod3pDUWptb0c5QnAwLTdkd2UwUzNaOHRNaWpDWmM4MWxicm5LeUR0Qkt6cHJuZzdVdTljNWhxNHV0RUxQOVN1NVBtd0VwWVgxUlhGUmxBRkEzczR0Z0cwYjNHN1BPbDRaQU5TaE5PMFJjRU0yUnlnajhJaHljclREMFF6SGp6SnBDd09aeGNQVmV1aHZPQ2RXaFk4MjZFbGRhcVNHRTZ1N2RnLWVtWWtYU25DVmt3?oc=5",
+  "source": "Reuters (Google News)",
+  "score": 8,
+  "date": "2026-12-07T15:35:02+00:00",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-24T06:36:06.729232+05:30"
+  "first_seen": "2026-12-08T08:35:35.631805+05:30"
  },
  {
   "id": "b01727f4e0bf",
@@ -14810,5 +14690,245 @@
   "archive_url": null,
   "unconfirmed": false,
   "first_seen": "2026-12-08T02:25:49.029648+05:30"
+ },
+ {
+  "id": "aa9c686e5118",
+  "headline": "Tesla Plunges 11% Following Collapsed SpaceX Deal",
+  "the_number": "-11%",
+  "why_it_matters": "Valuation disagreements and AI scrutiny are battering major technology stocks.",
+  "founder_takeaway": "Misaligned valuations can instantly derail massive, high-profile corporate mergers.",
+  "sentiment": "Bearish",
+  "category": "Big Tech/AI",
+  "sector_tags": [
+   "AI",
+   "EV"
+  ],
+  "companies": [
+   "Tesla",
+   "SpaceX",
+   "Nvidia",
+   "Broadcom",
+   "Adobe"
+  ],
+  "geography": "Global",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 2,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-nasdaq-falls-1-at-open-as-ai-jitters-linger-tesla-drops/articleshow/136533168.cms",
+  "source": "Economic Times Markets",
+  "score": 7,
+  "date": "2026-12-07T20:08:55+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T08:35:35.631805+05:30"
+ },
+ {
+  "id": "46c24b389439",
+  "headline": "US Stocks Introduce 23-Hour Trading Sessions",
+  "the_number": "23-hour",
+  "why_it_matters": "Extended hours allow real-time global investor response to emerging market developments.",
+  "founder_takeaway": "Continuous market cycles demand faster corporate communication and disclosure readiness.",
+  "sentiment": "Neutral",
+  "category": "Macro",
+  "sector_tags": [
+   "fintech",
+   "other"
+  ],
+  "companies": [
+   "NYSE",
+   "Nasdaq"
+  ],
+  "geography": "Global",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/articleshow/136512924.cms",
+  "source": "Economic Times Markets",
+  "score": 7,
+  "date": "2026-12-07T08:09:31+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T08:35:35.631805+05:30"
+ },
+ {
+  "id": "4bfe7506ca88",
+  "headline": "Scripbox Targets Up to ₹800 Crore Through IPO",
+  "the_number": "₹700-800 crore",
+  "why_it_matters": "Profitable Indian wealth management platforms are tapping public capital markets successfully.",
+  "founder_takeaway": "Demonstrating profitability and asset scale strengthens public market listing plans.",
+  "sentiment": "Bullish",
+  "category": "IPO",
+  "sector_tags": [
+   "fintech"
+  ],
+  "companies": [
+   "Scripbox",
+   "IIFL",
+   "Nuvama"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/scripbox-iifl-nuvama-ipo-700-800-crore-ipo-11796651211978.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-12-08T06:00:57+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T08:35:35.631805+05:30"
+ },
+ {
+  "id": "b93d87de6ead",
+  "headline": "Bajaj Finance Targets ₹16 Trillion AUM by FY31",
+  "the_number": "₹16 trillion",
+  "why_it_matters": "Aggressive loan expansion continues despite warnings of tightening net profit margins.",
+  "founder_takeaway": "Balance aggressive scale targets against potential pressure on operating margins.",
+  "sentiment": "Neutral",
+  "category": "Earnings",
+  "sector_tags": [
+   "fintech"
+  ],
+  "companies": [
+   "Bajaj Finance"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/bajaj-finance-raises-fy27-growth-outlook-targets-16-trillion-aum-by-fy31-11796656974781.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-12-07T21:59:44+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T08:35:35.631805+05:30"
+ },
+ {
+  "id": "a1f179f15a77",
+  "headline": "US chip curbs tighten scrutiny on Asian data centre financing",
+  "the_number": "-",
+  "why_it_matters": "New export regulations heighten financing risks for Asian AI data centres.",
+  "founder_takeaway": "Geopolitical export controls can restrict hardware supply and financing.",
+  "sentiment": "Bearish",
+  "category": "Policy",
+  "sector_tags": [
+   "AI"
+  ],
+  "companies": [],
+  "geography": "Global",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://economictimes.indiatimes.com/tech/technology/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing/articleshow/136512663.cms",
+  "source": "Economic Times Tech",
+  "score": 7,
+  "date": "2026-12-07T07:53:24+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T08:35:35.631805+05:30"
+ },
+ {
+  "id": "c60f9c992cc1",
+  "headline": "Polyhose India explores stake sale to raise $150 million",
+  "the_number": "$150 million",
+  "why_it_matters": "Industrial maker seeks private equity backing for domestic and global expansion.",
+  "founder_takeaway": "Minority stake sales fund expansion without sacrificing overall control.",
+  "sentiment": "Bullish",
+  "category": "Funding",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Polyhose India",
+   "ChrysCapital",
+   "Multiples",
+   "Kedaara"
+  ],
+  "geography": "India",
+  "amount_usd_m": 150,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/news/polyhose-india-explores-minority-stake-sale-to-raise-up-to-150-million-11796611852601.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-12-07T10:00:15+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T08:35:35.631805+05:30"
+ },
+ {
+  "id": "a1815d4ce059",
+  "headline": "RBI rate hike accelerates investor shift toward blue-chip stocks",
+  "the_number": "-",
+  "why_it_matters": "Jumbo rate hike pushes investors toward financially resilient large-cap companies.",
+  "founder_takeaway": "High borrowing costs favor strong balance sheets over speculative growth.",
+  "sentiment": "Bearish",
+  "category": "Macro",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/market/indias-blue-chip-comeback-may-gather-pace-after-rbi-rate-hike-11796694716180.html",
+  "source": "Mint Markets",
+  "score": 7,
+  "date": "2026-12-08T07:21:55+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T08:35:35.631805+05:30"
+ },
+ {
+  "id": "62305f377649",
+  "headline": "Sebi considers shifting AIF oversight to fund managers",
+  "the_number": "-",
+  "why_it_matters": "Aims to cut compliance burdens while sharpening fund managers' regulatory accountability.",
+  "founder_takeaway": "Fund managers may face sharpened direct regulatory accountability.",
+  "sentiment": "Bullish",
+  "category": "Policy",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Sebi"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/market/sebi-weighs-shifting-aif-oversight-from-funds-to-fund-managers-11796634770479.html",
+  "source": "Mint Markets",
+  "score": 7,
+  "date": "2026-12-08T06:30:56+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T08:35:35.631805+05:30"
  }
 ]
