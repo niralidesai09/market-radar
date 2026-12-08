@@ -56,35 +56,6 @@
   "first_seen": "2026-12-05T15:45:13.353770+05:30"
  },
  {
-  "id": "ecb5363c954f",
-  "headline": "Nvidia Reinstates Jensen Huang as CEO and Director",
-  "the_number": "25%",
-  "why_it_matters": "CEO reinstatement immediately restores investor confidence and drives market surge.",
-  "founder_takeaway": "Key-person dependency heavily impacts company public valuation swings.",
-  "sentiment": "Bullish",
-  "category": "Big Tech/AI",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Nvidia"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Big Move",
-  "source_badge": "Verified media",
-  "covered_by_count": 13,
-  "url": "https://www.business-standard.com/companies/news/nvidia-reinstates-jensen-huang-as-ceo-board-director-with-immediate-effect-126112301137_1.html",
-  "source": "Business Standard Companies",
-  "score": 9,
-  "date": "2026-11-23T19:38:41+05:30",
-  "unc_number": false,
-  "raw_impact": "Big Move",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T17:31:53.410285+05:30"
- },
- {
   "id": "de3bc194ca87",
   "headline": "Amazon Acquires Decart for Reported $7.5 Billion",
   "the_number": "$7.5 billion",
@@ -1454,179 +1425,65 @@
   "first_seen": "2026-12-08T08:35:35.631805+05:30"
  },
  {
-  "id": "f63c4651ae95",
-  "headline": "Adani Group Plans $120 Billion Capex Across Sectors",
-  "the_number": "$120 billion",
-  "why_it_matters": "Massive capital expenditure targets infrastructure, energy, and data centers.",
-  "founder_takeaway": "Balance aggressive capital expansion by managing strict leverage ratios.",
-  "sentiment": "Bullish",
-  "category": "Macro",
+  "id": "eb71e7521995",
+  "headline": "GQG Partners Sells $1.35 Billion Adani Power Shares",
+  "the_number": "$1.35 billion",
+  "why_it_matters": "Triggers a 5.5% stock drop after a threefold surge since 2023.",
+  "founder_takeaway": "Early major institutional backers may eventually take profits.",
+  "sentiment": "Bearish",
+  "category": "Earnings",
   "sector_tags": [
    "other"
   ],
   "companies": [
-   "Adani Group",
-   "Jefferies"
+   "GQG Partners",
+   "Adani Power"
   ],
   "geography": "India",
   "amount_usd_m": null,
   "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://www.business-standard.com/companies/news/adani-group-plans-120-billion-investment-over-next-5-6-years-jefferies-126112400462_1.html",
-  "source": "Business Standard Companies",
-  "score": 8,
-  "date": "2026-11-24T14:22:32+05:30",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms",
+  "source": "Economic Times Markets",
+  "score": 9,
+  "date": "2026-12-08T16:16:35+05:30",
   "unc_number": false,
-  "raw_impact": "Notable",
+  "raw_impact": "Big Move",
   "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T17:31:53.410285+05:30"
+  "unconfirmed": true,
+  "first_seen": "2026-12-08T18:21:09.667704+05:30"
  },
  {
-  "id": "a7cff2b97d8d",
-  "headline": "Adani Airport Holdings Raises Rs 2,790 Crore",
-  "the_number": "Rs 2,790 Cr",
-  "why_it_matters": "Fresh funding supports aggressive airport expansion and passenger capacity goals.",
-  "founder_takeaway": "Securing private equity backing provides runway for capital-intensive growth.",
+  "id": "211af16a1de5",
+  "headline": "OYO Parent PRISM Cuts IPO Size To Rs 3,350-Crore",
+  "the_number": "Rs 3,350 crore",
+  "why_it_matters": "PRISM nearly halved IPO size due to stronger internal cash generation.",
+  "founder_takeaway": "Improved cash generation reduces the need for heavy equity dilution.",
   "sentiment": "Bullish",
-  "category": "Funding",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [
-   "Adani Airport Holdings",
-   "360 ONE Asset"
-  ],
-  "geography": "India",
-  "amount_usd_m": 300,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.business-standard.com/companies/news/adani-airport-holdings-to-sell-1-55-stake-to-360-one-for-2-790-cr-126112300937_1.html",
-  "source": "Business Standard Companies",
-  "score": 8,
-  "date": "2026-11-23T18:30:20+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T17:31:53.410285+05:30"
- },
- {
-  "id": "4d6f08ffb9cc",
-  "headline": "Tata Sons Postpones Board Meet Over Notice Concerns",
-  "the_number": "Nov 30",
-  "why_it_matters": "Corporate governance compliance delays discussions on listing India's largest conglomerate.",
-  "founder_takeaway": "Strict adherence to governance protocols prevents internal leadership disputes.",
-  "sentiment": "Neutral",
   "category": "IPO",
   "sector_tags": [
    "other"
   ],
   "companies": [
-   "Tata Sons",
-   "Tata Trusts"
+   "PRISM",
+   "OYO",
+   "AU Small Finance Bank"
   ],
   "geography": "India",
   "amount_usd_m": null,
   "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://www.business-standard.com/companies/news/tata-sons-board-meet-postponed-to-nov-30-after-noel-raises-concerns-126112300775_1.html",
-  "source": "Business Standard Companies",
-  "score": 8,
-  "date": "2026-11-23T16:38:58+05:30",
+  "url": "https://yourstory.com/2026/12/oyo-parent-prism-rs-3350-crore-ipo-dec-11au-small-finance-bank-100m-climate-bets",
+  "source": "YourStory",
+  "score": 9,
+  "date": "2026-12-08T02:00:00+00:00",
   "unc_number": false,
-  "raw_impact": "Notable",
+  "raw_impact": "Big Move",
   "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T17:31:53.410285+05:30"
- },
- {
-  "id": "d6d170c8f9c8",
-  "headline": "Nvidia Rally of 31% Lifts Major Wall Street Indices",
-  "the_number": "31%",
-  "why_it_matters": "Individual tech giants wield disproportionate influence over broader equity indices.",
-  "founder_takeaway": "Macro equity trends can be heavily swayed by top-weighted performers.",
-  "sentiment": "Bullish",
-  "category": "Macro",
-  "sector_tags": [
-   "AI"
-  ],
-  "companies": [
-   "Nvidia"
-  ],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.business-standard.com/markets/news/nvidia-shares-soar-31-as-jensen-huang-s-return-sparks-wall-street-rally-126112400047_1.html",
-  "source": "Business Standard Markets",
-  "score": 8,
-  "date": "2026-11-24T08:41:15+05:30",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T17:31:53.410285+05:30"
- },
- {
-  "id": "e55041e96b83",
-  "headline": "Fed Signals Potential Rate Hikes as Inflation Remains High",
-  "the_number": "-",
-  "why_it_matters": "Persistent inflation signals elevated global interest rates for longer.",
-  "founder_takeaway": "Prepare for higher cost of capital and cautious investors.",
-  "sentiment": "Bearish",
-  "category": "Macro",
-  "sector_tags": [
-   "other"
-  ],
-  "companies": [],
-  "geography": "Global",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa3lvbHFTMGFKUm9paUJYVzFoQzd1QnQtSzAtTlZmSlFyRW5Sc1hic3p2MVV0VWVrYjFkNDdQZlFTUWMzZGFueG5yMTVMcGhLWUxwQi16Ujk5b2ppMVRWTGowaHlMZDQ4Z19xbWpCQTRFVzFHSHhxeW9kbG80OTVtSEZsb3REX29FRFFPR0xzTnFjYXh6?oc=5",
-  "source": "Reuters (Google News)",
-  "score": 8,
-  "date": "2026-11-23T23:38:48+00:00",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T17:31:53.410285+05:30"
- },
- {
-  "id": "da858c5224b3",
-  "headline": "RBI Proposes Trusted Person Sign-Off on Electronic Transfers",
-  "the_number": "-",
-  "why_it_matters": "Stricter authorization protocols aim to prevent electronic transaction fraud.",
-  "founder_takeaway": "Balance regulatory fraud compliance with seamless user friction.",
-  "sentiment": "Neutral",
-  "category": "Policy",
-  "sector_tags": [
-   "fintech"
-  ],
-  "companies": [
-   "RBI"
-  ],
-  "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Notable",
-  "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdUF0SHlKNENzdUZiQTBtLW9tbE5mREx0LW54RWFUWWhrdnJnYUtwWE1seHhfMW5UY2txc21NYUpMMnFOR0ZoYnNmSnptcTdsVGM5NUJnRlRGUWRmV1d3QmZtUzBtQVBaWUJ2by1TdzVTQTVISkZqeVExcjA4aVJMd2ljb2ZtclE3Y1Q4OGRCNEVHZ0JyMkcwV0VwSFQycW5LVk5ySkJ0RUtndWd5em0wYzd4cjd6blE?oc=5",
-  "source": "Reuters (Google News)",
-  "score": 8,
-  "date": "2026-11-23T12:19:43+00:00",
-  "unc_number": false,
-  "raw_impact": "Notable",
-  "archive_url": null,
-  "unconfirmed": false,
-  "first_seen": "2026-11-24T17:31:53.410285+05:30"
+  "unconfirmed": true,
+  "first_seen": "2026-12-08T18:21:09.667704+05:30"
  },
  {
   "id": "b38c7a687f11",
@@ -6882,74 +6739,72 @@
   "first_seen": "2026-12-08T08:35:35.631805+05:30"
  },
  {
-  "id": "b01727f4e0bf",
-  "headline": "Amazon Acquires Decart AI Chip Technology Amid Talent Grab",
-  "the_number": "-",
-  "why_it_matters": "Big tech firms aggressively acquire specialized external AI capabilities.",
-  "founder_takeaway": "Deep tech optimization makes startups valuable acquisition targets.",
-  "sentiment": "Neutral",
+  "id": "03ebee22b93b",
+  "headline": "Tesla-SpaceX Merger Scrapped, Erasing $168 Billion Market Cap",
+  "the_number": "$168 billion",
+  "why_it_matters": "Tesla shares suffer a massive rout following collapsed valuation negotiations.",
+  "founder_takeaway": "Disagreements on valuation can break mega mergers under high scrutiny.",
+  "sentiment": "Bearish",
   "category": "M&A",
   "sector_tags": [
+   "EV",
    "AI"
   ],
   "companies": [
-   "Amazon",
-   "Decart"
+   "Tesla",
+   "SpaceX"
   ],
   "geography": "Global",
   "amount_usd_m": null,
-  "impact": "Watch",
+  "impact": "Notable",
   "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://economictimes.indiatimes.com/tech/startups/amazon-to-buy-decarts-ai-chip-optimization-tech-in-latest-ai-talent-grab/articleshow/136123347.cms",
-  "source": "Economic Times Tech",
-  "score": 7,
-  "date": "2026-11-24T13:15:21+05:30",
+  "covered_by_count": 3,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/tesla-spacex-merger-talks-collapse-168-billion-wiped-out-in-record-stock-rout-whats-next-for-elon-musk/slideshow/136548842.cms",
+  "source": "Economic Times Markets",
+  "score": 8,
+  "date": "2026-12-08T10:41:45+05:30",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-24T17:31:53.410285+05:30"
+  "first_seen": "2026-12-08T18:21:09.667704+05:30"
  },
  {
-  "id": "cdf14f3fc5f3",
-  "headline": "Slurrp Farm Parent Eyes Majority Sale at ₹2,000 Crore",
-  "the_number": "₹2,000 crore",
-  "why_it_matters": "Strategic FMCG conglomerates actively pursue established Indian D2C brands.",
-  "founder_takeaway": "Building strong brand equity creates viable acquisition pathways.",
+  "id": "61c8aa2eb671",
+  "headline": "FirstClub Explores $100 Million Raise At $700M Valuation",
+  "the_number": "$100 million",
+  "why_it_matters": "Represents a threefold valuation jump driven by rapid quick-commerce category expansion.",
+  "founder_takeaway": "Expanding beyond initial core categories can unlock substantial valuation upside.",
   "sentiment": "Bullish",
-  "category": "M&A",
+  "category": "Funding",
   "sector_tags": [
-   "D2C"
+   "quick commerce"
   ],
   "companies": [
-   "Wholsum Foods",
-   "Slurrp Farm",
-   "Mille",
-   "Nestle",
-   "ITC"
+   "FirstClub",
+   "Avendus Capital"
   ],
   "geography": "India",
-  "amount_usd_m": null,
-  "impact": "Watch",
+  "amount_usd_m": 100.0,
+  "impact": "Notable",
   "source_badge": "Verified media",
-  "covered_by_count": 1,
-  "url": "https://www.livemint.com/companies/start-ups/wholsum-foods-fundraise-slurrp-farm-mille-majority-stake-sale-rs-2-000-crore-valuation-11795512527400.html",
+  "covered_by_count": 2,
+  "url": "https://www.livemint.com/companies/start-ups/firstclub-in-early-talks-to-raise-100-mn-at-700-mn-valuation-appoints-avendus-11796714253515.html",
   "source": "Mint Companies",
-  "score": 7,
-  "date": "2026-11-24T16:00:29+05:30",
+  "score": 8,
+  "date": "2026-12-08T13:14:06+05:30",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-24T17:31:53.410285+05:30"
+  "first_seen": "2026-12-08T18:21:09.667704+05:30"
  },
  {
-  "id": "3b932e527ac4",
-  "headline": "Tata Steel Partners APL Apollo Promoter for Steel Capacity",
-  "the_number": "₹15,510 crore",
-  "why_it_matters": "Promoter family channels large stake sale proceeds into manufacturing.",
-  "founder_takeaway": "Capital recycling allows founders to enter strategic mega-partnerships.",
+  "id": "7e8cb43f22a8",
+  "headline": "Tata Steel Announces ₹16,756 Crore Open Offer For APL",
+  "the_number": "₹16,756 crore",
+  "why_it_matters": "Secures an open offer route for a 26% strategic stake.",
+  "founder_takeaway": "Acquiring strategic public stakes requires navigating mandatory open offer rules.",
   "sentiment": "Neutral",
   "category": "M&A",
   "sector_tags": [
@@ -6957,52 +6812,201 @@
   ],
   "companies": [
    "Tata Steel",
-   "APL Apollo",
-   "SG Tech"
+   "APL Apollo Tubes"
   ],
   "geography": "India",
   "amount_usd_m": null,
-  "impact": "Watch",
+  "impact": "Notable",
   "source_badge": "Verified media",
-  "covered_by_count": 2,
-  "url": "https://www.livemint.com/companies/news/tata-steel-apl-apollo-acquisition-deal-sanjay-gupta-family-11795444515768.html",
-  "source": "Mint Companies",
-  "score": 7,
-  "date": "2026-11-24T06:00:32+05:30",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/market/stock-market-news/tata-steels-16-756-crore-open-offer-for-apl-apollo-check-dates-price-and-other-key-details-should-you-participate-11796725657691.html",
+  "source": "Mint Markets",
+  "score": 8,
+  "date": "2026-12-08T17:30:52+05:30",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-24T17:31:53.410285+05:30"
+  "first_seen": "2026-12-08T18:21:09.667704+05:30"
  },
  {
-  "id": "7937bf06d2c4",
-  "headline": "SEBI Advises Against Publishing IPO Grey Market Premiums",
-  "the_number": "-",
-  "why_it_matters": "Unregulated GMP data is unverified and cannot reliably predict listing returns.",
-  "founder_takeaway": "Do not rely on grey market hype for IPO pricing.",
-  "sentiment": "Neutral",
-  "category": "Policy",
+  "id": "addd4098eba1",
+  "headline": "RBI Cuts Short Dollar Bets By $20 Billion",
+  "the_number": "$20 billion",
+  "why_it_matters": "A 3% rupee rebound lets the central bank scale down intervention.",
+  "founder_takeaway": "Macro currency tailwinds give regulators room to unwind interventions.",
+  "sentiment": "Bullish",
+  "category": "Macro",
   "sector_tags": [
    "other"
   ],
   "companies": [
-   "SEBI"
+   "RBI"
   ],
   "geography": "India",
   "amount_usd_m": null,
-  "impact": "Watch",
+  "impact": "Notable",
   "source_badge": "Verified media",
   "covered_by_count": 1,
-  "url": "https://www.livemint.com/market/ipo/sebi-issues-upcoming-ipos-gmp-advisory-publication-of-such-pre-listing-premium-figures-may-be-detrimental-11795482712234.html",
+  "url": "https://www.livemint.com/market/stock-market-news/rbi-cuts-offshore-short-dollar-bets-by-up-to-20-billion-as-rupee-rebounds-3-in-november-11796727050701.html",
   "source": "Mint Markets",
-  "score": 7,
-  "date": "2026-11-24T08:12:22+05:30",
+  "score": 8,
+  "date": "2026-12-08T17:12:55+05:30",
   "unc_number": false,
-  "raw_impact": "Watch",
+  "raw_impact": "Notable",
   "archive_url": null,
   "unconfirmed": false,
-  "first_seen": "2026-11-24T17:31:53.410285+05:30"
+  "first_seen": "2026-12-08T18:21:09.667704+05:30"
+ },
+ {
+  "id": "b9ad6778969e",
+  "headline": "US Fed Widely Expected To Raise Rates By 25-bps",
+  "the_number": "25-bps",
+  "why_it_matters": "Higher borrowing costs continue to pressure equity valuations and corporate margins.",
+  "founder_takeaway": "Persistent rate hikes prolong tighter capital conditions for growth businesses.",
+  "sentiment": "Bearish",
+  "category": "Macro",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Federal Reserve"
+  ],
+  "geography": "Global",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-bets-are-high-for-a-25-bps-rate-hike-what-does-it-mean-for-the-us-stock-market-bonds-and-us-dollar-11796729401909.html",
+  "source": "Mint Markets",
+  "score": 8,
+  "date": "2026-12-08T17:11:58+05:30",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T18:21:09.667704+05:30"
+ },
+ {
+  "id": "8c2814ba34c4",
+  "headline": "slice Raises $100 Million At $570 Million Valuation",
+  "the_number": "$100 Mn",
+  "why_it_matters": "Fuels slice's ambitions to build an AI-native small finance bank.",
+  "founder_takeaway": "Targeting high-tech operational banking models can sustain large institutional rounds.",
+  "sentiment": "Bullish",
+  "category": "Funding",
+  "sector_tags": [
+   "fintech",
+   "AI"
+  ],
+  "companies": [
+   "slice",
+   "Goodwater Capital",
+   "Neo Group Private"
+  ],
+  "geography": "India",
+  "amount_usd_m": 100.0,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 3,
+  "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/",
+  "source": "Inc42",
+  "score": 8,
+  "date": "2026-12-08T10:52:15+00:00",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T18:21:09.667704+05:30"
+ },
+ {
+  "id": "7a31f938ef0e",
+  "headline": "Navi Bags $100 Million Series B Funding",
+  "the_number": "$100 Mn",
+  "why_it_matters": "Provides fresh dry powder from prominent investors for fintech expansion.",
+  "founder_takeaway": "Top-tier investors continue backing established founders in scalable fintech sectors.",
+  "sentiment": "Bullish",
+  "category": "Funding",
+  "sector_tags": [
+   "fintech"
+  ],
+  "companies": [
+   "Navi",
+   "Elevation Capital",
+   "Prosus"
+  ],
+  "geography": "India",
+  "amount_usd_m": 100.0,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 3,
+  "url": "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/",
+  "source": "Inc42",
+  "score": 8,
+  "date": "2026-12-08T06:14:15+00:00",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T18:21:09.667704+05:30"
+ },
+ {
+  "id": "d1054ac69026",
+  "headline": "Atomberg Sets IPO Price Band Targeting $752M Valuation",
+  "the_number": "₹120-127",
+  "why_it_matters": "Signals strong public market demand for scaled consumer appliance manufacturers.",
+  "founder_takeaway": "Hardware innovation can successfully establish strong public market valuation targets.",
+  "sentiment": "Bullish",
+  "category": "IPO",
+  "sector_tags": [
+   "D2C"
+  ],
+  "companies": [
+   "Atomberg Technologies"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 3,
+  "url": "https://inc42.com/buzz/atomberg-sets-%e2%82%b9120-%e2%82%b9127-ipo-price-band-eyes-752-mn-valuation/",
+  "source": "Inc42",
+  "score": 8,
+  "date": "2026-12-08T04:09:53+00:00",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T18:21:09.667704+05:30"
+ },
+ {
+  "id": "e61dab35c4ac",
+  "headline": "Tata Sons IPO May Include Group Firm Stake Sales",
+  "the_number": "-",
+  "why_it_matters": "A potential mega-listing could trigger significant liquidity across group entities.",
+  "founder_takeaway": "Holding company listings require coordinating multiple group firm interests.",
+  "sentiment": "Neutral",
+  "category": "IPO",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "Tata Sons"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Notable",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMGVpd083VlUzTFFqRW4yVF9FSlc1ekVzZS1MSWc2WlJEOGtiWUpwQlFLR01fZEZBUEpxSnNSb3Bzb2tvMjkzbTZEc0FDNldOd2dLa1ItQksyRXFha196MjQwY0pEWXdXdFBSeHNRWUdQYXV3V2s5YlVHRGRVSGp5SnV5bHc1SUVIXzR3UlFSMkRIdjA2R2lfSUR4aHNrQml3Ym8xcGEzWmVNQnQydlZVcGFDcDVJMDM4WGFMZEg2T3M?oc=5",
+  "source": "Reuters (Google News)",
+  "score": 8,
+  "date": "2026-12-07T12:26:15+00:00",
+  "unc_number": false,
+  "raw_impact": "Notable",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T18:21:09.667704+05:30"
  },
  {
   "id": "c838ee2d53a8",
@@ -14930,5 +14934,185 @@
   "archive_url": null,
   "unconfirmed": false,
   "first_seen": "2026-12-08T08:35:35.631805+05:30"
+ },
+ {
+  "id": "6755f55c1825",
+  "headline": "Fibe To Launch Rs 1,418 Crore IPO",
+  "the_number": "Rs 1,418 crore",
+  "why_it_matters": "Early backers stand to earn returns of up to 10x.",
+  "founder_takeaway": "Digital lending scale provides lucrative exit opportunities for early investors.",
+  "sentiment": "Bullish",
+  "category": "IPO",
+  "sector_tags": [
+   "fintech"
+  ],
+  "companies": [
+   "Fibe",
+   "Chiratae Ventures",
+   "Piramal Finance",
+   "Eight Roads"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 2,
+  "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/fibe-ipo-chiratae-ventures-piramal-finance-among-investors-eyeing-big-returns/slideshow/136561022.cms",
+  "source": "Economic Times Markets",
+  "score": 7,
+  "date": "2026-12-08T17:44:10+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T18:21:09.667704+05:30"
+ },
+ {
+  "id": "7a9bf7113463",
+  "headline": "US Fed Likely To Hike Rates 25 Basis Points",
+  "the_number": "25 basis points",
+  "why_it_matters": "Could lift benchmark rates to 4.1% amid inflation worries.",
+  "founder_takeaway": "Rate hikes prolong tighter global capital availability for startups.",
+  "sentiment": "Bearish",
+  "category": "Macro",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "US Fed"
+  ],
+  "geography": "Global",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-set-for-another-25-bps-rate-hike-inflation-worries-trump-pressure-and-what-lies-ahead/slideshow/136557894.cms",
+  "source": "Economic Times Markets",
+  "score": 7,
+  "date": "2026-12-08T16:11:07+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T18:21:09.667704+05:30"
+ },
+ {
+  "id": "6e5c196ca6bd",
+  "headline": "SpiceJet Seeks ₹250 Crore Emergency Capital Lifeline",
+  "the_number": "₹250 crore",
+  "why_it_matters": "Auditor resignation and flight groundings threaten the airline's turnaround.",
+  "founder_takeaway": "Auditor resignations severely undermine investor confidence during distress.",
+  "sentiment": "Bearish",
+  "category": "Funding",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "SpiceJet"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/companies/news/spicejet-seeks-rs-250-crore-lifeline-to-revive-grounded-operations-amid-financial-crisis-report-11796699252073.html",
+  "source": "Mint Companies",
+  "score": 7,
+  "date": "2026-12-08T08:55:48+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T18:21:09.667704+05:30"
+ },
+ {
+  "id": "b5a0756fd5da",
+  "headline": "Shares Worth $94B Set To Unlock By 2027",
+  "the_number": "$94 billion",
+  "why_it_matters": "Unlocks create potential equity supply across 119 Indian companies.",
+  "founder_takeaway": "Track unlock schedules to anticipate secondary market supply pressures.",
+  "sentiment": "Neutral",
+  "category": "IPO",
+  "sector_tags": [
+   "other"
+  ],
+  "companies": [
+   "NSE",
+   "Hero Motors"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/market/stock-market-news/ipo-lock-in-expiry-94-bln-worth-of-shares-set-to-unlock-across-119-companies-by-march-2027-nse-hero-motors-in-focus-11796717412591.html",
+  "source": "Mint Markets",
+  "score": 7,
+  "date": "2026-12-08T14:26:07+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T18:21:09.667704+05:30"
+ },
+ {
+  "id": "f5d1d5e479c1",
+  "headline": "Svatantra Microfin Downsizes Planned IPO To ₹2,115 Crore",
+  "the_number": "₹2,115-crore",
+  "why_it_matters": "Marks the first Aditya Birla Group IPO since 2021.",
+  "founder_takeaway": "Adjust issue sizes pragmatically to match prevailing market sentiment.",
+  "sentiment": "Neutral",
+  "category": "IPO",
+  "sector_tags": [
+   "fintech"
+  ],
+  "companies": [
+   "Svatantra Microfin",
+   "Aditya Birla Group"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://www.livemint.com/market/ipo/ananya-birla-led-svatantra-microfin-likely-to-launch-ipo-scales-back-issue-size-from-rs-3-000-crore-to-rs-2-115-cr-11796708720315.html",
+  "source": "Mint Markets",
+  "score": 7,
+  "date": "2026-12-08T11:30:33+05:30",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T18:21:09.667704+05:30"
+ },
+ {
+  "id": "21d8968da768",
+  "headline": "Swiggy Instamart Plans To Exit 10 Cities",
+  "the_number": "10",
+  "why_it_matters": "Highlights ongoing restructuring and market rationalization in quick commerce.",
+  "founder_takeaway": "Prune underperforming markets ruthlessly to defend unit economics.",
+  "sentiment": "Bearish",
+  "category": "Big Tech/AI",
+  "sector_tags": [
+   "quick commerce"
+  ],
+  "companies": [
+   "Swiggy",
+   "Instamart"
+  ],
+  "geography": "India",
+  "amount_usd_m": null,
+  "impact": "Watch",
+  "source_badge": "Verified media",
+  "covered_by_count": 1,
+  "url": "https://inc42.com/buzz/swiggy-instamart-plans-to-exit-10-cities-amid-business-restructuring/",
+  "source": "Inc42",
+  "score": 7,
+  "date": "2026-12-08T11:02:59+00:00",
+  "unc_number": false,
+  "raw_impact": "Watch",
+  "archive_url": null,
+  "unconfirmed": false,
+  "first_seen": "2026-12-08T18:21:09.667704+05:30"
  }
 ]
